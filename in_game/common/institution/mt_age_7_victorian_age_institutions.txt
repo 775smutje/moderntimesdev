@@ -1,14 +1,81 @@
 mt_imperialism = {
+    age = mt_age_7_victorian_era
+    location = paris
 
+    can_spawn = {
+        OR = {
+            AND = {
+                has_game_rule = institution_spawn_random_city
+                OR = {
+                    location_rank = location_rank:city
+                    location_rank = location_rank:megalopolis
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_fixed_historical
+                OR = {
+                    this = location:paris
+                    this = location:london
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_plausible
+                mt_imperialism_plausible_location = yes
+            }
+        }
+    }
+
+    promote_chance = {
+        add = {
+            value = average_location_literacy
+        }
+        if = {
+            limit = {
+                owner = { num_subjects >= 3 }
+            }
+            add = 25
+        }
+    }
 }
 
 mt_urbanism = {
+    age = mt_age_7_victorian_era
+    location = manchester
 
+    can_spawn = {
+        OR = {
+            AND = {
+                has_game_rule = institution_spawn_random_city
+                OR = {
+                    location_rank = location_rank:city
+                    location_rank = location_rank:megalopolis
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_fixed_historical
+                OR = {
+                    this = location:manchester
+                    this = location:london
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_plausible
+                mt_urbanism_plausible_location = yes
+            }
+        }
+    }
+
+    promote_chance = {
+        add = {
+            value = population
+            divide = 1000
+        }
+        add = num_pop_type:burghers
+    }
 }
 
 mt_pax_britannica = {
     age = mt_age_7_victorian_era
-
     location = london
 
     can_spawn = {
@@ -29,14 +96,12 @@ mt_pax_britannica = {
                 mt_pax_britannica_plausible_location = yes
             }
         }
-
     }
 
     promote_chance = {
         add = {
             value = average_location_literacy
         }
-
-        add = num_pop_type:peasants
+        add = num_pop_type:burghers
     }
 }
