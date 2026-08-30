@@ -1,4 +1,4 @@
-mt_imperialism = {
+﻿mt_imperialism = {
     age = mt_age_7_victorian_era
     location = paris
 
@@ -36,6 +36,16 @@ mt_imperialism = {
             add = 25
         }
     }
+
+    #hardcoded spreads for optimisations..
+    spread_from_friendly_coast_border_location = institution_base_spread_from_friendly_neighbor_with_late
+    spread_from_any_coast_border_location = institution_base_spread_from_neighbor_with_late
+    spread_from_any_import = institution_trade_spread_value_late
+    spread_from_any_export = institution_trade_spread_value_late
+    spread_from_was_possible_spawn = institution_spread_from_was_possible_spawn_late
+    spread_scale_on_control_if_owner_embraced = 2
+    spread_embraced_to_capital = institution_total_embraced_to_capital_late
+    spread_to_market_member = institution_spread_to_market_member_late
 }
 
 mt_urbanism = {
@@ -72,6 +82,16 @@ mt_urbanism = {
         }
         add = num_pop_type:burghers
     }
+
+    #hardcoded spreads for optimisations..
+    spread_from_friendly_coast_border_location = institution_base_spread_from_friendly_neighbor_with_late
+    spread_from_any_coast_border_location = institution_base_spread_from_neighbor_with_late
+    spread_from_any_import = institution_trade_spread_value_late
+    spread_from_any_export = institution_trade_spread_value_late
+    spread_from_was_possible_spawn = institution_spread_from_was_possible_spawn_late
+    spread_scale_on_control_if_owner_embraced = 2
+    spread_embraced_to_capital = institution_total_embraced_to_capital_late
+    spread_to_market_member = institution_spread_to_market_member_late
 }
 
 mt_pax_britannica = {
@@ -104,4 +124,14 @@ mt_pax_britannica = {
         }
         add = num_pop_type:burghers
     }
+
+    #hardcoded spreads for optimisations..
+    spread_from_friendly_coast_border_location = institution_base_spread_from_friendly_neighbor_with_late
+    spread_from_any_coast_border_location = institution_base_spread_from_neighbor_with_late
+    spread_from_any_import = institution_trade_spread_value_late
+    spread_from_any_export = institution_trade_spread_value_late
+    spread_from_was_possible_spawn = institution_spread_from_was_possible_spawn_late
+    spread_scale_on_control_if_owner_embraced = 2
+    spread_embraced_to_capital = institution_total_embraced_to_capital_late
+    spread_to_market_member = institution_spread_to_market_member_late
 }
