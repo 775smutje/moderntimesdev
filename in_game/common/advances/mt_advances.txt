@@ -1,0 +1,80 @@
+mt_advance_demographic_boost = {
+    age = age_2_renaissance
+
+    requires = renaissance_development
+
+    potential = {
+        capital = {
+            NOT = {
+                sub_continent = sub_continent:east_asia
+                sub_continent = sub_continent:south_asia
+                sub_continent = sub_continent:south_east_asia
+                sub_continent = sub_continent:middle_east
+                sub_continent = sub_continent:north_africa
+            }
+        }
+    }
+
+    unlock_cabinet_action = mt_increase_birthrate
+}
+
+mt_advance_develop_location = {
+    age = age_2_renaissance
+
+    requires = mt_advance_demographic_boost
+
+    potential = {
+        capital = {
+            NOT = {
+                sub_continent = sub_continent:east_asia
+                sub_continent = sub_continent:south_asia
+                sub_continent = sub_continent:south_east_asia
+                sub_continent = sub_continent:middle_east
+                sub_continent = sub_continent:north_africa
+            }
+        }
+    }
+
+    unlock_cabinet_action = mt_develop_location
+}
+
+mt_advance_ministerial_administrator = {
+    age = age_2_renaissance
+
+    requires = mt_advance_develop_location
+
+    potential = {
+        capital = {
+            NOT = {
+                sub_continent = sub_continent:east_asia
+                sub_continent = sub_continent:south_asia
+                sub_continent = sub_continent:south_east_asia
+                sub_continent = sub_continent:middle_east
+                sub_continent = sub_continent:north_africa
+            }
+        }
+    }
+
+    unlock_building = mt_ministerial_governor
+}
+
+mt_advance_elite_university = {
+    age = age_2_renaissance
+
+    requires = university_advance
+
+    unlock_building = mt_elite_university
+    unlock_government_reform = mt_elite_research
+
+    potential = {
+        capital = {
+            OR = {
+                sub_continent = sub_continent:western_europe
+                sub_continent = sub_continent:eastern_europe
+                sub_continent = sub_continent:middle_east
+            }
+        }
+    }
+
+    ai_weight = { add = 0.5 }
+}

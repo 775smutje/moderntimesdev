@@ -1,0 +1,16 @@
+mt_elite_research = {
+    age = age_2_renaissance
+
+    country_modifier = {
+        global_institution_growth_modifier = 0.15
+        research_speed_modifier = 0.30
+        research_speed = 0.85
+        monthly_towards_innovative = societal_value_monthly_move
+    }
+
+    societal_values = {
+        innovative_focus
+    }
+
+    years = 2
+}

@@ -1,0 +1,57 @@
+mt_elite_university = {
+    audio_tier = 3
+    is_foreign = no
+    pop_type = clergy
+    max_levels = 1
+
+
+    category = cultural_category
+    employment_size = religious_building_employment
+
+    town = no
+    city = yes
+    megalopolis = yes
+
+    AI_ignore_available_worker_flag = yes #since we may build this to increase pop promotion we don't want lack of workers to block it
+
+    expensive = yes
+
+    build_time = large_cultural_building_time
+
+    forbidden_for_estates = yes
+
+    allow = {
+        exists = owner
+        is_core_of = owner
+        owner = {
+            modifier:university_construction_blocked = no
+        }
+    }
+
+    modifier = {
+        local_cultural_influence = 2.5
+        local_burghers_max_literacy = 20
+        local_nobles_max_literacy = 20
+        local_monthly_literacy = 0.5
+        local_migration_attraction = 0.1
+        local_pop_promotion_speed = 0.01
+        local_institution_growth_modifier = 1.0
+    }
+
+    unique_production_methods = {
+        university_maintenance = {
+            paper = 1.5
+            books = 1.0
+            glass = 0.15
+            beeswax = 0.05
+
+            category = building_maintenance
+        }
+    }
+
+    graphical_tags = {
+        university
+    }
+
+    construction_demand = mt_elite_university_construction
+}

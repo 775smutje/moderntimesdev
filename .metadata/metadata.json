@@ -1,0 +1,12 @@
+{
+  "name" : "Modern Times",
+  "id" : "modern_times_mod",
+  "version" : "0.0.4",
+  "game_id" : "eu5",
+  "picture" : "thumbnail.png",
+  "supported_game_version" : "1.*.*",
+  "short_description" : "Adds features for playing tall, as well as eras and technologies up to 2030.",
+  "tags" : [ "Gameplay", "Technologies" ],
+  "relationships" : [ ],
+  "game_custom_data" : { }
+}

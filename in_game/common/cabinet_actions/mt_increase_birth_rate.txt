@@ -1,0 +1,62 @@
+mt_increase_birthrate = {
+    ability = adm
+
+    allow_multiple = no
+
+    potential = {
+        num_locations > 0
+        has_advance = mt_advance_demographic_boost
+    }
+
+    allow = {
+        any_owned_location = {
+            integration_level = core
+        }
+    }
+
+    select_trigger = {
+        looking_for_a = location
+        source = actor
+        target_flag = target
+        name = "mt_increase_birthrate_select_location"
+        none_available_msg_key = "mt_increase_birthrate_no_location"
+
+        column = { data = name }
+        column = { data = population }
+
+        visible = {
+            NOT = {
+                cabinet_already_performing_same_task_on_target = {
+                    cabinet_action = mt_increase_birthrate
+                    interaction_target = target
+                }
+            }
+        }
+
+        enabled = {
+            owner = scope:actor
+            integration_level = core
+        }
+    }
+
+    location_modifier = {
+        local_population_growth = 0.05
+    }
+
+    map_marker = {
+        show_for_owner = yes
+    }
+
+    ai_will_do = {
+        add = {
+            if = {
+                limit = {
+                    scope:actor = {
+                        is_subject = yes
+                    }
+                }
+                value = -1000
+            }
+        }
+    }
+}

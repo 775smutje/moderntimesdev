@@ -1,0 +1,60 @@
+mt_ministerial_governor = {
+    audio_tier = 2
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    important_for_UI = yes
+
+    employment_size = large_noble_employment
+
+    category = government_category
+
+    rural_settlement = no
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    location_potential = {
+        owner.capital != this
+    }
+
+    remove_if = {
+            NOT = { owner = scope:actor }
+    }
+    expensive = yes
+
+    automation_build_allowed = no
+    ai_forbid_shutdown = yes
+    forbidden_for_estates = yes
+    important_for_AI = yes
+    ai_ignore_maintenance = yes
+
+    build_time = government_build_time
+
+
+    unique_production_methods = {
+        local_governor_maintenance = {
+            tools = 0.1
+            masonry = 0.2
+            weaponry = 0.2
+            paper = 1.5
+            books = 0.5
+            goods_gold = 0.5
+            copper = 1.0
+            furniture = 0.5
+            fine_cloth = 0.1
+
+            category = building_maintenance
+        }
+    }
+
+    graphical_tags = {
+        bailiff
+    }
+
+    construction_demand = mt_ministerial_governor_construction
+
+    modifier = {
+        local_proximity_source = 60
+    }
+}

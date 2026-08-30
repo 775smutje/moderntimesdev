@@ -1,0 +1,17 @@
+mt_elite_university_construction = {
+    masonry = 4
+    paper = 4
+    lumber = 2
+    books = 4
+    tools = 2
+
+    category = building_construction
+}
+
+mt_ministerial_governor_construction = {
+    masonry = 2
+    tools = 1
+    glass = 0.5
+
+    category = building_construction
+}
