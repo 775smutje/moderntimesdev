@@ -1,0 +1,42 @@
+mt_imperialism = {
+
+}
+
+mt_urbanism = {
+
+}
+
+mt_pax_britannica = {
+    age = mt_age_7_victorian_era
+
+    location = london
+
+    can_spawn = {
+        OR = {
+            AND = {
+                has_game_rule = institution_spawn_random_city
+                OR = {
+                    location_rank = location_rank:city
+                    location_rank = location_rank:megalopolis
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_fixed_historical
+                this = location:london
+            }
+            AND = {
+                has_game_rule = institution_spawn_plausible
+                mt_pax_britannica_plausible_location = yes
+            }
+        }
+
+    }
+
+    promote_chance = {
+        add = {
+            value = average_location_literacy
+        }
+
+        add = num_pop_type:peasants
+    }
+}

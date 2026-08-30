@@ -1,0 +1,29 @@
+mt_imperialism_plausible_location = {
+    owner ?= { capital = root }
+    location_rank >= location_rank:city
+
+    owner = {
+        num_subjects >= 2
+        societal_value:absolutism_vs_liberalism < 0
+    }
+}
+
+mt_urbanism_plausible_location = {
+    has_institution = institution:industrialization
+    location_rank >= location_rank:city
+    population > 150000
+
+    owner = {
+        societal_value:capital_economy_vs_traditional_economy < 0
+    }
+}
+
+mt_pax_britannica_plausible_location = {
+    has_institution = institution:levee_en_masse
+    owner ?= { capital = root }
+    population > 200000
+
+    owner = {
+        societal_value:quality_vs_quantity > 0
+    }
+}

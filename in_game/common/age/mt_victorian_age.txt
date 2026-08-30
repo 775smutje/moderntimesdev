@@ -1,0 +1,60 @@
+mt_age_7_victorian_era = {
+    year = 1836
+    price_stability = 0.01
+    max_price = 6
+    hegemons_allowed = yes
+    known_goods_demand_threshold = 5
+    burgher_max_trade_range = 1500
+    months_for_exploration_spread = 120
+
+    unique = {
+        global_pop_conversion_speed_modifier = 0.50
+        global_integration_speed_modifier = 0.50
+        subject_loyalty = -50
+    }
+
+    modifier = {
+        expected_army_size_modifier = 24.0
+        levy_maintenance_modifier = 2.0
+        lack_of_control_impact_on_warscore = 1.0
+        construction_center_max_level = 10
+        global_war_score_efficiency = 0.3
+
+        antagonism_culture_influence = 0.3
+        antagonism_government_type_influence = 0.3
+        antagonism_societal_value_influence = 0.3
+    }
+
+    goods_demand = {
+        global_liquor_pop_demand    = 2.0
+        global_tobacco_pop_demand   = 2.0
+        global_coffee_pop_demand    = 1.5
+        global_sugar_pop_demand     = 2.0
+        global_tea_pop_demand       = 2.0
+    }
+
+    mercenaries = -1.0
+    war_score_from_battles = -0.25
+    efficiency = 0.05
+    victory_card = 6
+
+    max_ai_privilege_per_estate = {
+        nobles_estate = 0
+        clergy_estate = 0
+        burghers_estate = 0
+        peasants_estate = 0
+        dhimmi_estate = 0
+        tribes_estate = 0
+        cossacks_estate = 0
+    }
+
+    min_ai_privilege_per_estate = {
+        nobles_estate = 0
+        clergy_estate = 0
+        burghers_estate = 0
+        peasants_estate = 0
+        dhimmi_estate = 0
+        tribes_estate = 0
+        cossacks_estate = 0
+    }
+}
