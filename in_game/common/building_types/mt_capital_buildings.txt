@@ -1,4 +1,4 @@
-mt_ministerial_governor = {
+﻿mt_ministerial_governor = {
     audio_tier = 2
     is_foreign = no
     pop_type = nobles

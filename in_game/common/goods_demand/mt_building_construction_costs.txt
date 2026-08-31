@@ -1,4 +1,4 @@
-mt_elite_university_construction = {
+﻿mt_elite_university_construction = {
     masonry = 4
     paper = 4
     lumber = 2

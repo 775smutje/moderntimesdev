@@ -1,4 +1,4 @@
-mt_imperialism_birth = {
+﻿mt_imperialism_birth = {
     game_data = {
         category = location
     }

@@ -1,4 +1,4 @@
-mt_develop_location = {
+﻿mt_develop_location = {
     ability = adm
 
     allow_multiple = no

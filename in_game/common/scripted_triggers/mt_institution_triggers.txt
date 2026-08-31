@@ -1,4 +1,4 @@
-mt_imperialism_plausible_location = {
+﻿mt_imperialism_plausible_location = {
     owner ?= { capital = root }
     OR = {
         location_rank = location_rank:city

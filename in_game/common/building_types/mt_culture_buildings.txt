@@ -1,4 +1,4 @@
-mt_elite_university = {
+﻿mt_elite_university = {
     audio_tier = 3
     is_foreign = no
     pop_type = clergy

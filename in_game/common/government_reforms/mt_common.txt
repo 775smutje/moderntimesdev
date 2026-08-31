@@ -1,4 +1,4 @@
-mt_elite_research = {
+﻿mt_elite_research = {
     age = age_2_renaissance
 
     country_modifier = {

@@ -1,4 +1,4 @@
-mt_advance_demographic_boost = {
+﻿mt_advance_demographic_boost = {
     age = age_2_renaissance
 
     requires = renaissance_development

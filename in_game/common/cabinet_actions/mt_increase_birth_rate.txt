@@ -1,4 +1,4 @@
-mt_increase_birthrate = {
+﻿mt_increase_birthrate = {
     ability = adm
 
     allow_multiple = no
