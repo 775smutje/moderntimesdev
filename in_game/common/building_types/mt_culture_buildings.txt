@@ -39,7 +39,7 @@
     }
 
     unique_production_methods = {
-        university_maintenance = {
+        mt_elite_university_maintenance = {
             paper = 1.5
             books = 1.0
             glass = 0.15
