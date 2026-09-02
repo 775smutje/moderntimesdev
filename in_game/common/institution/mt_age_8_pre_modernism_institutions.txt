@@ -15,7 +15,7 @@
                 has_game_rule = institution_spawn_fixed_historical
                 OR = {
                     this = location:essen
-                    this = location:pittsburgh
+                    this = location:manchester
                 }
             }
             AND = {
@@ -45,7 +45,7 @@
 
 mt_mass_ideologies = {
     age = mt_age_8_pre_modernism
-    location = st_petersburg
+    location = berlin
 
     can_spawn = {
         OR = {
@@ -59,8 +59,8 @@ mt_mass_ideologies = {
             AND = {
                 has_game_rule = institution_spawn_fixed_historical
                 OR = {
-                    this = location:st_petersburg
                     this = location:berlin
+                    this = location:neva
                 }
             }
             AND = {

@@ -1,6 +1,6 @@
 ﻿mt_space_age = {
     age = mt_age_9_modernism
-    location = baikonur
+    location = moskwawakwa
 
     can_spawn = {
         OR = {
@@ -14,8 +14,8 @@
             AND = {
                 has_game_rule = institution_spawn_fixed_historical
                 OR = {
-                    this = location:baikonur
-                    this = location:cape_canaveral
+                    this = location:moskwawakwa
+                    this = location:surruque
                 }
             }
             AND = {
@@ -44,7 +44,7 @@
 
 mt_globalization = {
     age = mt_age_9_modernism
-    location = new_york
+    location = massapequa
 
     can_spawn = {
         OR = {
@@ -58,8 +58,8 @@ mt_globalization = {
             AND = {
                 has_game_rule = institution_spawn_fixed_historical
                 OR = {
-                    this = location:new_york
-                    this = location:tokyo
+                    this = location:massapequa
+                    this = location:toshima
                 }
             }
             AND = {
@@ -89,7 +89,7 @@ mt_globalization = {
 
 mt_precision_warfare = {
     age = mt_age_9_modernism
-    location = washington
+    location = dusseldorf
 
     can_spawn = {
         OR = {
@@ -103,8 +103,8 @@ mt_precision_warfare = {
             AND = {
                 has_game_rule = institution_spawn_fixed_historical
                 OR = {
-                    this = location:washington
-                    this = location:moscow
+                    this = location:dusseldorf
+                    this = location:massapequa
                 }
             }
             AND = {

@@ -11,7 +11,7 @@
 
  mt_age_8_pre_modernism: "Prä-Moderne"
  mt_age_8_pre_modernism_desc: "Eine Ära dramatischer globaler Umbrüche, geprägt durch die zweite industrielle Revolution, das Aufkommen politischer Massenideologien und mechanisierte Kriege von bisher ungesehenem Ausmaß."
- age_format_mt_age_8_pre_modernism: "Die Prä-Moderne"
+ age_format_mt_age_8_pre_modernism: "Prä-Moderne"
  mt_heavy_industry: "Schwerindustrie"
  mt_heavy_industry_desc: "Der Übergang zu Großstahlbau, Chemiefabriken, Elektrizität und Fließbandfertigung transformiert die globale Produktion und legt das Fundament moderner Industriestaaten."
  mt_mass_ideologies: "Massenideologie"
@@ -21,7 +21,7 @@
 
  mt_age_9_modernism: "Moderne"
  mt_age_9_modernism_desc: "Ein globales Zeitalter der digitalen Vernetzung, der Raumfahrt und der nuklearen Abschreckung. Wirtschaft, Politik und Kriegsführung werden durch Technologie und weltweiten Freihandel neu definiert."
- age_format_mt_age_9_modernism: "Die Moderne"
+ age_format_mt_age_9_modernism: "Moderne"
  mt_space_age: "Raumfahrtzeitalter"
  mt_space_age_desc: "Die Erforschung des Weltraums, Ballistik und Satellitennetzwerke symbolisieren nicht nur wissenschaftlichen Höchststand, sondern verändern Kommunikation und globale Machtprojektion."
  mt_globalization: "Globalisierung"
