@@ -1,0 +1,131 @@
+﻿mt_space_age = {
+    age = mt_age_9_modernism
+    location = baikonur
+
+    can_spawn = {
+        OR = {
+            AND = {
+                has_game_rule = institution_spawn_random_city
+                OR = {
+                    location_rank = location_rank:city
+                    location_rank = location_rank:megalopolis
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_fixed_historical
+                OR = {
+                    this = location:baikonur
+                    this = location:cape_canaveral
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_plausible
+                mt_space_age_plausible_location = yes
+            }
+        }
+    }
+
+    promote_chance = {
+        add = {
+            value = average_location_literacy
+        }
+        add = 50
+    }
+
+    spread_from_friendly_coast_border_location = institution_base_spread_from_friendly_neighbor_with_late
+    spread_from_any_coast_border_location = institution_base_spread_from_neighbor_with_late
+    spread_from_any_import = institution_trade_spread_value_late
+    spread_from_any_export = institution_trade_spread_value_late
+    spread_from_was_possible_spawn = institution_spread_from_was_possible_spawn_late
+    spread_scale_on_control_if_owner_embraced = 2
+    spread_embraced_to_capital = institution_total_embraced_to_capital_late
+    spread_to_market_member = institution_spread_to_market_member_late
+}
+
+mt_globalization = {
+    age = mt_age_9_modernism
+    location = new_york
+
+    can_spawn = {
+        OR = {
+            AND = {
+                has_game_rule = institution_spawn_random_city
+                OR = {
+                    location_rank = location_rank:city
+                    location_rank = location_rank:megalopolis
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_fixed_historical
+                OR = {
+                    this = location:new_york
+                    this = location:tokyo
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_plausible
+                mt_globalization_plausible_location = yes
+            }
+        }
+    }
+
+    promote_chance = {
+        add = {
+            value = population
+            divide = 500
+        }
+        add = num_pop_type:burghers
+    }
+
+    spread_from_friendly_coast_border_location = institution_base_spread_from_friendly_neighbor_with_late
+    spread_from_any_coast_border_location = institution_base_spread_from_neighbor_with_late
+    spread_from_any_import = institution_trade_spread_value_late
+    spread_from_any_export = institution_trade_spread_value_late
+    spread_from_was_possible_spawn = institution_spread_from_was_possible_spawn_late
+    spread_scale_on_control_if_owner_embraced = 2
+    spread_embraced_to_capital = institution_total_embraced_to_capital_late
+    spread_to_market_member = institution_spread_to_market_member_late
+}
+
+mt_precision_warfare = {
+    age = mt_age_9_modernism
+    location = washington
+
+    can_spawn = {
+        OR = {
+            AND = {
+                has_game_rule = institution_spawn_random_city
+                OR = {
+                    location_rank = location_rank:city
+                    location_rank = location_rank:megalopolis
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_fixed_historical
+                OR = {
+                    this = location:washington
+                    this = location:moscow
+                }
+            }
+            AND = {
+                has_game_rule = institution_spawn_plausible
+                mt_precision_warfare_plausible_location = yes
+            }
+        }
+    }
+
+    promote_chance = {
+        add = {
+            value = average_location_literacy
+        }
+    }
+
+    spread_from_friendly_coast_border_location = institution_base_spread_from_friendly_neighbor_with_late
+    spread_from_any_coast_border_location = institution_base_spread_from_neighbor_with_late
+    spread_from_any_import = institution_trade_spread_value_late
+    spread_from_any_export = institution_trade_spread_value_late
+    spread_from_was_possible_spawn = institution_spread_from_was_possible_spawn_late
+    spread_scale_on_control_if_owner_embraced = 2
+    spread_embraced_to_capital = institution_total_embraced_to_capital_late
+    spread_to_market_member = institution_spread_to_market_member_late
+}
