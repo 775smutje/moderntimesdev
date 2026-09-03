@@ -31,6 +31,7 @@
         global_coffee_pop_demand    = 1.5
         global_sugar_pop_demand     = 2.0
         global_tea_pop_demand       = 2.0
+        global_fruit_pop_demand = 2.0
     }
 
     mercenaries = -1.0
