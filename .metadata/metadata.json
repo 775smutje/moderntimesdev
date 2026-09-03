@@ -5,7 +5,7 @@
   "game_id" : "eu5",
   "picture" : "thumbnail.png",
   "supported_game_version" : "1.*.*",
-  "short_description" : "Adds features for playing tall, as well as ages and technologies up to 2030.",
+  "short_description" : "Adds features for playing tall, as well as ages and technologies up to 2050.",
   "tags" : [ "Gameplay", "Technologies" ],
   "relationships" : [ ],
   "game_custom_data" : { }
