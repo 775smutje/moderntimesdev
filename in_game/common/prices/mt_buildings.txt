@@ -1,0 +1,26 @@
+﻿###################################
+# generic costs per age
+###################################
+p_building_mt_age_7_victorian_era = {
+    gold = 1600
+}
+p_building_mt_age_8_pre_modernism = {
+    gold = 2000
+}
+p_building_mt_age_9_modernism = {
+    gold = 2400
+}
+
+
+###################################
+# expensive costs per age
+###################################
+p_expensive_building_mt_age_7_victorian_era = {
+    gold = 7000
+}
+p_expensive_building_mt_age_8_pre_modernism = {
+    gold = 9000
+}
+p_expensive_building_mt_age_9_modernism = {
+    gold = 9000
+}
