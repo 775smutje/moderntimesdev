@@ -21,7 +21,7 @@
             coal = 4.0
             tools = 1.0
             produced = mt_electricity
-            output = 12.0
+            output = 2.0
 
             debug_max_profit = mt_power_plant_profit_margin
             category = mills_input

@@ -6,12 +6,12 @@
     add = {
         desc = "BUILDING_LEVEL_DEVELOPMENT"
         value = development
-        multiply = 0.1
+        multiply = 0.2
     }
     add = {
         desc = "BUILDING_LEVEL_POPULATION"
         value = population
-        multiply = 0.05
+        multiply = 0.1
     }
     if = {
         limit = {
@@ -19,7 +19,7 @@
         }
         add = {
             desc = "BUILDING_LEVEL_IS_CITY"
-            value = 5
+            value = 2
         }
     }
     if = {
@@ -28,7 +28,7 @@
         }
         add = {
             desc = "BUILDING_LEVEL_IS_MEGAPOLIS"
-            value = 10
+            value = 4
         }
     }
 
