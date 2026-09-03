@@ -1,4 +1,4 @@
-texticon = {
+﻿texticon = {
     icon = mt_coal_power_plant_building_levels
     iconsize = {
         texture = "gfx/interface/icons/modifier_types/mt_coal_power_plant_building_levels.dds"
