@@ -4,14 +4,6 @@
     default_market_price = 5
     transport_cost = 1.5
 
-    demand_add = {
-        peasants = 0.00225
-        soldiers = 0.0045
-        laborers = 0.00338
-        burghers = 0.045
-        clergy = 0.009
-    }
-
     development_threshold = 45
 
     wealth_impact_threshold = {

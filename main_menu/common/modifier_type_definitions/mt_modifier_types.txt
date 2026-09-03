@@ -36,7 +36,7 @@ mt_electricity_impacts_inflation = {
 }
 
 mt_electricity_used_for_minting = {
-    boolean = yes
+    boolean = no
     game_data = { category = country }
 }
 

@@ -12,23 +12,20 @@
     city = yes
     megalopolis = yes
 
-
-
     build_time = mt_power_plant_build_time
 
     unique_production_methods = {
-        mt_power_plant_maintenance = {
+        mt_coal_power_plant_coal_maintenance = {
             coal = 4.0
             tools = 1.0
+
             produced = mt_electricity
-            output = 2.0
+            output = 2.75
 
             debug_max_profit = mt_power_plant_profit_margin
             category = mills_input
         }
-
     }
-
 
     construction_demand = mt_power_plant_construction
 }

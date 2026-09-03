@@ -14,5 +14,5 @@
   mt_power_plant_construction: "Power Plant Construction"
   mt_coal_power_plant: "Coal-Fired Power Plant"
   mt_coal_power_plant_desc: "Burns coal to generate electrical power via steam turbines. A core pillar for powering modern factories and cities."
-  mt_power_plant_maintenance: "Power Plant Maintenance"
-  mt_power_plant_maintenance_desc: "Expenditures for the maintenance, fuel supply, and continuous operation of the national electrical grid."
+  mt_coal_power_plant_coal_maintenance: "Power Plant Maintenance"
+  mt_coal_power_plant_coal_maintenance_desc: "Expenditures for the maintenance, fuel supply, and continuous operation of the national electrical grid."
