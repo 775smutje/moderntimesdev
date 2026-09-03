@@ -11,3 +11,8 @@
   mt_ministerial_governor_desc: "Ein dem Staat unterstellter Verwalter der in eurem Namen regiert."
   mt_ministerial_governor_maintenance: "Unterhalt des Ministerialen Verwalters"
   mt_ministerial_governor_maintenance_desc: "Laufende Kosten für den Verwaltungsapparat und den Unterhalt des zugewiesenen Ministerialen Verwalters."
+  mt_power_plant_construction: "Kraftwerksbau"
+  mt_coal_power_plant: "Kohlekraftwerk"
+  mt_coal_power_plant_desc: "Verbrennt Kohle zur Erzeugung von elektrischem Strom über Dampfturbinen. Ein zentraler Pfeiler für die Versorgung moderner Fabriken und Städte."
+  mt_power_plant_maintenance: "Kraftwerksunterhalt"
+  mt_power_plant_maintenance_desc: "Aufwendungen für die Instandhaltung, Brennstoffe und den laufenden Betrieb der nationalen Strominfrastruktur."

@@ -1,1 +1,20 @@
-﻿
+﻿# mt_advance_electricity = {
+#     age = mt_age_7_victorian_era
+#
+#     depth = 0
+#     allow = { has_embraced_institution = institution:mt_urbanism }
+#
+#     ai_weight = { add = 20 }
+#
+#     unlock_building = mt_coal_power_plant
+# }
+
+mt_advance_electricity = {
+    age = age_1_traditions
+
+    requires = written_alphabet
+
+    ai_weight = { add = 20 }
+
+    unlock_building = mt_coal_power_plant
+}

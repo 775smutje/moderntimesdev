@@ -11,3 +11,8 @@
   mt_ministerial_governor_desc: "An administrator appointed by the government who governs on your behalf."
   mt_ministerial_governor_maintenance: "Ministerial Governor Maintenance"
   mt_ministerial_governor_maintenance_desc: "Ongoing administrative costs and upkeep for the assigned Ministerial Governor."
+  mt_power_plant_construction: "Power Plant Construction"
+  mt_coal_power_plant: "Coal-Fired Power Plant"
+  mt_coal_power_plant_desc: "Burns coal to generate electrical power via steam turbines. A core pillar for powering modern factories and cities."
+  mt_power_plant_maintenance: "Power Plant Maintenance"
+  mt_power_plant_maintenance_desc: "Expenditures for the maintenance, fuel supply, and continuous operation of the national electrical grid."

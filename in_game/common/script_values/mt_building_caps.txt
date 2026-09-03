@@ -1,0 +1,45 @@
+﻿mt_coal_power_plant_max_level = {
+    add = {
+        desc = "BUILDING_LEVEL_BASE"
+        value = 1
+    }
+    add = {
+        desc = "BUILDING_LEVEL_DEVELOPMENT"
+        value = development
+        multiply = 0.1
+    }
+    add = {
+        desc = "BUILDING_LEVEL_POPULATION"
+        value = population
+        multiply = 0.05
+    }
+    if = {
+        limit = {
+            location_rank ?= location_rank:city
+        }
+        add = {
+            desc = "BUILDING_LEVEL_IS_CITY"
+            value = 5
+        }
+    }
+    if = {
+        limit = {
+            location_rank ?= location_rank:megalopolis
+        }
+        add = {
+            desc = "BUILDING_LEVEL_IS_MEGAPOLIS"
+            value = 10
+        }
+    }
+
+    if = {
+        limit = {
+            owner ?= { modifier:mt_coal_power_plant_building_levels != 0 }
+        }
+        multiply = {
+            desc = "BUILDING_LEVEL_FROM_OWNER_MODIFIERS"
+            value = 1
+            add = owner.modifier:mt_coal_power_plant_building_levels
+        }
+    }
+}
