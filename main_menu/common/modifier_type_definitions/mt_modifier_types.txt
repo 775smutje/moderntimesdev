@@ -44,3 +44,39 @@ global_mt_electricity_pop_demand = {
     percent = yes
     game_data = { category = country }
 }
+
+p_building_mt_age_7_victorian_era_cost_modifier = {
+    color = bad
+    percent = yes
+    game_data = { category = country }
+}
+
+p_building_mt_age_8_pre_modernism_cost_modifier = {
+    color = bad
+    percent = yes
+    game_data = { category = country }
+}
+
+p_building_mt_age_9_modernism_cost_modifier = {
+    color = bad
+    percent = yes
+    game_data = { category = country }
+}
+
+p_expensive_building_mt_age_7_victorian_era_cost_modifier = {
+    color = bad
+    percent = yes
+    game_data = { category = country }
+}
+
+p_expensive_building_mt_age_8_pre_modernism_cost_modifier = {
+    color = bad
+    percent = yes
+    game_data = { category = country }
+}
+
+p_expensive_building_mt_age_9_modernism_cost_modifier = {
+    color = bad
+    percent = yes
+    game_data = { category = country }
+}
