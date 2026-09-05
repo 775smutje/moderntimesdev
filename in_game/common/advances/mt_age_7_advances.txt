@@ -28,3 +28,9 @@ mt_advance_electric_arc_process_steel = {
     requires = mt_advance_siemens_martin_steel
     unlock_production_method = mt_electric_arc_process_steel_mill_maintenance
 }
+
+mt_advance_mechanized_sawmill = {
+    age = age_1_traditions
+    requires = mt_advance_electric_arc_process_steel
+    unlock_building = mt_mechanized_sawmill
+}

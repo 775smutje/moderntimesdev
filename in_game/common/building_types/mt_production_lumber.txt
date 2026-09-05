@@ -1,0 +1,42 @@
+﻿mt_mechanized_sawmill = {
+    audio_tier = 2
+    is_foreign = no
+    pop_type = laborers
+    is_mill = yes
+    max_levels = mills_max_level
+    startup_ramp_target = mills_startup_ramp_target
+
+    employment_size = mills_employment
+
+    category = basic_industry_category
+    rural_settlement = yes
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    build_time = mills_build_time
+
+    location_potential = {
+        OR = {
+            vegetation = woods
+            vegetation = forest
+            vegetation = farmland
+            vegetation = jungle
+        }
+    }
+
+    unique_production_methods = {
+        mt_mechanized_sawmill_maintenance = {
+            tools = 2
+            produced = lumber
+            output = 2.7
+
+            debug_max_profit = mills_profit_margin
+            category = mills_input
+        }
+    }
+
+    obsolete = lumber_mill
+
+    construction_demand = mt_advanced_steel_mill_construction
+}

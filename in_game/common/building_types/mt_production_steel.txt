@@ -41,6 +41,7 @@
             # Unlocked by mt_advance_electric_arc_process_steel
             iron = 25
             coal = 25
+            mt_electricity = 25
             produced = steel
             output = 33.75
 
@@ -48,6 +49,8 @@
             category = mills_input
         }
     }
+
+    obsolete = steel_mill
 
     construction_demand = mt_advanced_steel_mill_construction
 }

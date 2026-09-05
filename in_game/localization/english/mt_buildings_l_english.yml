@@ -25,3 +25,8 @@
   mt_siemens_martin_steel_mill_maintenance_desc: "Uses open-hearth furnaces to yield higher quality steel and utilize scrap metal."
   mt_electric_arc_process_steel_mill_maintenance: "Electric Arc Operation"
   mt_electric_arc_process_steel_mill_maintenance_desc: "Employs electric arc furnaces for maximum efficiency and output in the modern era."
+  mt_mechanized_sawmill_construction: "Mechanized Sawmill Construction"
+  mt_mechanized_sawmill: "Mechanized Sawmill"
+  mt_mechanized_sawmill_desc: "A steam-powered industrial complex designed for the efficient mass processing of logs into usable timber."
+  mt_mechanized_sawmill_maintenance: "Steam Saw Operation"
+  mt_mechanized_sawmill_maintenance_desc: "Employs steam-driven saws and coal to maximize the output of construction timber and pit props."

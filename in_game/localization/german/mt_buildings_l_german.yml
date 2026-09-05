@@ -25,3 +25,8 @@
   mt_siemens_martin_steel_mill_maintenance_desc: "Nutzt Regenerativöfen für höhere Stahlqualität und die Verwertung von Altmetall."
   mt_electric_arc_process_steel_mill_maintenance: "Elektrostahl-Betrieb"
   mt_electric_arc_process_steel_mill_maintenance_desc: "Verwendet elektrische Lichtbogenöfen für maximale Effizienz und Ertrag im modernen Zeitalter."
+  mt_mechanized_sawmill_construction: "Bau von Mechanisiertem Sägewerk"
+  mt_mechanized_sawmill: "Mechanisiertes Sägewerk"
+  mt_mechanized_sawmill_desc: "Ein dampfbetriebener Industriekomplex zur effizienten Massenverarbeitung von Rohholz zu Nutzhölzern."
+  mt_mechanized_sawmill_maintenance: "Dampfsäge-Betrieb"
+  mt_mechanized_sawmill_maintenance_desc: "Nutzt dampfbetriebene Sägen und Kohle, um die Ausbeute an Bau- und Grubenholz zu maximieren."
