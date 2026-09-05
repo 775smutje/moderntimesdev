@@ -34,3 +34,9 @@ mt_advance_mechanized_sawmill = {
     requires = mt_advance_electric_arc_process_steel
     unlock_building = mt_mechanized_sawmill
 }
+
+mt_advance_siemens_regenerative_tank_furnace_glass = {
+    age = age_1_traditions
+    requires = mt_advance_mechanized_sawmill
+    unlock_building = mt_advanced_glass_mill
+}

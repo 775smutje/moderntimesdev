@@ -30,3 +30,8 @@
   mt_mechanized_sawmill_desc: "A steam-powered industrial complex designed for the efficient mass processing of logs into usable timber."
   mt_mechanized_sawmill_maintenance: "Steam Saw Operation"
   mt_mechanized_sawmill_maintenance_desc: "Employs steam-driven saws and coal to maximize the output of construction timber and pit props."
+  mt_advanced_glass_mill_construction: "Advanced Glass Works Construction"
+  mt_advanced_glass_mill: "Advanced Glass Works"
+  mt_advanced_glass_mill_desc: "An industrial manufacturing complex designed for continuous melting and mass processing of glass."
+  mt_siemens_regenerative_tank_furnace_maintenance: "Tank Furnace Operation"
+  mt_siemens_regenerative_tank_furnace_maintenance_desc: "Employs gas-fired Siemens regenerative tank furnaces for high-volume, continuous glass melting."

@@ -1,0 +1,47 @@
+﻿mt_advanced_glass_mill = {
+    audio_tier = 5
+    is_foreign = no
+    pop_type = laborers
+    is_mill = yes
+    max_levels = mills_max_level
+    startup_ramp_target = mills_startup_ramp_target
+
+    category = basic_industry_category
+
+    employment_size = mills_employment
+
+
+    town = yes
+    city = yes
+    megalopolis = yes
+
+
+
+    build_time = mills_build_time
+
+    unique_production_methods = {
+        mt_siemens_regenerative_tank_furnace_maintenance = {
+            lumber = 0.25
+            sand = 6
+            stone = 0.3
+            tools = 1.8
+            coal = 1.2
+            alum = 0.16
+
+            produced = glass
+            output = 4
+
+            debug_max_profit = mills_profit_margin
+
+            category = mills_input
+        }
+    }
+
+    obsolete = glass_mill
+
+    construction_demand = mt_advanced_glass_mill_construction
+
+    raw_modifier = {
+        local_burghers_desired_pop = 0.1
+    }
+}

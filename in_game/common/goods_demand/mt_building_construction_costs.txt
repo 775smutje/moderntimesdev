@@ -42,3 +42,13 @@ mt_mechanized_sawmill_construction = {
 
     category = building_construction
 }
+
+mt_advanced_glass_mill_construction = {
+    lumber = 1
+    masonry = 1.5
+    tools = 4
+    steel = 5
+    glass = 3
+
+    category = building_construction
+}
