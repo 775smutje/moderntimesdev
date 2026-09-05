@@ -43,14 +43,12 @@
             coal = 25
             mt_electricity = 25
             produced = steel
-            output = 33.75
+            output = 38.75
 
             debug_max_profit = mills_profit_margin
             category = mills_input
         }
     }
-
-    obsolete = steel_mill
 
     construction_demand = mt_advanced_steel_mill_construction
 }

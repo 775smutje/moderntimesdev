@@ -29,15 +29,13 @@
             alum = 0.16
 
             produced = glass
-            output = 4
+            output = 6.25
 
             debug_max_profit = mills_profit_margin
 
             category = mills_input
         }
     }
-
-    obsolete = glass_mill
 
     construction_demand = mt_advanced_glass_mill_construction
 

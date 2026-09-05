@@ -28,7 +28,7 @@
         mt_mechanized_sawmill_maintenance = {
             tools = 2
             produced = lumber
-            output = 2.7
+            output = 3.7
 
             debug_max_profit = mills_profit_margin
             category = mills_input
