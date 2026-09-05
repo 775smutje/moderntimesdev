@@ -19,8 +19,17 @@ mt_ministerial_governor_construction = {
 mt_power_plant_construction = {
     masonry = 4
     tools = 4
-    # steel = 6
+    steel = 6
     glass = 2
+
+    category = building_construction
+}
+
+mt_advanced_steel_mill_construction = {
+    masonry = 2
+    tools = 6
+    steel = 6
+    glass = 3
 
     category = building_construction
 }

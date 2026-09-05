@@ -8,3 +8,23 @@
 
     unlock_building = mt_coal_power_plant
 }
+
+mt_advance_bemessemer_steel = {
+    age = age_1_traditions
+
+    requires = written_alphabet
+
+    unlock_building = mt_advanced_steel_mill
+}
+
+mt_advance_siemens_martin_steel = {
+    age = age_1_traditions
+    requires = mt_advance_bemessemer_steel
+    unlock_production_method = mt_siemens_martin_steel_mill_maintenance
+}
+
+mt_advance_electric_arc_process_steel = {
+    age = age_1_traditions
+    requires = mt_advance_siemens_martin_steel
+    unlock_production_method = mt_electric_arc_process_steel_mill_maintenance
+}

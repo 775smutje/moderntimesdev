@@ -1,0 +1,53 @@
+﻿mt_advanced_steel_mill = {
+    audio_tier = 5
+    is_foreign = no
+    pop_type = laborers
+    is_mill = yes
+    max_levels = mills_max_level
+    startup_ramp_target = mills_startup_ramp_target
+
+    employment_size = mills_employment
+
+    category = basic_industry_category
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    build_time = mills_build_time
+
+    unique_production_methods = {
+        mt_bemessemer_steel_mill_maintenance = {
+            iron = 5
+            coal = 5
+            produced = steel
+            output = 6.75
+
+            debug_max_profit = mills_profit_margin
+            category = mills_input
+        }
+
+        mt_siemens_martin_steel_mill_maintenance = {
+            # Unlocked by mt_advance_siemens_martin_steel
+            iron = 10
+            coal = 10
+            produced = steel
+            output = 13.5
+
+            debug_max_profit = mills_profit_margin
+            category = mills_input
+        }
+
+        mt_electric_arc_process_steel_mill_maintenance = {
+            # Unlocked by mt_advance_electric_arc_process_steel
+            iron = 25
+            coal = 25
+            produced = steel
+            output = 33.75
+
+            debug_max_profit = mills_profit_margin
+            category = mills_input
+        }
+    }
+
+    construction_demand = mt_advanced_steel_mill_construction
+}
