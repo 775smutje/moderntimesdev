@@ -32,7 +32,7 @@
             coal = 10
             mt_electricity = 1.5
             produced = steel
-            output = 13.5
+            output = 16.5
 
             debug_max_profit = mills_profit_margin
             category = mills_input
@@ -44,7 +44,7 @@
             coal = 25
             mt_electricity = 15
             produced = steel
-            output = 58
+            output = 54
 
             debug_max_profit = mills_profit_margin
             category = mills_input

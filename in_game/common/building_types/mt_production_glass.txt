@@ -29,7 +29,7 @@
             alum = 0.16
 
             produced = glass
-            output = 5.5
+            output = 5.4
 
             debug_max_profit = mills_profit_margin
 
