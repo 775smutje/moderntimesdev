@@ -30,6 +30,7 @@
             # Unlocked by mt_advance_siemens_martin_steel
             iron = 10
             coal = 10
+            mt_electricity = 1.5
             produced = steel
             output = 13.5
 
@@ -41,9 +42,9 @@
             # Unlocked by mt_advance_electric_arc_process_steel
             iron = 25
             coal = 25
-            mt_electricity = 25
+            mt_electricity = 15
             produced = steel
-            output = 38.75
+            output = 58
 
             debug_max_profit = mills_profit_margin
             category = mills_input

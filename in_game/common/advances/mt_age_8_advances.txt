@@ -1,1 +1,8 @@
-﻿
+﻿mt_advance_electric_arc_process_steel = {
+    age = mt_age_8_pre_modernism
+
+    depth = 0
+    allow = { has_embraced_institution = institution:mt_heavy_industry }
+
+    unlock_production_method = mt_electric_arc_process_steel_mill_maintenance
+}
