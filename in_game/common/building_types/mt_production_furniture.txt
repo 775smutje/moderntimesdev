@@ -36,7 +36,7 @@
             mt_electricity = 4
 
             produced = furniture
-            output = 28
+            output = 21.70
 
             debug_max_profit = mt_factory_profit_margin
             category = mills_input
