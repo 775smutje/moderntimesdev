@@ -25,7 +25,7 @@
     }
 
     unique_production_methods = {
-        mt_mechanized_sawmill_maintenance = {
+        mt_steam_mechanized_sawmill_maintenance = {
             tools = 2
             produced = lumber
             output = 5.42

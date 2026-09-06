@@ -8,7 +8,7 @@
  mt_increase_birthrate_action_progress: "Growth Promotion: $VALUE|+=%$"
  mt_increase_birthrate_action_progress_wordier: "Monthly birth rate promotion in $target$: $VALUE|+=%$"
  mt_increase_birthrate_action_progress_tooltip: "Continuously encourages population growth in $target$ through state initiatives."
- mt_develop_location: "Develop Single Location"
+ mt_develop_location: "Develop Location"
  mt_develop_location_desc: "Concentrate administrative efforts on developing a specific single location."
  mt_develop_location_active: "Developing $target$"
  mt_develop_location_select_location: "Select Location for Development"
