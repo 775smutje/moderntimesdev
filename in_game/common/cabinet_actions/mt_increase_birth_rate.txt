@@ -40,7 +40,7 @@
     }
 
     location_modifier = {
-        local_population_growth = 0.05
+        local_population_growth = 0.02
     }
 
     map_marker = {

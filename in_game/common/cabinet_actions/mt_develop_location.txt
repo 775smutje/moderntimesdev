@@ -42,7 +42,7 @@
     }
 
     location_modifier = {
-        local_monthly_development = 0.1
+        local_monthly_development = 0.05
     }
 
     map_marker = {
