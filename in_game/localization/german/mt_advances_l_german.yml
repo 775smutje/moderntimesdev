@@ -19,3 +19,7 @@
  mt_advance_mechanized_sawmill_desc: "Der Einsatz von Dampfmaschinen und Gattersägen revolutioniert die Holzverarbeitung und steigert den Ertrag für die wachsenden Märkte drastisch."
  mt_advance_siemens_regenerative_tank_furnace_glass: "Siemens-Regenerativ-Wannenofen"
  mt_advance_siemens_regenerative_tank_furnace_glass_desc: "Durch die kontinuierliche Schmelze in gasbeheizten Wannenöfen mit Wärmerückgewinnung wird die Massenproduktion von Flach- und Hohlglas revolutioniert."
+ mt_advance_furniture_factory: "Dampfbetriebene Möbelproduktion"
+ mt_advance_furniture_factory_desc: "Der Einsatz von Dampfkraft ermöglicht die industrielle Herstellung von Möbeln in großen Mengen."
+ mt_advance_electric_furniture_production: "Elektrifizierte Möbelproduktion"
+ mt_advance_electric_furniture_production_desc: "Elektrische Antriebe ersetzen zunehmend Dampfkraft und ermöglichen eine effizientere Produktion."

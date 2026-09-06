@@ -17,12 +17,28 @@ mt_advance_bemessemer_steel = {
     unlock_building = mt_advanced_steel_mill
 }
 
+mt_advance_furniture_factory = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mechanized_sawmill
+
+    unlock_building = mt_furniture_factory
+}
+
 mt_advance_siemens_regenerative_tank_furnace_glass = {
     age = mt_age_7_victorian_era
 
     requires = mt_advance_mechanized_sawmill
 
     unlock_building = mt_advanced_glass_mill
+}
+
+mt_advance_siemens_martin_steel = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_bemessemer_steel
+
+    unlock_production_method = mt_siemens_martin_steel_mill_maintenance
 }
 
 mt_advance_electricity = {
@@ -33,10 +49,10 @@ mt_advance_electricity = {
     unlock_building = mt_coal_power_plant
 }
 
-mt_advance_siemens_martin_steel = {
+mt_advance_electric_furniture_production = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_bemessemer_steel
+    requires = mt_advance_electricity
 
-    unlock_production_method = mt_siemens_martin_steel_mill_maintenance
+    unlock_production_method = mt_electric_furniture_factory_maintenance
 }

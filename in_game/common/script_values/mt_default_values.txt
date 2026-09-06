@@ -4,7 +4,7 @@
 
 #laborers
 mt_power_plant_employment = 			0.4
-
+mt_factory_employment = 			    0.5
 
 
 ##########################################
@@ -20,4 +20,5 @@ mt_power_plant_build_time = 			500
 
 
 #Production Method profit margin targets (used by debug_max_profit)
-mt_power_plant_profit_margin = 0.25
+mt_power_plant_profit_margin =  0.25
+mt_factory_profit_margin =      0.45
