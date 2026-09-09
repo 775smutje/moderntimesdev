@@ -23,7 +23,7 @@
             output = 2.75
 
             debug_max_profit = mt_power_plant_profit_margin
-            category = mills_input
+            category = mt_power_plant_input
         }
     }
 

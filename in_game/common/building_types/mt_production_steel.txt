@@ -19,10 +19,10 @@
             iron = 5
             coal = 5
             produced = steel
-            output = 6.75
+            output = 7.25
 
-            debug_max_profit = mills_profit_margin
-            category = mills_input
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
         }
 
         mt_siemens_martin_steel_mill_maintenance = {
@@ -31,10 +31,10 @@
             coal = 10
             mt_electricity = 1.5
             produced = steel
-            output = 15.6
+            output = 16.68
 
-            debug_max_profit = mills_profit_margin
-            category = mills_input
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
         }
 
         mt_electric_arc_process_steel_mill_maintenance = {
@@ -43,10 +43,10 @@
             coal = 25
             mt_electricity = 15
             produced = steel
-            output = 54
+            output = 58
 
-            debug_max_profit = mills_profit_margin
-            category = mills_input
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
         }
     }
 

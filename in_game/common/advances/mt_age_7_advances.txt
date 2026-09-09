@@ -20,7 +20,7 @@ mt_advance_bemessemer_steel = {
 mt_advance_steam_tool_production = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_bemessemer_steel
+    requires = mt_advance_mechanized_sawmill
 
     unlock_building = mt_tool_factory
 }

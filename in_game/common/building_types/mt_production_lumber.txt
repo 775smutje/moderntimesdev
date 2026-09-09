@@ -28,10 +28,10 @@
         mt_steam_mechanized_sawmill_maintenance = {
             tools = 2
             produced = lumber
-            output = 5.42
+            output = 5.2
 
-            debug_max_profit = mills_profit_margin
-            category = mills_input
+            debug_max_profit = mt_rural_industry_profit_margin
+            category = building_maintenance
         }
     }
 

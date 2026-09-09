@@ -16,19 +16,17 @@
 
     unique_production_methods = {
         mt_siemens_regenerative_tank_furnace_maintenance = {
-            lumber = 0.25
-            sand = 6
-            stone = 0.3
-            tools = 1.8
-            coal = 1.2
-            alum = 0.16
+            sand = 6 # 0.5
+            stone = 0.3 # 1
+            tools = 1.8 # 3
+            coal = 1.2 # 2
+            alum = 0.2 # 3
 
-            produced = glass
-            output = 5.4
+            produced = glass # 3
+            output = 5.67
 
-            debug_max_profit = mills_profit_margin
-
-            category = mills_input
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
         }
     }
 

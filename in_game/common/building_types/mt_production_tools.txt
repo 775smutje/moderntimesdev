@@ -22,7 +22,7 @@
             output = 5.56
 
             debug_max_profit = mt_factory_profit_margin
-            category = mills_input
+            category = mt_factory_input
         }
     }
 
