@@ -4,5 +4,5 @@
     depth = 0
     allow = { has_embraced_institution = institution:mt_heavy_industry }
 
-    unlock_production_method = mt_electric_arc_process_steel_mill_maintenance
+    unlock_production_method = mt_electric_arc_process_steel_factory_maintenance
 }

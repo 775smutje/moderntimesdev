@@ -26,7 +26,7 @@ mt_power_plant_construction = {
     category = building_construction
 }
 
-mt_advanced_steel_mill_construction = {
+mt_steel_factory_construction = {
     masonry = 2
     tools = 6
     steel = 6

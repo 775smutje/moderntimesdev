@@ -14,7 +14,7 @@ mt_advance_bemessemer_steel = {
 
     requires = mt_advance_mechanized_sawmill
 
-    unlock_building = mt_advanced_steel_mill
+    unlock_building = mt_steel_factory
 }
 
 mt_advance_steam_tool_production = {
@@ -38,7 +38,7 @@ mt_advance_siemens_regenerative_tank_furnace_glass = {
 
     requires = mt_advance_mechanized_sawmill
 
-    unlock_building = mt_advanced_glass_mill
+    unlock_building = mt_advanced_glass_factory
 }
 
 mt_advance_siemens_martin_steel = {
@@ -46,7 +46,7 @@ mt_advance_siemens_martin_steel = {
 
     requires = mt_advance_bemessemer_steel
 
-    unlock_production_method = mt_siemens_martin_steel_mill_maintenance
+    unlock_production_method = mt_siemens_martin_steel_factory_maintenance
 }
 
 mt_advance_electricity = {
