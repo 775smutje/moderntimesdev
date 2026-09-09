@@ -43,3 +43,49 @@
         }
     }
 }
+
+mt_factory_max_level = {
+    add = {
+        desc = "BUILDING_LEVEL_BASE"
+        value = 1
+    }
+    add = {
+        desc = "BUILDING_LEVEL_DEVELOPMENT"
+        value = development
+        multiply = 0.25
+    }
+    add = {
+        desc = "BUILDING_LEVEL_POPULATION"
+        value = population
+        multiply = 0.1
+    }
+    if = {
+        limit = {
+            location_rank = location_rank:city
+        }
+        add = {
+            desc = "BUILDING_LEVEL_IS_CITY"
+            value = 2
+        }
+    }
+
+    if = {
+        limit = {
+            location_rank ?= location_rank:megalopolis
+        }
+        add = {
+            desc = "BUILDING_LEVEL_IS_MEGAPOLIS"
+            value = 5
+        }
+    }
+    if = {
+        limit = { market_access < 0.75 }
+        multiply = {
+            desc = "BUILDING_LEVEL_LOW_MARKET_ACCESS_PENALTY"
+            value = market_access
+            add = 0.25
+        }
+    }
+    min = 1
+
+}

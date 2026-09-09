@@ -1,0 +1,34 @@
+﻿mt_tool_factory = {
+    audio_tier = 6
+    is_foreign = no
+    pop_type = laborers
+    max_levels = mt_factory_max_level
+    startup_ramp_target = mt_factory_startup_ramp_target
+
+    employment_size = mt_factory_employment
+
+    category = basic_industry_category
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    build_time = mt_factory_build_time
+
+    unique_production_methods = {
+        mt_steam_steel_tool_production = {
+            steel = 2
+            lumber = 1
+            produced = tools
+            output = 5.56
+
+            debug_max_profit = mt_factory_profit_margin
+            category = mills_input
+        }
+    }
+
+    construction_demand = mt_tool_factory_construction
+
+    raw_modifier = {
+        local_burghers_desired_pop = 0.05
+    }
+}

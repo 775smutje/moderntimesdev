@@ -1,19 +1,18 @@
 ﻿mt_advanced_steel_mill = {
-    audio_tier = 5
+    audio_tier = 6
     is_foreign = no
     pop_type = laborers
-    is_mill = yes
-    max_levels = mills_max_level
-    startup_ramp_target = mills_startup_ramp_target
+    max_levels = mt_factory_max_level
+    startup_ramp_target = mt_factory_startup_ramp_target
 
-    employment_size = mills_employment
+    employment_size = mt_factory_employment
 
     category = basic_industry_category
     town = yes
     city = yes
     megalopolis = yes
 
-    build_time = mills_build_time
+    build_time = mt_factory_build_time
 
     unique_production_methods = {
         mt_bemessemer_steel_mill_maintenance = {

@@ -32,6 +32,7 @@
         global_sugar_pop_demand     = 2.0
         global_tea_pop_demand       = 2.0
         global_fruit_pop_demand = 2.0
+        global_lumber_pop_demand = 1.5
     }
 
     mercenaries = -1.0
@@ -93,6 +94,7 @@ mt_age_8_pre_modernism = {
         global_coffee_pop_demand    = 2.5
         global_sugar_pop_demand     = 2.5
         global_tea_pop_demand       = 2.5
+        global_lumber_pop_demand = 2
     }
 
     mercenaries = -1.0
@@ -154,6 +156,7 @@ mt_age_9_modernism = {
         global_coffee_pop_demand    = 4.0
         global_sugar_pop_demand     = 4.0
         global_tea_pop_demand       = 4.0
+        global_lumber_pop_demand = 2.5
     }
 
     mercenaries = -1.0

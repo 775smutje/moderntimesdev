@@ -11,12 +11,14 @@ mt_factory_employment = 			    0.5
 #Building Ramp Targets
 ##########################################
 mt_power_plant_startup_ramp_target =    80
+mt_factory_startup_ramp_target =        130
 
 
 ############################
 #Building times
 ############################
 mt_power_plant_build_time = 			500
+mt_factory_build_time = 		    	750
 
 
 #Production Method profit margin targets (used by debug_max_profit)

@@ -42,3 +42,8 @@
   mt_steam_furniture_factory_maintenance_desc: "Der Einsatz von Dampfmaschinen ermöglicht eine mechanisierte und effizientere Herstellung von Möbeln."
   mt_electric_furniture_factory_maintenance: "Elektrifizierte Möbelproduktion"
   mt_electric_furniture_factory_maintenance_desc: "Der Einsatz elektrischer Maschinen ermöglicht eine effizientere und flexiblere industrielle Möbelproduktion."
+  mt_tool_factory_construction: "REPLACE_ME"
+  mt_tool_factory: "REPLACE_ME"
+  mt_tool_factory_desc: "REPLACE_ME"
+  mt_steam_steel_tool_production: "REPLACE_ME"
+  mt_steam_steel_tool_production_desc: "REPLACE_ME"

@@ -42,3 +42,8 @@
  mt_steam_furniture_factory_maintenance_desc: "증기 엔진을 활용하면 가구 생산을 더욱 효율적이고 기계화할 수 있습니다."
  mt_electric_furniture_factory_maintenance: "전기 기계 활용 가구 생산"
  mt_electric_furniture_factory_maintenance_desc: "전기 기계를 활용하면 산업용 가구를 보다 효율적이고 유연하게 생산할 수 있습니다."
+ mt_tool_factory_construction: "REPLACE_ME"
+ mt_tool_factory: "REPLACE_ME"
+ mt_tool_factory_desc: "REPLACE_ME"
+ mt_steam_steel_tool_production: "REPLACE_ME"
+ mt_steam_steel_tool_production_desc: "REPLACE_ME"

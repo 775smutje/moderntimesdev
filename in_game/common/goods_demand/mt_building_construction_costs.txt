@@ -21,6 +21,7 @@ mt_power_plant_construction = {
     tools = 4
     steel = 6
     glass = 2
+    copper = 4
 
     category = building_construction
 }
@@ -58,6 +59,16 @@ mt_furniture_factory_construction = {
     masonry = 2
     tools = 5
     steel = 5
+    glass = 3
+
+    category = building_construction
+}
+
+mt_tool_factory_construction = {
+    lumber = 2
+    masonry = 2
+    tools = 6
+    steel = 7
     glass = 3
 
     category = building_construction

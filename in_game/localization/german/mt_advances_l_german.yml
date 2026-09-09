@@ -23,3 +23,5 @@
  mt_advance_furniture_factory_desc: "Der Einsatz von Dampfkraft ermöglicht die industrielle Herstellung von Möbeln in großen Mengen."
  mt_advance_electric_furniture_production: "Elektrifizierte Möbelproduktion"
  mt_advance_electric_furniture_production_desc: "Elektrische Antriebe ersetzen zunehmend Dampfkraft und ermöglichen eine effizientere Produktion."
+ mt_advance_steam_tool_production: "REPLACE_ME"
+ mt_advance_steam_tool_production_desc: "REPLACE_ME"
