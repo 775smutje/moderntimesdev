@@ -1,0 +1,2 @@
+﻿mt_power_plant_input = {}
+mt_factory_input = {}

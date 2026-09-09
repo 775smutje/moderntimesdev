@@ -38,7 +38,7 @@ mt_advance_siemens_regenerative_tank_furnace_glass = {
 
     requires = mt_advance_mechanized_sawmill
 
-    unlock_building = mt_advanced_glass_factory
+    unlock_building = mt_glass_factory
 }
 
 mt_advance_siemens_martin_steel = {

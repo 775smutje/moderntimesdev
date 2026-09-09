@@ -1,4 +1,4 @@
-﻿mt_advanced_glass_factory = {
+﻿mt_glass_factory = {
     audio_tier = 6
     is_foreign = no
     pop_type = laborers
@@ -16,13 +16,13 @@
 
     unique_production_methods = {
         mt_siemens_regenerative_tank_furnace_maintenance = {
-            sand = 6 # 0.5
-            stone = 0.3 # 1
-            tools = 1.8 # 3
-            coal = 1.2 # 2
-            alum = 0.2 # 3
+            sand = 6
+            stone = 0.3
+            tools = 1.8
+            coal = 1.2
+            alum = 0.2
 
-            produced = glass # 3
+            produced = glass
             output = 5.67
 
             debug_max_profit = mt_factory_profit_margin
