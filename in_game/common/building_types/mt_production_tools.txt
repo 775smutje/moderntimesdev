@@ -18,8 +18,9 @@
         mt_steam_steel_tool_production = {
             steel = 2
             lumber = 1
+            coal = 3.5
             produced = tools
-            output = 5.56
+            output = 8.94
 
             debug_max_profit = mt_factory_profit_margin
             category = mt_factory_input

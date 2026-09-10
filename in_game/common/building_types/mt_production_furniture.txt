@@ -19,9 +19,10 @@
             lumber = 5
             dyes = 0.5
             tools = 1
+            coal = 2
 
             produced = furniture
-            output = 6
+            output = 7.98
 
             debug_max_profit = mt_factory_profit_margin
             category = mt_factory_input

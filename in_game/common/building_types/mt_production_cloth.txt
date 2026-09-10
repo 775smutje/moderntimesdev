@@ -1,0 +1,48 @@
+﻿mt_textile_factory = {
+    audio_tier = 6
+    is_foreign = no
+    pop_type = laborers
+    max_levels = mt_factory_max_level
+    startup_ramp_target = mt_factory_startup_ramp_target
+
+    employment_size = mt_factory_employment
+
+    category = basic_industry_category
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    build_time = mt_factory_build_time
+
+    unique_production_methods = {
+        mt_steam_cotton_textile_maintenance = {
+            cotton = 3.5
+            dyes = 0.5
+            coal = 2
+
+            produced = cloth
+            output = 5.67
+
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
+        }
+
+        mt_electric_cotton_textile_maintenance = {
+            cotton = 3.5
+            dyes = 0.5
+            mt_electricity = 4
+
+            produced = cloth
+            output = 5.67
+
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
+        }
+    }
+
+    construction_demand = mt_textile_factory_construction
+
+    raw_modifier = {
+        local_burghers_desired_pop = 0.1
+    }
+}

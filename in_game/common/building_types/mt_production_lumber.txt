@@ -27,8 +27,9 @@
     unique_production_methods = {
         mt_steam_mechanized_sawmill_maintenance = {
             tools = 2
+            coal = 3
             produced = lumber
-            output = 5.2
+            output = 10.4
 
             debug_max_profit = mt_rural_industry_profit_margin
             category = building_maintenance

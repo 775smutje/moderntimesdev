@@ -9,14 +9,6 @@
     unlock_building = mt_mechanized_sawmill
 }
 
-mt_advance_bemessemer_steel = {
-    age = mt_age_7_victorian_era
-
-    requires = mt_advance_mechanized_sawmill
-
-    unlock_building = mt_steel_factory
-}
-
 mt_advance_steam_tool_production = {
     age = mt_age_7_victorian_era
 
@@ -39,6 +31,38 @@ mt_advance_siemens_regenerative_tank_furnace_glass = {
     requires = mt_advance_mechanized_sawmill
 
     unlock_building = mt_glass_factory
+}
+
+mt_advance_victorian_building = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mechanized_sawmill
+
+    global_build_buildings_efficiency = 0.2
+}
+
+mt_advance_textile_factory = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_victorian_building
+
+    unlock_building = mt_textile_factory
+}
+
+mt_advance_paper_factory = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_victorian_building
+
+    unlock_building = mt_paper_factory
+}
+
+mt_advance_bemessemer_steel = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mechanized_sawmill
+
+    unlock_building = mt_steel_factory
 }
 
 mt_advance_siemens_martin_steel = {
@@ -64,3 +88,13 @@ mt_advance_electric_furniture_production = {
 
     unlock_production_method = mt_electric_furniture_factory_maintenance
 }
+
+mt_advance_electric__cotton_textile_production = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_electricity
+
+    unlock_production_method = mt_electric_cotton_textile_maintenance
+}
+
+# mark hook-in-points for culture advance trees

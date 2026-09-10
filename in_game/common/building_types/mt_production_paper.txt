@@ -1,0 +1,35 @@
+﻿mt_paper_factory = {
+	audio_tier = 6
+	is_foreign = no
+	pop_type = laborers
+	max_levels = mt_factory_max_level
+	startup_ramp_target = mt_factory_startup_ramp_target
+
+	employment_size = mt_factory_employment
+
+	category = basic_industry_category
+	town = yes
+	city = yes
+	megalopolis = yes
+
+	build_time = mt_factory_build_time
+
+	unique_production_methods = {
+		mt_steam_paper_production_maintenance = {
+			lumber = 4.4444
+			coal = 3
+
+			produced = paper
+			output = 4.5
+
+			debug_max_profit = mt_factory_profit_margin
+			category = mt_factory_input
+		}
+	}
+
+	construction_demand = mt_textile_factory_construction
+
+	raw_modifier = {
+		local_burghers_desired_pop = 0.1
+	}
+}
