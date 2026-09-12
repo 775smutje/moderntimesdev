@@ -1,0 +1,7 @@
+﻿mt_victorian_servants = {
+    age = mt_age_7_victorian_era
+    icon = scholasticism
+    for = adm
+
+    global_monthly_control = 0.001
+}
