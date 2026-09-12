@@ -21,19 +21,67 @@
             coal = 2
 
             produced = cloth
-            output = 5.67
+            output = 7.98
 
             debug_max_profit = mt_factory_profit_margin
             category = mt_factory_input
         }
 
         mt_electric_cotton_textile_maintenance = {
-            cotton = 3.5
-            dyes = 0.5
+            cotton = 7
+            dyes = 1.5
             mt_electricity = 4
 
             produced = cloth
-            output = 5.67
+            output = 22.72
+
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
+        }
+
+        mt_steam_wool_textile_maintenance = {
+            wool = 3.5
+            dyes = 0.5
+            coal = 2
+
+            produced = cloth
+            output = 7.13
+
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
+        }
+
+        mt_electric_wool_textile_maintenance = {
+            wool = 7
+            dyes = 1.5
+            mt_electricity = 4
+
+            produced = cloth
+            output = 21.03
+
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
+        }
+
+        mt_steam_fiber_crops_textile_maintenance = {
+            fiber_crops = 3.5
+            dyes = 0.5
+            coal = 2
+
+            produced = cloth
+            output = 6.28
+
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
+        }
+
+        mt_electric_fiber_crops_textile_maintenance = {
+            fiber_crops = 7
+            dyes = 1.5
+            mt_electricity = 4
+
+            produced = cloth
+            output = 19.33
 
             debug_max_profit = mt_factory_profit_margin
             category = mt_factory_input

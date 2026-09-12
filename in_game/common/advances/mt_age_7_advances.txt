@@ -89,12 +89,14 @@ mt_advance_electric_furniture_production = {
     unlock_production_method = mt_electric_furniture_factory_maintenance
 }
 
-mt_advance_electric__cotton_textile_production = {
+mt_advance_electric_textile_production = {
     age = mt_age_7_victorian_era
 
     requires = mt_advance_electricity
 
     unlock_production_method = mt_electric_cotton_textile_maintenance
+    unlock_production_method = mt_electric_wool_textile_maintenance
+    unlock_production_method = mt_electric_fiber_crops_textile_maintenance
 }
 
 # mark hook-in-points for culture advance trees

@@ -16,18 +16,18 @@
 
 	unique_production_methods = {
 		mt_steam_paper_production_maintenance = {
-			lumber = 4.4444
+			lumber = 7
 			coal = 3
 
 			produced = paper
-			output = 4.5
+			output = 11.96
 
 			debug_max_profit = mt_factory_profit_margin
 			category = mt_factory_input
 		}
 	}
 
-	construction_demand = mt_textile_factory_construction
+	construction_demand = mt_steel_factory_construction
 
 	raw_modifier = {
 		local_burghers_desired_pop = 0.1
