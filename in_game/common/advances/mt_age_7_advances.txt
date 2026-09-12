@@ -1,4 +1,24 @@
-﻿mt_advance_urbanism = {
+﻿######################################
+# pax britannica
+######################################
+
+mt_advance_pax_britannica = {
+    age = mt_age_7_victorian_era
+
+    depth = 0
+    allow = { has_embraced_institution = institution:mt_pax_britannica }
+
+    ai_weight = { add = 20 }
+
+    global_manpower_modifier = 0.1
+}
+
+
+######################################
+# urbanism
+######################################
+
+mt_advance_urbanism = {
     age = mt_age_7_victorian_era
 
     depth = 0
@@ -157,4 +177,18 @@ mt_advance_electric_textile_production = {
     unlock_production_method = mt_electric_fiber_crops_textile_maintenance
 }
 
-# mark hook-in-points for culture advance trees
+
+######################################
+# imperialism
+######################################
+
+mt_advance_imperialism = {
+    age = mt_age_7_victorian_era
+
+    depth = 0
+    allow = { has_embraced_institution = institution:mt_imperialism }
+
+    ai_weight = { add = 20 }
+
+    cultural_influence_modifier = 0.1
+}

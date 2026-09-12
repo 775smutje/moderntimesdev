@@ -9,6 +9,8 @@ mt_victorian_servants = {
     icon = scholasticism
     for = adm
 
+    requires = mt_advance_pax_britannica
+
     global_monthly_control = 0.001
 }
 
@@ -17,29 +19,17 @@ mt_victorian_accounting = {
     icon = court_accounting
     for = adm
 
+    requires = mt_victorian_servants
 
     court_spending_efficiency = 0.1
-}
-
-mt_victorian_states = {
-    age = mt_age_7_victorian_era
-    icon = expansionism
-    for = adm
-
-    global_integration_speed_modifier = 0.1
-}
-
-mt_victorian_urban_construction = {
-    age = mt_age_7_victorian_era
-    for = adm
-
-    global_urban_build_buildings_efficiency = 0.2
 }
 
 mt_victorian_bureaucracy = {
     age = mt_age_7_victorian_era
     icon = genoese_banking_traditions
     for = adm
+
+    requires = mt_victorian_accounting
 
     tax_income_efficiency = medium_tax_income_efficiency_bonus
     global_bureaucracy_maintenance_efficiency = 0.06
@@ -50,7 +40,19 @@ mt_victorian_government = {
     icon = road_building
     for = adm
 
+    requires = mt_victorian_accounting
+
     global_distance_from_capital_speed_propagation = 0.05
+}
+
+mt_victorian_states = {
+    age = mt_age_7_victorian_era
+    icon = expansionism
+    for = adm
+
+    requires = mt_advance_imperialism
+
+    global_integration_speed_modifier = 0.1
 }
 
 mt_victorian_national_armies = {
@@ -58,13 +60,26 @@ mt_victorian_national_armies = {
     icon = regimental_system
     for = adm
 
+    requires = mt_victorian_states
+
     army_maintenance_efficiency = 0.12
+}
+
+mt_victorian_urban_construction = {
+    age = mt_age_7_victorian_era
+    for = adm
+
+    requires = mt_advance_victorian_building
+
+    global_urban_build_buildings_efficiency = 0.2
 }
 
 mt_victorian_steam_mining = {
     age = mt_age_7_victorian_era
     icon = efficient_mining
     for = adm
+
+    requires = mt_victorian_urban_construction
 
     global_production_efficiency = medium_production_efficiency_bonus
 }
@@ -73,6 +88,8 @@ mt_victorian_merchants  = {
     age = mt_age_7_victorian_era
     for = adm
 
+    requires = mt_advance_victorian_trade_lanes
+
     global_merchant_power = 0.2
 }
 
@@ -80,6 +97,8 @@ mt_victorian_sea_control = {
     age = mt_age_7_victorian_era
     icon = expansionism
     for = adm
+
+    requires = mt_advance_victorian_navy
 
     anti_piracy_warfare_modifier = 0.25
 }
