@@ -23,5 +23,5 @@
  mt_advance_furniture_factory_desc: "The use of steam power enables the industrial production of furniture on a large scale."
  mt_advance_electric_furniture_production: "Electrified Furniture Production"
  mt_advance_electric_furniture_production_desc: "The use of electric machinery enables more efficient and flexible furniture production."
- mt_advance_steam_tool_production: "REPLACE_ME"
- mt_advance_steam_tool_production_desc: "REPLACE_ME"
+ mt_advance_steam_tool_production: "Improved Steam-Powered Tool Production"
+ mt_advance_steam_tool_production_desc: "Improved machinery and manufacturing processes increase the efficiency and precision of tool production."
