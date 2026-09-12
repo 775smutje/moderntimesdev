@@ -67,6 +67,7 @@
   mt_steam_fiber_crops_textile_maintenance_desc: "Der Einsatz von Dampfkraft ermöglicht die industrielle Verarbeitung pflanzlicher Fasern zu Textilien."
   mt_electric_fiber_crops_textile_maintenance: "Elektrifizierte Faserproduktion"
   mt_electric_fiber_crops_textile_maintenance_desc: "Elektrische Maschinen ermöglichen eine effizientere Verarbeitung pflanzlicher Fasern zu Textilien."mt_coal_mine_construction: "Bau eines Kohlebergwerks"
+  mt_coal_mine_construction: "Bau eines Kohlebergwerks"
   mt_coal_mine: "Kohlebergwerk"
   mt_coal_mine_desc: "Ein Bergwerk zur Förderung von Kohle für die wachsende Industrie."
   mt_steam_mechanized_coal_mine_maintenance: "Dampfmechanisierter Kohlebergbau"
