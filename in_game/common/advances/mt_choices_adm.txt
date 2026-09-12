@@ -1,8 +1,8 @@
-﻿############################
-# mt_age_7_victorian_era
-############################
+﻿# should be 10 for each
 
-# should be 10 for each
+######################################
+# mt_age_7_victorian_era (10/10)
+######################################
 
 mt_victorian_servants = {
     age = mt_age_7_victorian_era
