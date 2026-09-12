@@ -1,4 +1,4 @@
-﻿mt_advance_mechanized_sawmill = {
+﻿mt_advance_urbanism = {
     age = mt_age_7_victorian_era
 
     depth = 0
@@ -6,13 +6,37 @@
 
     ai_weight = { add = 20 }
 
+    global_laborers_pop_growth = 0.05
+}
+
+mt_advance_factory_economy = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_urbanism
+
+    global_production_efficiency = 0.1
+}
+
+mt_advance_victorian_building = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_urbanism
+
+    global_build_buildings_efficiency = 0.2
+}
+
+mt_advance_mechanized_sawmill = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_victorian_building
+
     unlock_building = mt_mechanized_sawmill
 }
 
 mt_advance_steam_tool_production = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_mechanized_sawmill
+    requires = mt_advance_factory_economy
 
     unlock_building = mt_tool_factory
 }
@@ -20,7 +44,7 @@ mt_advance_steam_tool_production = {
 mt_advance_furniture_factory = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_mechanized_sawmill
+    requires = mt_advance_steam_tool_production
 
     unlock_building = mt_furniture_factory
 }
@@ -28,23 +52,15 @@ mt_advance_furniture_factory = {
 mt_advance_siemens_regenerative_tank_furnace_glass = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_mechanized_sawmill
+    requires = mt_advance_steam_tool_production
 
     unlock_building = mt_glass_factory
-}
-
-mt_advance_victorian_building = {
-    age = mt_age_7_victorian_era
-
-    requires = mt_advance_mechanized_sawmill
-
-    global_build_buildings_efficiency = 0.2
 }
 
 mt_advance_textile_factory = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_victorian_building
+    requires = mt_advance_steam_tool_production
 
     unlock_building = mt_textile_factory
 }
@@ -52,7 +68,7 @@ mt_advance_textile_factory = {
 mt_advance_paper_factory = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_victorian_building
+    requires = mt_advance_steam_tool_production
 
     unlock_building = mt_paper_factory
 }
@@ -60,7 +76,7 @@ mt_advance_paper_factory = {
 mt_advance_bemessemer_steel = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_mechanized_sawmill
+    requires = mt_advance_factory_economy
 
     unlock_building = mt_steel_factory
 }
@@ -76,7 +92,7 @@ mt_advance_siemens_martin_steel = {
 mt_advance_electricity = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_bemessemer_steel
+    requires = mt_advance_siemens_martin_steel
 
     unlock_building = mt_coal_power_plant
 }
