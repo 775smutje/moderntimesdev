@@ -34,7 +34,16 @@ mt_advance_victorian_seafaring = {
     global_merchant_power = 0.2
 }
 
-mt_victorian_navy = {
+mt_advance_victorian_trade_lanes = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_victorian_seafaring
+
+    naval_range = 600
+    colonial_range = 800
+}
+
+mt_advance_victorian_navy = {
     age = mt_age_7_victorian_era
 
     requires = mt_advance_victorian_seafaring
@@ -48,6 +57,22 @@ mt_advance_mechanized_sawmill = {
     requires = mt_advance_victorian_building
 
     unlock_building = mt_mechanized_sawmill
+}
+
+mt_advance_coal_mine = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_victorian_building
+
+    unlock_building = mt_coal_mine
+}
+
+mt_advance_iron_mine = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_victorian_building
+
+    unlock_building = mt_iron_mine
 }
 
 mt_advance_steam_tool_production = {

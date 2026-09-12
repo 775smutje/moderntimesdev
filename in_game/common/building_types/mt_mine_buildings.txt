@@ -1,0 +1,77 @@
+﻿mt_coal_mine = {
+    audio_tier = 2
+    is_foreign = no
+    pop_type = laborers
+    max_levels = rural_building_cap
+    startup_ramp_target = rural_startup_ramp_target
+
+    employment_size = rural_peasant_produce_employment
+
+    category = rgo_building_category
+    rural_settlement = yes
+    town = no
+    city = no
+    megalopolis = no
+
+    build_time = rural_build_time
+
+    location_potential = {
+        OR = {
+            is_mining_rgo = yes
+        }
+    }
+
+    unique_production_methods = {
+        mt_steam_mechanized_coal_mine_maintenance = {
+            tools = 2
+            lumber = 1
+
+            produced = coal
+            output = 4.5
+
+            debug_max_profit = mt_mine_profit_margin
+            category = building_maintenance
+        }
+    }
+
+    construction_demand = mt_coal_mine_construction
+}
+
+mt_iron_mine = {
+    audio_tier = 2
+    is_foreign = no
+    pop_type = laborers
+    max_levels = rural_building_cap
+    startup_ramp_target = rural_startup_ramp_target
+
+    employment_size = rural_peasant_produce_employment
+
+    category = rgo_building_category
+    rural_settlement = yes
+    town = no
+    city = no
+    megalopolis = no
+
+    build_time = rural_build_time
+
+    location_potential = {
+        OR = {
+            is_mining_rgo = yes
+        }
+    }
+
+    unique_production_methods = {
+        mt_steam_mechanized_iron_mine_maintenance = {
+            tools = 2.5
+            lumber = 1.5
+
+            produced = iron
+            output = 3.9
+
+            debug_max_profit = mt_mine_profit_margin
+            category = building_maintenance
+        }
+    }
+
+    construction_demand = mt_iron_mine_construction
+}
