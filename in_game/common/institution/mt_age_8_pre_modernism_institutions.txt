@@ -104,7 +104,6 @@ mt_mechanized_warfare = {
                 has_game_rule = institution_spawn_fixed_historical
                 OR = {
                     this = location:verdun
-                    this = location:london
                 }
             }
             AND = {
