@@ -1,1 +1,47 @@
-﻿
+﻿######################################
+# space age
+######################################
+
+mt_advance_space_age = {
+    age = mt_age_9_modernism
+
+    depth = 0
+    allow = { has_embraced_institution = institution:mt_space_age }
+
+    ai_weight = { add = 20 }
+
+    global_monthly_control = 0.20
+}
+
+
+######################################
+# globalization
+######################################
+
+mt_advance_globalization = {
+    age = mt_age_9_modernism
+
+    depth = 0
+    allow = { has_embraced_institution = institution:mt_globalization }
+
+    ai_weight = { add = 20 }
+
+    global_max_rgo_size_modifier = 0.10
+    global_trade_center_power = 0.20
+}
+
+
+######################################
+# precision warfare
+######################################
+
+mt_advance_precision_warfare = {
+    age = mt_age_9_modernism
+
+    depth = 0
+    allow = { has_embraced_institution = institution:mt_precision_warfare }
+
+    ai_weight = { add = 20 }
+
+    global_soldiers_pop_growth = 0.15
+}

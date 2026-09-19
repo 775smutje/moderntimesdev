@@ -1,8 +1,63 @@
-﻿mt_advance_electric_arc_process_steel = {
+﻿######################################
+# mass ideologies
+######################################
+
+mt_advance_mass_ideologies = {
+    age = mt_age_8_pre_modernism
+
+    depth = 0
+    allow = { has_embraced_institution = institution:mt_mass_ideologies }
+
+    ai_weight = { add = 20 }
+
+    global_distance_from_capital_speed_propagation = 0.10
+}
+
+
+######################################
+# heavy industries
+######################################
+
+mt_advance_heavy_industry = {
     age = mt_age_8_pre_modernism
 
     depth = 0
     allow = { has_embraced_institution = institution:mt_heavy_industry }
 
+    ai_weight = { add = 20 }
+
+    global_max_rgo_size_modifier = 0.10
+}
+
+mt_advance_iron_based_processes = {
+    age = mt_age_8_pre_modernism
+
+    requires = mt_advance_heavy_industry
+
+    global_iron_output_modifier = 0.10
+}
+
+mt_advance_electric_arc_process_steel = {
+    age = mt_age_8_pre_modernism
+
+    requires = mt_advance_iron_based_processes
+
     unlock_production_method = mt_electric_arc_process_steel_factory_maintenance
+}
+
+
+######################################
+# mechanized warfare
+######################################
+
+mt_advance_mechanized_warfare = {
+    age = mt_age_8_pre_modernism
+
+    depth = 0
+    allow = { has_embraced_institution = institution:mt_mechanized_warfare }
+
+    ai_weight = { add = 20 }
+
+    global_manpower_modifier = 0.15
+    global_soldiers_pop_growth = 0.10
 }
