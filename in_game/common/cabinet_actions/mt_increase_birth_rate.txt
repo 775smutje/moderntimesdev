@@ -4,10 +4,8 @@
     allow_multiple = no
 
     potential = {
-        AND = {
-            num_locations > 12
-            has_advance = mt_advance_demographic_boost
-        }
+        num_locations > 12
+        has_advance = mt_advance_demographic_boost
     }
 
     allow = {
