@@ -65,7 +65,6 @@ mt_urbanism = {
                 has_game_rule = institution_spawn_fixed_historical
                 OR = {
                     this = location:manchester
-                    this = location:london
                 }
             }
             AND = {

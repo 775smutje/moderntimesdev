@@ -10,9 +10,41 @@ mt_advance_pax_britannica = {
 
     ai_weight = { add = 20 }
 
-    global_manpower_modifier = 0.1
+    monthly_army_tradition = 0.2
 }
 
+mt_advance_breech_loader ={
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_pax_britannica
+
+    artillery_bonus_vs_fort = 2
+}
+
+mt_advance_rifled_gun_barrels ={
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_pax_britannica
+
+    army_light_infantry_power = 0.25
+    army_heavy_infantry_power = 0.3
+}
+
+mt_advance_machine_gun ={
+    age = mt_age_7_victorian_era
+
+    requires =  mt_advance_rifled_gun_barrels
+
+    army_initiative = 0.3
+    land_morale = 0.2
+}
+mt_advance_mandatory_military_service ={
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_rifled_gun_barrels
+
+    global_manpower_modifier = 0.2
+}
 
 ######################################
 # urbanism

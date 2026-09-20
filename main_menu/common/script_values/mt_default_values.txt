@@ -4,7 +4,7 @@
 
 #laborers
 mt_power_plant_employment = 			0.4
-mt_factory_employment = 			    0.5
+mt_factory_employment = 			    1.5
 
 
 ##########################################
