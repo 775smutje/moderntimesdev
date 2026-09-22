@@ -29,7 +29,7 @@
     }
 
     modifier = {
-        local_cultural_influence = 2.5
+        local_cultural_influence = 1.25
         local_burghers_max_literacy = 20
         local_nobles_max_literacy = 20
         local_monthly_literacy = 0.5
