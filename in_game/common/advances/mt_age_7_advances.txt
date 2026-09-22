@@ -30,6 +30,31 @@ mt_advance_rifled_gun_barrels ={
     army_heavy_infantry_power = 0.3
 }
 
+mt_advance_gunboat_diplomacy = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_pax_britannica
+
+    global_sailors_modifier = 0.2
+}
+
+mt_advance_ship_propeller = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_gunboat_diplomacy
+
+    navy_movement_speed = 0.2
+}
+
+mt_advance_high_explosive_shells = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_ship_propeller
+
+    navy_heavy_ship_power = 0.2
+    navy_light_ship_power = 0.2
+}
+
 mt_advance_machine_gun ={
     age = mt_age_7_victorian_era
 
@@ -38,6 +63,7 @@ mt_advance_machine_gun ={
     army_initiative = 0.3
     land_morale = 0.2
 }
+
 mt_advance_mandatory_military_service ={
     age = mt_age_7_victorian_era
 

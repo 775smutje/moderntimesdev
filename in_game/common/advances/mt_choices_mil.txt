@@ -3,3 +3,39 @@
 ######################################
 # mt_age_7_victorian_era (0/10)
 ######################################
+
+mt_victorian_military_service = {
+    age = mt_age_7_victorian_era
+    for = mil
+
+    requires = mt_advance_mandatory_military_service
+
+    global_manpower_modifier = 0.15
+}
+
+mt_victorian_discipline = {
+    age = mt_age_7_victorian_era
+    for = mil
+
+    requires = mt_victorian_military_service
+
+    land_morale = 0.15
+}
+
+mt_victorian_workers_to_warriors = {
+    age = mt_age_7_victorian_era
+    for = mil
+
+    requires = mt_victorian_discipline
+
+    global_levy_size_modifier = 0.1
+}
+
+mt_victorian_elite_navy = {
+    age = mt_age_7_victorian_era
+    for = mil
+
+    requires = mt_victorian_workers_to_warriors
+
+    naval_morale_modifier = 0.1
+}
