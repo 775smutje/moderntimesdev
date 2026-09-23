@@ -50,15 +50,6 @@
     }
 
     ai_will_do = {
-        add = {
-            if = {
-                limit = {
-                    scope:actor = {
-                        is_subject = yes
-                    }
-                }
-                value = -1000
-            }
-        }
+        value = -1
     }
 }
