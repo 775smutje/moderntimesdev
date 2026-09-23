@@ -44,6 +44,33 @@ mt_advance_ship_propeller = {
     requires = mt_advance_gunboat_diplomacy
 
     navy_movement_speed = 0.2
+    naval_range = 1200
+}
+
+mt_advance_experimental_armoured_ships = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_ship_propeller
+
+    naval_damage_taken = -0.05
+    naval_morale_modifier = 0.1
+}
+
+mt_advance_steel_ships = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_experimental_armoured_ships
+
+    naval_damage_taken = -0.1
+}
+
+mt_advance_steam_powered_steel_ships = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_steel_ships
+
+    naval_damage_taken = -0.15
+    naval_range_modifier = 0.2
 }
 
 mt_advance_high_explosive_shells = {
@@ -51,8 +78,7 @@ mt_advance_high_explosive_shells = {
 
     requires = mt_advance_ship_propeller
 
-    navy_heavy_ship_power = 0.2
-    navy_light_ship_power = 0.2
+    naval_damage_done = 0.2
 }
 
 mt_advance_machine_gun ={

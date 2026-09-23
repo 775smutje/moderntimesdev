@@ -35,7 +35,16 @@ mt_victorian_elite_navy = {
     age = mt_age_7_victorian_era
     for = mil
 
-    requires = mt_victorian_workers_to_warriors
+    requires = mt_advance_ship_propeller
 
     naval_morale_modifier = 0.1
+}
+
+mt_victorian_navy_superiority = {
+    age = mt_age_7_victorian_era
+    for = mil
+
+    requires = mt_victorian_elite_navy
+
+    naval_range = 1500
 }
