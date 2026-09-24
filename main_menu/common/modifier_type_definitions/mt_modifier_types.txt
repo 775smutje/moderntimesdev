@@ -80,3 +80,175 @@ p_expensive_building_mt_age_9_modernism_cost_modifier = {
     percent = yes
     game_data = { category = country }
 }
+
+monthly_mt_laborers_estate_rebel_growth = {
+    color=bad
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_target_satisfaction = {
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_satisfaction_recovery = {
+    color=neutral
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_satisfaction_decay = {
+    color=neutral
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+# --- Steuern & Abgaben ---
+mt_laborers_estate_min_tax = {
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_max_tax={
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_levy_size = {
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+# --- Macht & Einfluss ---
+local_mt_laborers_estate_power = {
+    color=bad
+    percent=yes
+    game_data={
+        category=location
+    }
+}
+
+global_mt_laborers_estate_power = {
+    color=bad
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+base_mt_laborers_estate_power_modifier = {
+    color=bad
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+# --- Unruhe & Soziales ---
+local_mt_laborers_estate_unrest = {
+    color=bad
+    percent=yes
+    game_data={
+        category=location
+    }
+}
+
+mt_laborers_estate_cannot_marry = {
+    color=bad
+    boolean=yes
+    game_data={
+        category=country
+    }
+}
+
+# --- Parlament & Politik ---
+mt_laborers_estate_can_participate_in_parliament = {
+    boolean=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_blocked_from_parliament = {
+    boolean=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_agenda_impact = {
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+# --- Kabinett ---
+mt_laborers_estate_blocked_from_cabinet = {
+    color=bad
+    boolean=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_allowed_in_cabinet = {
+    boolean = yes
+    game_data = {
+        category = country
+    }
+}
+
+mt_laborers_estate_power_from_cabinet = {
+    color = bad
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+# --- Bau- & Wegerechte ---
+mt_laborers_estate_allowed_to_build_roads = {
+    boolean=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_allowed_to_build_rgo = {
+    boolean=yes
+    game_data={
+        category=country
+    }
+}
+
+# --- Militärführung ---
+mt_laborers_estate_blocked_from_leading_military = {
+    color=bad
+    boolean=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_laborers_estate_allowed_leading_military = {
+    boolean=yes
+    game_data={
+        category=country
+    }
+}
