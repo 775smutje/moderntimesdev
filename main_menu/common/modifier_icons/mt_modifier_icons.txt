@@ -148,3 +148,83 @@ mt_laborers_estate_blocked_from_leading_military = {
 mt_laborers_estate_allowed_leading_military = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
+
+local_mt_laborers_desired_pop_scaled = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_laborers_desired_pop = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_desired_pop_scaled = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_desired_pop = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_city_desired_pop_scaled = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_city_desired_pop = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_rural_desired_pop_scaled = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_rural_desired_pop = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_migration_allowed = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_laborers_migration_allowed = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_laborers_max_literacy = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_max_literacy = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_laborers_pop_growth = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_pop_growth = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_laborers_assimilation_blocked = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_assimilation_blocked = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_laborers_conversion_blocked = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_conversion_blocked = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_laborers_food_consumption = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_laborers_food_consumption = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}

@@ -1,5 +1,5 @@
 ﻿mt_laborers = {
-    color = pop_laborers
+    color = pop_mt_laborers
 
     editor = 1.0
 

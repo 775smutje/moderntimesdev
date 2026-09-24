@@ -1,7 +1,7 @@
 ﻿l_german:
  mt_laborers: "REPLACE_ME"
  mt_laborers_desc: "REPLACE_ME"
- mt_laborers_estate: "Arbeiter"
+ mt_laborers_estate: "Politische Arbeiter"
  mt_laborers_estate_desc: "REPLACE_ME"
  mt_laborers_estate_satisfaction: "Zufriedenheit der Arbeiter"
  mt_laborers_estate_power: "Macht der Arbeiter"
