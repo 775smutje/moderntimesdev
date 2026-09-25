@@ -1,0 +1,5 @@
+﻿mt_laborers_demand = {
+    hidden = yes
+    copy_from = pop_demand
+    category = pop_needs
+}

@@ -1,7 +1,7 @@
 ﻿mt_tool_factory = {
     audio_tier = 6
     is_foreign = no
-    pop_type = laborers
+    pop_type = mt_laborers
     max_levels = mt_factory_max_level
     startup_ramp_target = mt_factory_startup_ramp_target
 
