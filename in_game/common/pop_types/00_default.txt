@@ -93,10 +93,36 @@ burghers = {
 
 }
 
+mt_laborers = {
+	color = pop_mt_laborers
+
+	editor = 1.0
+
+	grow = yes
+
+	assimilation_conversion_factor = 0.8
+
+	pop_food_consumption = 1.2
+
+	city_graphics = 0.05
+
+	promote_to = soldiers
+	promote_to = burghers
+
+	has_cap = yes
+
+	promotion_factor = 1.5
+
+	migration_factor = 0.1
+
+	mt_laborers_estate = { }
 
 
-
-
+	literacy_impact = {
+		local_production_efficiency = medium_production_efficiency_bonus
+		local_max_rgo_size_modifier = 0.1
+	}
+}
 
 laborers = {
 	color = pop_laborers
