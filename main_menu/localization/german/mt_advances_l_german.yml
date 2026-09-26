@@ -115,3 +115,7 @@
  mt_advance_steel_ships_desc: "REPLACE_ME"
  mt_advance_steam_powered_steel_ships: "REPLACE_ME"
  mt_advance_steam_powered_steel_ships_desc: "REPLACE_ME"
+ mt_advance_government_concession: "REPLACE_ME"
+ mt_advance_government_concession_desc: "REPLACE_ME"
+ mt_advance_mt_laborers_citizen_rights: "REPLACE_ME"
+ mt_advance_mt_laborers_citizen_rights_desc: "REPLACE_ME"

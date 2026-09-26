@@ -276,3 +276,19 @@ mt_advance_imperialism = {
 
     cultural_influence_modifier = 0.1
 }
+
+mt_advance_government_concession = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_imperialism
+
+    mt_laborers_estate_target_satisfaction = 0.1
+}
+
+mt_advance_mt_laborers_citizen_rights = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_government_concession
+
+    unlock_estate_privilege = mt_citizen_rights
+}

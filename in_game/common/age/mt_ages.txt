@@ -10,7 +10,7 @@
     unique = {
         global_pop_conversion_speed_modifier = 0.50
         global_integration_speed_modifier = 0.50
-        mt_laborers_estate_target_satisfaction = -1.0
+        mt_laborers_estate_target_satisfaction = -0.6
         subject_loyalty = -50
     }
 
@@ -46,6 +46,7 @@
         nobles_estate = 0
         clergy_estate = 0
         burghers_estate = 0
+        mt_laborers_estate = 0
         peasants_estate = 0
         dhimmi_estate = 0
         tribes_estate = 0
@@ -56,6 +57,7 @@
         nobles_estate = 0
         clergy_estate = 0
         burghers_estate = 0
+        mt_laborers_estate = 0
         peasants_estate = 0
         dhimmi_estate = 0
         tribes_estate = 0
@@ -109,6 +111,7 @@ mt_age_8_pre_modernism = {
         nobles_estate = 0
         clergy_estate = 0
         burghers_estate = 0
+        mt_laborers_estate = 0
         peasants_estate = 0
         dhimmi_estate = 0
         tribes_estate = 0
@@ -119,6 +122,7 @@ mt_age_8_pre_modernism = {
         nobles_estate = 0
         clergy_estate = 0
         burghers_estate = 0
+        mt_laborers_estate = 0
         peasants_estate = 0
         dhimmi_estate = 0
         tribes_estate = 0
@@ -171,6 +175,7 @@ mt_age_9_modernism = {
         nobles_estate = 0
         clergy_estate = 0
         burghers_estate = 0
+        mt_laborers_estate = 0
         peasants_estate = 0
         dhimmi_estate = 0
         tribes_estate = 0
@@ -181,6 +186,7 @@ mt_age_9_modernism = {
         nobles_estate = 0
         clergy_estate = 0
         burghers_estate = 0
+        mt_laborers_estate = 0
         peasants_estate = 0
         dhimmi_estate = 0
         tribes_estate = 0

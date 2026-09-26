@@ -19,7 +19,7 @@
 
     satisfaction = {
         counter_espionage = 0.2
-        global_production_efficiency = 0.1
+        global_production_efficiency = 0.2
     }
 
     high_power = {

@@ -4,3 +4,5 @@
  mt_laborers_estate: "Politische Arbeiter Stand"
  mt_laborers_estate_desc: "REPLACE_ME"
  mt_laborers_demand: "REPLACE_ME"
+ mt_citizen_rights: "Bürgerrechte"
+ mt_citizen_rights_desc: "Gewährt euren Arbeitern Bürgerrechte."

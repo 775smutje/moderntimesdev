@@ -1,1 +1,12 @@
-﻿
+﻿mt_citizen_rights = {
+    estate = mt_laborers_estate
+
+    months = 6
+
+    country_modifier = {
+        monthly_towards_liberalism = societal_value_large_monthly_move
+        monthly_towards_humanist = societal_value_monthly_move
+        mt_laborers_estate_target_satisfaction = 0.25
+        nobles_estate_target_satisfaction = medium_privilege_target_satisfaction_penalty
+    }
+}
