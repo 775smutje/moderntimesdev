@@ -1,5 +1,5 @@
 ﻿mt_laborers_estate = {
-    color = pop_laborers
+    color = pop_mt_laborers
     power_per_pop = 1
     tax_per_pop = 1.5
     rival = -0.01

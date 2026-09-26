@@ -1,3 +1,3 @@
 ﻿l_german:
- mt_laborers_estate_satisfaction: "[ShowEstateTypeName('mt_laborers_estate')] [estate_satisfaction|e]"
- mt_laborers_estate_power: "[ShowEstateTypeName('mt_laborers_estate')] [estate_power|e]"
+ mt_laborers_estate_satisfaction: "Politische Arbeiter Zufriedenheit"
+ mt_laborers_estate_power: "Politische Arbeiter Macht"
