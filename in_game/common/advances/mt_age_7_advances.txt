@@ -292,3 +292,27 @@ mt_advance_mt_laborers_citizen_rights = {
 
     unlock_estate_privilege = mt_citizen_rights
 }
+
+mt_advance_mt_laborers_work_safety = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_government_concession
+
+    unlock_estate_privilege = mt_work_safety
+}
+
+mt_advance_mt_laborers_workers_rights = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mt_laborers_work_safety
+
+    unlock_estate_privilege = mt_workers_rights
+}
+
+mt_advance_mt_laborers_workers_representatives = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mt_laborers_workers_rights
+
+    unlock_estate_privilege = mt_workers_representatives
+}

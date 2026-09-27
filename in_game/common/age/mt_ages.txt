@@ -10,7 +10,7 @@
     unique = {
         global_pop_conversion_speed_modifier = 0.50
         global_integration_speed_modifier = 0.50
-        mt_laborers_estate_target_satisfaction = -0.6
+        mt_laborers_estate_target_satisfaction = -1.0
         subject_loyalty = -50
     }
 
