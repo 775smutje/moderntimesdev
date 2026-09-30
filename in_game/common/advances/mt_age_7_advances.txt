@@ -316,3 +316,11 @@ mt_advance_mt_laborers_workers_representatives = {
 
     unlock_estate_privilege = mt_workers_representatives
 }
+
+mt_advance_mt_laborers_political_party_right = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mt_laborers_workers_representatives
+
+    unlock_estate_privilege = mt_workers_political_party_right
+}

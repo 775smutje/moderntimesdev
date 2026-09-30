@@ -12,3 +12,5 @@
  mt_workers_rights_desc: "REPLACE_ME"
  mt_workers_representatives: "REPLACE_ME"
  mt_workers_representatives_desc: "REPLACE_ME"
+ mt_workers_political_party_right: "Parteienrecht"
+ mt_workers_political_party_right_desc: "Gewährt das Recht Parteien zu gründen, sich zu organisieren und am Parlament teilzunehmen."

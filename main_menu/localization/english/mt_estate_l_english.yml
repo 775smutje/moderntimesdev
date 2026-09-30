@@ -12,3 +12,5 @@
  mt_workers_rights_desc: "REPLACE_ME"
  mt_workers_representatives: "REPLACE_ME"
  mt_workers_representatives_desc: "REPLACE_ME"
+ mt_workers_political_party_right: "Right to Form Political Parties"
+ mt_workers_political_party_right_desc: "Guarantees the right to form political parties, to organize, and to participate in the legislature."

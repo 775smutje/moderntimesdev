@@ -7,7 +7,7 @@
         monthly_towards_liberalism = societal_value_large_monthly_move
         monthly_towards_humanist = societal_value_monthly_move
 
-        mt_laborers_estate_target_satisfaction = 0.25
+        mt_laborers_estate_target_satisfaction = 0.15
         global_mt_laborers_estate_power = 0.05
 
         nobles_estate_target_satisfaction = medium_privilege_target_satisfaction_penalty
@@ -38,7 +38,7 @@ mt_workers_rights = {
         monthly_towards_liberalism = societal_value_monthly_move
         monthly_towards_humanist = societal_value_monthly_move
 
-        mt_laborers_estate_target_satisfaction = 0.25
+        mt_laborers_estate_target_satisfaction = 0.15
         global_mt_laborers_estate_power = 0.15
 
         nobles_estate_target_satisfaction = tiny_privilege_target_satisfaction_penalty
@@ -53,10 +53,24 @@ mt_workers_representatives = {
     country_modifier = {
         mt_laborers_estate_allowed_in_cabinet = yes
 
-        mt_laborers_estate_target_satisfaction = 0.25
+        mt_laborers_estate_target_satisfaction = 0.3
         global_mt_laborers_estate_power = 0.2
 
         nobles_estate_target_satisfaction = medium_privilege_target_satisfaction_penalty
     }
+}
 
+mt_workers_political_party_right = {
+    estate = mt_laborers_estate
+
+    months = 36
+
+    country_modifier = {
+        mt_laborers_estate_can_participate_in_parliament = yes
+
+        mt_laborers_estate_target_satisfaction = 0.3
+        global_mt_laborers_estate_power = 0.3
+
+        nobles_estate_target_satisfaction = medium_privilege_target_satisfaction_penalty
+    }
 }
