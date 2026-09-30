@@ -1,9 +1,0 @@
-texticon = {
-    icon = mt_laborers
-    iconsize = {
-        texture = "gfx/interface/icons/pops/mt_laborers.dds"
-        size = { 18 18 }
-        offset = { 2 2 }
-        fontsize = 16
-    }
-}
