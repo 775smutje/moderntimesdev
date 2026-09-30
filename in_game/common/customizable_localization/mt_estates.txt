@@ -1,0 +1,8 @@
+﻿mt_laborers_estate = {
+    type = country
+
+    text = {
+        localization_key = mt_laborers_estate
+        fallback = yes
+    }
+}
