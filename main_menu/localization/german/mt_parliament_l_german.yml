@@ -1,0 +1,6 @@
+﻿l_german:
+ promote_mt_laborers_member_passed.tt: "Ein Mitglied des [ShowEstateTypeName('mt_laborers_estate')] wird erscheinen."
+ mt_expand_steel_industry: "Stahlindustrie ausbauen"
+ mt_expand_steel_industry_desc: "Wir müssen den Ausbau unserer Stahlindustrie fördern."
+ mt_promote_laborers_member: "Rechte der Arbeiter födern"
+ mt_promote_laborers_member_desc: "Wir brauchen mehr Repräsentanten aus der Arbeiterschaft."

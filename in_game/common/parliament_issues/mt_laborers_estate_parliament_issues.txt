@@ -1,0 +1,91 @@
+﻿mt_expand_steel_industry = {
+    estate = mt_laborers_estate
+
+    modifier_when_in_debate = {
+        global_steel_output_modifier = 0.5
+    }
+
+    allow = {
+        has_advance = mt_advance_bemessemer_steel
+    }
+    chance = {
+        add = 3
+    }
+
+    on_debate_passed = {
+        ordered_owned_location = {
+            order_by = population
+            max = {
+                value = num_provinces
+                multiply = 0.1
+                add = 1
+            }
+            check_range_bounds = no
+            limit = {
+                OR = {
+                    location_rank = location_rank:town
+                    location_rank = location_rank:city
+                    location_rank = location_rank:megalopolis
+                }
+            }
+            construct_building = {
+                building_type = building_type:mt_steel_factory
+                cost_multiplier = 0.5
+                cost_multiplier_reason = "game_concept_parliament_issue"
+            }
+
+        }
+    }
+    on_debate_failed = {
+        parliament_debate_failed_effect = yes
+    }
+}
+
+mt_promote_laborers_member = {
+    estate = mt_laborers_estate
+
+    modifier_when_in_debate = {
+        mt_laborers_estate_target_satisfaction = huge_permanent_target_satisfaction
+        mt_laborers_estate_satisfaction_recovery = 0.025
+        monthly_towards_plutocracy = societal_value_huge_monthly_move
+    }
+
+    chance = {
+        add = 1
+        add = {
+            if = {
+                limit = {
+                    has_estate_privilege = estate_privilege:mt_workers_political_party_right
+                }
+                value = 2
+            }
+        }
+        add = {
+            if = {
+                limit = {
+                    has_estate_privilege = estate_privilege:mt_workers_representatives
+                }
+                value = 2
+            }
+        }
+
+    }
+
+    on_debate_passed = {
+        custom_tooltip = promote_mt_laborers_member_passed.tt
+        hidden_effect = {
+            create_character = {
+                estate = estate_type:mt_laborers_estate
+                adm = { 50 80 }
+                dip = { 20 80 }
+                mil = { 10 50 }
+            }
+        }
+
+
+    }
+
+    on_debate_failed = {
+        parliament_debate_failed_effect = yes
+    }
+}
