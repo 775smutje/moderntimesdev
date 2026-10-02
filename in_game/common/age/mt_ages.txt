@@ -35,6 +35,9 @@
         global_fruit_pop_demand = 2.0
         global_lumber_pop_demand = 1.5
         global_steel_pop_demand = 1.5
+        global_copper_pop_demand = 1.5
+        global_iron_pop_demand = 1.5
+        global_coal_pop_demand = 2.0
     }
 
     mercenaries = -1.0

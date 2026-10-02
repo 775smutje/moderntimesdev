@@ -110,7 +110,7 @@ mt_advance_urbanism = {
 
     ai_weight = { add = 20 }
 
-    global_laborers_pop_growth = 0.02
+    global_mt_laborers_pop_growth = 0.02
 }
 
 mt_advance_factory_economy = {
