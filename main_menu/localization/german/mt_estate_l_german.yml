@@ -1,7 +1,7 @@
 ﻿l_german:
- mt_laborers: "Arbeiterschaft"
- mt_laborers_desc: "Die Arbeiterschaft bildet einen wachsenden Teil der Gesellschaft, trägt die industrielle Wirtschaft und fordert zunehmend soziale und politische Mitbestimmung."
- mt_laborers_estate: "Arbeiterstand"
+ mt_laborers: "Politische Arbeiterschaft"
+ mt_laborers_desc: "Die politische Arbeiterschaft bildet einen wachsenden Teil der Gesellschaft, trägt die industrielle Wirtschaft und fordert zunehmend soziale und politische Mitbestimmung."
+ mt_laborers_estate: "Politischer Arbeiterstand"
  mt_laborers_estate_desc: "Mit dem Wachstum der Arbeiterschaft entsteht ein eigener gesellschaftlicher Stand, der gemeinsame Interessen vertritt und zunehmend politische und wirtschaftliche Reformen fordert."
  mt_laborers_demand: "Forderungen der Arbeiterschaft"
  mt_citizen_rights: "Gesellschaftliche Gleichstellung"

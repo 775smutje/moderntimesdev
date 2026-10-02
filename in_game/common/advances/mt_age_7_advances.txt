@@ -299,7 +299,6 @@ mt_advance_government_concession = {
     requires = mt_advance_imperialism
 
     mt_laborers_estate_target_satisfaction = 0.1
-    burghers_estate_target_satisfaction = 0.1
 }
 
 mt_advance_mt_laborers_citizen_rights = {

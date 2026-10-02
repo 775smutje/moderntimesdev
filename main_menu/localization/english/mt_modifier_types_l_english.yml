@@ -110,3 +110,6 @@
  MODIFIER_TYPE_NAME_local_mt_laborers_conversion_blocked: "Local Laborer Conversion Blocked"
  MODIFIER_TYPE_DESC_local_mt_laborers_conversion_blocked: "Prevents Laborers from converting to another population type in this location."
  MODIFIER_TYPE_NAME_global_mt_laborers_assimilation_blocked: "Global Laborer Assimilation Blocked"
+ MODIFIER_TYPE_DESC_global_mt_laborers_assimilation_blocked: "Prevents the cultural or religious assimilation of laborers throughout the country."
+ MODIFIER_TYPE_NAME_local_mt_laborers_assimilation_blocked: "Local mt laborers assimilation blocked"
+ MODIFIER_TYPE_DESC_local_mt_laborers_assimilation_blocked: "Prevents the cultural or religious assimilation of laborers in this location."
