@@ -31,6 +31,7 @@ mt_steel_factory_construction = {
     tools = 6
     steel = 6
     glass = 3
+    copper = 1.5
 
     category = building_construction
 }
@@ -40,6 +41,7 @@ mt_mechanized_sawmill_construction = {
     tools = 3
     steel = 2
     glass = 0.5
+    copper = 0.8
 
     category = building_construction
 }
@@ -48,6 +50,7 @@ mt_coal_mine_construction = {
     lumber = 5
     tools = 2
     steel = 2
+    copper = 0.8
 
     category = building_construction
 }
@@ -56,6 +59,7 @@ mt_iron_mine_construction = {
     lumber = 5
     tools = 3
     steel = 3
+    copper = 0.8
 
     category = building_construction
 }
@@ -66,6 +70,7 @@ mt_advanced_glass_mill_construction = {
     tools = 4
     steel = 5
     glass = 3
+    copper = 1.2
 
     category = building_construction
 }
@@ -76,6 +81,7 @@ mt_furniture_factory_construction = {
     tools = 5
     steel = 5
     glass = 3
+    copper = 1.2
 
     category = building_construction
 }
@@ -86,6 +92,7 @@ mt_tool_factory_construction = {
     tools = 6
     steel = 7
     glass = 3
+    copper = 1.6
 
     category = building_construction
 }
@@ -96,6 +103,7 @@ mt_textile_factory_construction = {
     tools = 4
     steel = 4
     glass = 2
+    copper = 1.5
 
     category = building_construction
 }
@@ -105,6 +113,7 @@ mt_paper_factory_construction = {
     masonry = 2
     steel = 6
     tools = 4
+    copper = 1.2
 
     category = building_construction
 }

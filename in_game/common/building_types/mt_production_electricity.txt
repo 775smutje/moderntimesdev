@@ -1,7 +1,7 @@
 ﻿mt_coal_power_plant = {
     audio_tier = 5
     is_foreign = no
-    pop_type = laborers
+    pop_type = mt_laborers
     max_levels = mt_coal_power_plant_max_level
     startup_ramp_target = mt_power_plant_startup_ramp_target
 

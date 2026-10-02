@@ -1,0 +1,6 @@
+﻿l_korean:
+ promote_mt_laborers_member_passed.tt: "A skilled member of the [ShowEstateTypeName('mt_laborers_estate')] will appear."
+ mt_expand_steel_industry: "REPLACE_ME"
+ mt_expand_steel_industry_desc: "REPLACE_ME"
+ mt_promote_laborers_member: "REPLACE_ME"
+ mt_promote_laborers_member_desc: "REPLACE_ME"

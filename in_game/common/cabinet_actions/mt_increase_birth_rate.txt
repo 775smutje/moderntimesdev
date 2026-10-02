@@ -40,7 +40,7 @@
     }
 
     location_modifier = {
-        local_population_growth = 0.02
+        local_population_growth = 0.015
     }
 
     map_marker = {
@@ -48,15 +48,6 @@
     }
 
     ai_will_do = {
-        add = {
-            if = {
-                limit = {
-                    scope:actor = {
-                        is_subject = yes
-                    }
-                }
-                value = -1000
-            }
-        }
+        value = -1
     }
 }

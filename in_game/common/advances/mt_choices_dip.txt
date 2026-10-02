@@ -1,5 +1,23 @@
 ﻿# should be 10 for each
 
 ######################################
-# mt_age_7_victorian_era (0/10)
+# mt_age_7_victorian_era (2/10)
 ######################################
+
+mt_victorian_workers_could_be_worse_propaganda = {
+    age = mt_age_7_victorian_era
+    for = dip
+
+    requires = mt_advance_government_concession
+
+    mt_laborers_estate_target_satisfaction = 0.1
+}
+
+mt_victorian_workers_oppression = {
+    age = mt_age_7_victorian_era
+    for = dip
+
+    requires = mt_advance_imperialism
+
+    global_mt_laborers_estate_power = -0.2
+}

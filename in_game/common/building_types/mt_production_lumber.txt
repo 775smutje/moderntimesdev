@@ -1,7 +1,7 @@
 ﻿mt_mechanized_sawmill = {
     audio_tier = 2
     is_foreign = no
-    pop_type = laborers
+    pop_type = mt_laborers
     max_levels = rural_building_cap
     startup_ramp_target = rural_startup_ramp_target
 

@@ -30,6 +30,57 @@ mt_advance_rifled_gun_barrels ={
     army_heavy_infantry_power = 0.3
 }
 
+mt_advance_gunboat_diplomacy = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_pax_britannica
+
+    global_sailors_modifier = 0.2
+}
+
+mt_advance_ship_propeller = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_gunboat_diplomacy
+
+    navy_movement_speed = 0.2
+    naval_range = 1200
+}
+
+mt_advance_experimental_armoured_ships = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_ship_propeller
+
+    naval_damage_taken = -0.05
+    naval_morale_modifier = 0.1
+}
+
+mt_advance_steel_ships = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_experimental_armoured_ships
+
+    naval_damage_taken = -0.1
+}
+
+mt_advance_steam_powered_steel_ships = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_steel_ships
+
+    naval_damage_taken = -0.15
+    naval_range_modifier = 0.2
+}
+
+mt_advance_high_explosive_shells = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_ship_propeller
+
+    naval_damage_done = 0.2
+}
+
 mt_advance_machine_gun ={
     age = mt_age_7_victorian_era
 
@@ -38,6 +89,7 @@ mt_advance_machine_gun ={
     army_initiative = 0.3
     land_morale = 0.2
 }
+
 mt_advance_mandatory_military_service ={
     age = mt_age_7_victorian_era
 
@@ -58,7 +110,7 @@ mt_advance_urbanism = {
 
     ai_weight = { add = 20 }
 
-    global_laborers_pop_growth = 0.02
+    global_mt_laborers_pop_growth = 0.02
 }
 
 mt_advance_factory_economy = {
@@ -223,4 +275,76 @@ mt_advance_imperialism = {
     ai_weight = { add = 20 }
 
     cultural_influence_modifier = 0.1
+}
+
+mt_advance_victorian_government = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_imperialism
+
+    legislative_efficiency = 0.1
+}
+
+mt_advance_victorian_modern_state_governence = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_victorian_government
+
+    court_spending_efficiency = 0.1
+}
+
+mt_advance_government_concession = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_imperialism
+
+    mt_laborers_estate_target_satisfaction = 0.1
+}
+
+mt_advance_mt_laborers_citizen_rights = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_government_concession
+
+    unlock_estate_privilege = mt_citizen_rights
+}
+
+mt_advance_mt_laborers_recognition = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mt_laborers_citizen_rights
+
+    mt_laborers_estate_target_satisfaction = 0.1
+}
+
+mt_advance_mt_laborers_work_safety = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_government_concession
+
+    unlock_estate_privilege = mt_work_safety
+}
+
+mt_advance_mt_laborers_workers_rights = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mt_laborers_work_safety
+
+    unlock_estate_privilege = mt_workers_rights
+}
+
+mt_advance_mt_laborers_workers_representatives = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mt_laborers_workers_rights
+
+    unlock_estate_privilege = mt_workers_representatives
+}
+
+mt_advance_mt_laborers_political_party_right = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mt_laborers_workers_representatives
+
+    unlock_estate_privilege = mt_workers_political_party_right
 }
