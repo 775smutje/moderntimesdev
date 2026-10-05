@@ -328,7 +328,7 @@ mt_advance_mt_laborers_recognition = {
 mt_advance_mt_laborers_work_safety = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_government_concession
+    requires = mt_advance_mt_laborers_recognition
 
     unlock_estate_privilege = mt_work_safety
 }
