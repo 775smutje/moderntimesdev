@@ -203,6 +203,14 @@ mt_advance_siemens_regenerative_tank_furnace_glass = {
     unlock_building = mt_glass_factory
 }
 
+mt_advance_steel_frame_construction = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_factory_economy
+
+    global_construction_speed = 0.2
+}
+
 mt_advance_textile_factory = {
     age = mt_age_7_victorian_era
 
@@ -323,6 +331,14 @@ mt_advance_mt_laborers_work_safety = {
     requires = mt_advance_government_concession
 
     unlock_estate_privilege = mt_work_safety
+}
+
+mt_advance_mt_laborers_work_place_attraction = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mt_laborers_work_safety
+
+    non_rural_migration_attraction = 1.5
 }
 
 mt_advance_mt_laborers_workers_rights = {
