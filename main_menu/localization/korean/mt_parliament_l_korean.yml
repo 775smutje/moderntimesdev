@@ -1,6 +1,6 @@
 ﻿l_korean:
- promote_mt_laborers_member_passed.tt: "A skilled member of the [ShowEstateTypeName('mt_laborers_estate')] will appear."
- mt_expand_steel_industry: "REPLACE_ME"
- mt_expand_steel_industry_desc: "REPLACE_ME"
- mt_promote_laborers_member: "REPLACE_ME"
- mt_promote_laborers_member_desc: "REPLACE_ME"
+ promote_mt_laborers_member_passed.tt: "능력 있는 [ShowEstateTypeName('mt_laborers_estate')] 계층 인물이 출현합니다."
+ mt_expand_steel_industry: "철강 산업 확장"
+ mt_expand_steel_industry_desc: "우리는 철강 산업의 확장을 추진해야 합니다."
+ mt_promote_laborers_member: "노동자 권리 증진"
+ mt_promote_laborers_member_desc: "노동자 계층을 대표하는 사람들이 더 많이 필요합니다."
