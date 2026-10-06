@@ -1,0 +1,20 @@
+﻿mt_marxism = {
+    color = mt_religion_communism
+    group = mt_communism_group
+
+    language = german_language
+
+    ai_wants_convert = yes
+
+    enable = 9999.1.1
+
+    definition_modifier = {
+        global_pop_promotion_speed_modifier = 0.10
+        global_pop_conversion_speed_modifier = 0.10
+    }
+
+    opinions = {
+    }
+
+    tags = { catholic_gfx western_christian_gfx christian_gfx abrahamic_gfx }
+}
