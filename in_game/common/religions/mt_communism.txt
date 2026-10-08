@@ -2,7 +2,7 @@
     color = mt_religion_communism
     group = mt_communism_group
 
-    language = german_language
+    language = francique_dialect
 
     ai_wants_convert = yes
 
