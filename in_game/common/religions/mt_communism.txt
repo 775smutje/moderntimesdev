@@ -1,6 +1,6 @@
 ﻿mt_marxism = {
     color = mt_religion_communism
-    group = mt_communism_group
+    group = mt_communism
 
     language = francique_dialect
 

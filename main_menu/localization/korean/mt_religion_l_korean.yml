@@ -1,7 +1,7 @@
 ﻿l_korean:
- mt_communism_group: "Communism"
- mt_communism_group_ADJ: "REPLACE_ME"
- mt_communism_group_desc: "REPLACE_ME"
+ mt_communism: "Communism"
+ mt_communism_ADJ: "REPLACE_ME"
+ mt_communism_desc: "REPLACE_ME"
  mt_communism_group_god_name: "REPLACE_ME"
  mt_communism_group_sin_name: "REPLACE_ME"
  add_religious_aspect_mt_communism_group: "REPLACE_ME"
