@@ -1,0 +1,23 @@
+﻿yearly_country_pulse = {
+    on_actions = {
+        mt_political_ideology_yearly_pulse
+    }
+}
+
+mt_political_ideology_yearly_pulse = {
+    trigger = {
+        location:london = {
+            owner = ROOT
+        }
+
+        # Datum >= 1837
+    }
+
+    effect = {
+        location:london = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.1
+            }
+        }
+    }
+}
