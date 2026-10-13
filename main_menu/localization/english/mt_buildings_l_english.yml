@@ -77,3 +77,7 @@
   mt_iron_mine_desc: "A mine for extracting iron ore for iron and steel production."
   mt_steam_mechanized_iron_mine_maintenance: "Steam-Mechanized Iron Ore Mining"
   mt_steam_mechanized_iron_mine_maintenance_desc: "Steam engines and mechanized equipment enable more efficient iron ore extraction."
+  mt_marxist_club: "REPLACE_ME"
+  mt_marxist_club_desc: "REPLACE_ME"
+  mt_marxist_club_production_method: "REPLACE_ME"
+  mt_marxist_club_production_method_desc: "REPLACE_ME"

@@ -1,0 +1,35 @@
+﻿mt_marxist_club = {
+    audio_tier = 1
+    is_foreign = no
+    max_levels = 1
+    pop_type = clergy
+
+    conversion_religion = mt_marxism
+
+    employment_size = large_religious_building_employment
+
+    category = religious_category
+
+    rural_settlement = yes
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    build_time = religious_building_time
+    graphical_tags = { medium_religious }
+
+    unique_production_methods = {
+        mt_marxist_club_production_method = {
+            books = 1
+
+            category = building_maintenance
+            no_upkeep = yes
+        }
+    }
+
+    construction_demand = town_building_construction
+
+    modifier = {
+        building_missionary_effort = 0.1
+    }
+}

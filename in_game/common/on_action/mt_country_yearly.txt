@@ -1,10 +1,10 @@
 ﻿yearly_country_pulse = {
     on_actions = {
-        mt_political_ideology_yearly_pulse
+        mt_marxism_spawn
     }
 }
 
-mt_political_ideology_yearly_pulse = {
+mt_marxism_spawn = {
     trigger = {
         location:london = {
             owner = ROOT

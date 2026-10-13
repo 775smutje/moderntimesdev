@@ -12,16 +12,10 @@ mt_marxism_events.1 = {
         this = location:london
     }
 
-    # dynamic_historical_event = {
-    #     tag = BOH
-    #     from = 1837.1.1
-    #     to = 1837.12.31
-    #     monthly_chance = 100
-    # }
-
     immediate = {
-        every_pop = {
-            change_pop_religion = religion:mt_marxism
+        construct_building = {
+            instant = yes
+            building_type = building_type:mt_marxist_club
         }
     }
 
