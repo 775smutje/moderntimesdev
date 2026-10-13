@@ -5,6 +5,7 @@
 #laborers
 mt_power_plant_employment = 			0.4
 mt_factory_employment = 			    1.5
+mt_political_building_employment = 		0.05
 
 
 ##########################################
@@ -19,10 +20,12 @@ mt_factory_startup_ramp_target =        130
 ############################
 mt_power_plant_build_time = 			500
 mt_factory_build_time = 		    	750
+mt_political_building_build_time = 		25
 
 
 #Production Method profit margin targets (used by debug_max_profit)
-mt_mine_profit_margin =             0.20
-mt_power_plant_profit_margin =      0.25
-mt_rural_industry_profit_margin =   0.30
-mt_factory_profit_margin =          0.45
+mt_mine_profit_margin =                 0.20
+mt_power_plant_profit_margin =          0.25
+mt_rural_industry_profit_margin =       0.30
+mt_factory_profit_margin =              0.45
+mt_political_building_profit_margin =   0.50

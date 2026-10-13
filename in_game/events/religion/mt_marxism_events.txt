@@ -14,7 +14,6 @@ mt_marxism_events.1 = {
 
     immediate = {
         construct_building = {
-            instant = yes
             building_type = building_type:mt_marxist_club
         }
     }

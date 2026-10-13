@@ -2,25 +2,28 @@
     audio_tier = 1
     is_foreign = no
     max_levels = 1
-    pop_type = clergy
+    pop_type = mt_laborers
 
     conversion_religion = mt_marxism
 
-    employment_size = large_religious_building_employment
+    employment_size = mt_political_building_employment
 
-    category = religious_category
+    category = estate_category
+    estate = mt_laborers_estate
 
-    rural_settlement = yes
+    rural_settlement = no
     town = yes
     city = yes
     megalopolis = yes
 
-    build_time = religious_building_time
-    graphical_tags = { medium_religious }
+    build_time = mt_political_building_build_time
 
     unique_production_methods = {
         mt_marxist_club_production_method = {
-            books = 1
+            paper = 1
+
+            produced = books
+            output = 1
 
             category = building_maintenance
             no_upkeep = yes
@@ -30,6 +33,6 @@
     construction_demand = town_building_construction
 
     modifier = {
-        building_missionary_effort = 0.1
+        building_missionary_effort = 0.02
     }
 }
