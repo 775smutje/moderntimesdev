@@ -10,7 +10,8 @@ mt_political_ideology_yearly_pulse = {
             owner = ROOT
         }
 
-        # Datum >= 1837
+        # current_year >= 1848
+        current_year >= 1836
     }
 
     effect = {
