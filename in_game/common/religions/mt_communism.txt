@@ -16,9 +16,9 @@
         global_mt_laborers_food_consumption = -0.02
         global_production_efficiency = 0.05
 
-        global_nobles_pop_growth = -0.15
-        global_clergy_pop_growth = -0.15
-        global_burghers_pop_growth = -0.15
+        global_nobles_pop_growth = -0.3
+        global_clergy_pop_growth = -0.3
+        global_burghers_pop_growth = -0.3
     }
 
     opinions = {

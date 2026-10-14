@@ -4,6 +4,11 @@
         mt_marxism_spread_leipzig
         mt_marxism_spread_moscow
         mt_marxism_spread_berlin
+        mt_marxism_spread_paris
+        mt_marxism_spread_cologne
+        mt_marxism_spread_krakow
+        mt_marxism_spread_munich
+        mt_marxism_spread_hamburg
     }
 }
 
@@ -78,6 +83,101 @@ mt_marxism_spread_berlin = {
         location:berlin = {
             trigger_event_non_silently = {
                 id = mt_marxism_events.4
+            }
+        }
+    }
+}
+
+mt_marxism_spread_paris = {
+    trigger = {
+        location:paris = {
+            owner = ROOT
+        }
+
+        # current_year >= 1850
+        current_year >= 1838
+    }
+
+    effect = {
+        location:paris = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.5
+            }
+        }
+    }
+}
+
+mt_marxism_spread_cologne = {
+    trigger = {
+        location:cologne = {
+            owner = ROOT
+        }
+
+        # current_year >= 1851
+        current_year >= 1839
+    }
+
+    effect = {
+        location:cologne = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.6
+            }
+        }
+    }
+}
+
+mt_marxism_spread_krakow = {
+    trigger = {
+        location:krakow = {
+            owner = ROOT
+        }
+
+        # current_year >= 1851
+        current_year >= 1839
+    }
+
+    effect = {
+        location:krakow = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.7
+            }
+        }
+    }
+}
+
+mt_marxism_spread_munich = {
+    trigger = {
+        location:munich = {
+            owner = ROOT
+        }
+
+        # current_year >= 1852
+        current_year >= 1839
+    }
+
+    effect = {
+        location:munich = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.8
+            }
+        }
+    }
+}
+
+mt_marxism_spread_hamburg = {
+    trigger = {
+        location:hamburg = {
+            owner = ROOT
+        }
+
+        # current_year >= 1852
+        current_year >= 1839
+    }
+
+    effect = {
+        location:hamburg = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.9
             }
         }
     }
