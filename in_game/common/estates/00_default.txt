@@ -757,6 +757,43 @@ mt_laborers_estate = {
 			value = "opinion(scope:target)"
 			multiply = 0.05
 		}
+
+		add = {
+			desc = "ESTATE_OPINION_TARGET_B_ESTATE_POWER"
+			value = "scope:target.estate_power(estate_type:mt_laborers_estate)"
+			subtract = 0.2
+			multiply = 5
+		}
+
+		if = {
+			limit = {
+				government_type = government_type:republic
+				scope:target = { government_type = government_type:republic }
+			}
+			add = {
+				desc = "ESTATE_OPINION_BOTH_REPUBLIC"
+				value = 5
+			}
+		}
+
+		if = {
+			limit = {
+				is_embargoed_by = scope:target
+			}
+			add = {
+				desc = "ESTATE_OPINION_EMBARGOING_US"
+				value = -5
+			}
+		}
+
+		if = {
+			limit = {
+				"estate(estate_type:mt_laborers_estate)" = {
+					dominant_religion ?= { this = scope:target.religion }
+				}
+			}
+			add = { desc = "ESTATE_OPINION_SAME_ESTATE_RELIGION" value = 20 }
+		}
 	}
 }
 

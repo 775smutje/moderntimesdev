@@ -11,9 +11,20 @@
     definition_modifier = {
         global_pop_promotion_speed_modifier = 0.10
         global_pop_conversion_speed_modifier = 0.10
+
+        global_mt_laborers_pop_growth = 0.02
+        global_mt_laborers_food_consumption = -0.02
+        global_production_efficiency = 0.05
+
+        global_nobles_pop_growth = -0.15
+        global_clergy_pop_growth = -0.15
+        global_burghers_pop_growth = -0.15
     }
 
     opinions = {
+        catholic = negative
+        orthodox = negative
+        lutheran = neutral
     }
 
     tags = { catholic_gfx western_christian_gfx christian_gfx abrahamic_gfx }
