@@ -36,3 +36,41 @@
         building_missionary_effort = 0.02
     }
 }
+
+mt_marxist_press = {
+    audio_tier = 1
+    is_foreign = no
+    max_levels = 1
+    pop_type = mt_laborers
+
+    conversion_religion = mt_marxism
+
+    employment_size = mt_political_building_employment
+
+    category = government_category
+
+    rural_settlement = no
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    build_time = mt_political_building_build_time
+
+    unique_production_methods = {
+        mt_marxist_press_production_method = {
+            paper = 1
+
+            produced = books
+            output = 1
+
+            category = building_maintenance
+            no_upkeep = yes
+        }
+    }
+
+    construction_demand = town_building_construction
+
+    modifier = {
+        building_missionary_effort = 0.03
+    }
+}
