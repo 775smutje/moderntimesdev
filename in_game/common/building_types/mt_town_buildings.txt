@@ -1,0 +1,35 @@
+﻿mt_workers_construction_center = {
+    audio_tier = 2
+
+    is_foreign = no
+    max_levels = construction_center_max_level
+    pop_type = mt_laborers
+    forbidden_for_estates = yes
+
+    employment_size = construction_employment
+
+    category = infrastructure_category
+
+    town = yes
+    city = yes
+    megalopolis = yes
+
+
+    increase_per_level_cost = 0.5
+    build_time = government_build_time
+
+    unique_production_methods = {
+        mt_steel_construction_center_maintenance = {
+            masonry = 0.2
+            tools = 0.25
+            steel = 0.5
+            category = building_maintenance
+        }
+    }
+
+    construction_demand = mt_workers_contrusction_center_construction
+
+    modifier = {
+        max_constructions_at_same_time = 2
+    }
+}

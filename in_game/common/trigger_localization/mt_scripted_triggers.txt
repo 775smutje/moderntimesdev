@@ -1,0 +1,6 @@
+﻿mt_is_marxist_text = {
+    none = IS_PROTESTANT_TRIGGER
+    global = IS_PROTESTANT_TRIGGER
+    first = FIRST_IS_PROTESTANT_TRIGGER
+    third = THIRD_IS_PROTESTANT_TRIGGER
+}

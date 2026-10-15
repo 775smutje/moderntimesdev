@@ -141,3 +141,7 @@
  mt_advance_steel_frame_construction_desc: "REPLACE_ME"
  mt_advance_mt_laborers_work_place_attraction: "REPLACE_ME"
  mt_advance_mt_laborers_work_place_attraction_desc: "REPLACE_ME"
+ mt_advance_workers_construction_center: "REPLACE_ME"
+ mt_advance_workers_construction_center_desc: "REPLACE_ME"
+ mt_advance_communist_construction_center: "REPLACE_ME"
+ mt_advance_communist_construction_center_desc: "REPLACE_ME"

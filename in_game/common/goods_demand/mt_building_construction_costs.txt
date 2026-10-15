@@ -117,3 +117,14 @@ mt_paper_factory_construction = {
 
     category = building_construction
 }
+
+mt_workers_contrusction_center_construction = {
+    lumber = 1
+    masonry = 1
+    tools = 1
+    steel = 2
+    glass = 0.5
+    copper = 0.5
+
+    category = building_construction
+}

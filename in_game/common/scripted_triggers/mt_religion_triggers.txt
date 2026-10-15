@@ -1,0 +1,12 @@
+﻿mt_is_marxist_religion = {
+    has_tag = mt_marxism
+}
+
+mt_is_marxist = {
+    custom_description = {
+        text = mt_is_marxist_text
+        religion ?= {
+            mt_is_marxist_religion = yes
+        }
+    }
+}
