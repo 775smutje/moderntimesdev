@@ -18,8 +18,7 @@ mt_marxism_spawn = {
             owner = ROOT
         }
 
-        # current_year >= 1848
-        current_year >= 1836
+        current_year >= 1848
     }
 
     effect = {
@@ -37,8 +36,7 @@ mt_marxism_spread_leipzig = {
             owner = ROOT
         }
 
-        # current_year >= 1849
-        current_year >= 1837
+        current_year >= 1849
     }
 
     effect = {
@@ -56,8 +54,7 @@ mt_marxism_spread_moscow = {
             owner = ROOT
         }
 
-        # current_year >= 1849
-        current_year >= 1837
+        current_year >= 1849
     }
 
     effect = {
@@ -75,8 +72,7 @@ mt_marxism_spread_berlin = {
             owner = ROOT
         }
 
-        # current_year >= 1849
-        current_year >= 1837
+        current_year >= 1849
     }
 
     effect = {
@@ -94,8 +90,7 @@ mt_marxism_spread_paris = {
             owner = ROOT
         }
 
-        # current_year >= 1850
-        current_year >= 1838
+        current_year >= 1850
     }
 
     effect = {
@@ -113,8 +108,7 @@ mt_marxism_spread_cologne = {
             owner = ROOT
         }
 
-        # current_year >= 1851
-        current_year >= 1839
+        current_year >= 1851
     }
 
     effect = {
@@ -132,8 +126,7 @@ mt_marxism_spread_krakow = {
             owner = ROOT
         }
 
-        # current_year >= 1851
-        current_year >= 1839
+        current_year >= 1851
     }
 
     effect = {
@@ -151,8 +144,7 @@ mt_marxism_spread_munich = {
             owner = ROOT
         }
 
-        # current_year >= 1852
-        current_year >= 1839
+        current_year >= 1852
     }
 
     effect = {
@@ -170,8 +162,7 @@ mt_marxism_spread_hamburg = {
             owner = ROOT
         }
 
-        # current_year >= 1852
-        current_year >= 1839
+        current_year >= 1852
     }
 
     effect = {

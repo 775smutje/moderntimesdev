@@ -1,7 +1,3 @@
 ﻿mt_is_communist = {
     religion = religion:mt_marxism
 }
-
-mt_has_marxism_spawned = {
-    has_global_variable = mt_marxism_has_spawned_variable
-}

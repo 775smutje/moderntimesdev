@@ -378,12 +378,22 @@ mt_advance_mt_laborers_political_party_right = {
 # political
 ######################################
 
-mt_advance_marxist_propaganda = {
+mt_advance_political_influence = {
     age = mt_age_7_victorian_era
 
     depth = 0
+
+    ai_weight = { add = 20 }
+
+    global_pop_assimilation_speed_modifier = 0.1
+}
+
+mt_advance_marxist_propaganda = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_political_influence
     allow = {
-        mt_has_marxism_spawned = yes
+        current_year > 1850
     }
 
     unlock_building = mt_marxist_press

@@ -13,11 +13,6 @@ mt_marxism_events.1 = {
     }
 
     immediate = {
-        set_global_variable = {
-            name = mt_marxism_has_spawned_variable
-            value = yes
-        }
-
         construct_building = {
             building_type = building_type:mt_marxist_club
         }
