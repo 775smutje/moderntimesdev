@@ -145,3 +145,5 @@
  mt_advance_workers_construction_center_desc: "REPLACE_ME"
  mt_advance_communist_construction_center: "REPLACE_ME"
  mt_advance_communist_construction_center_desc: "REPLACE_ME"
+ mt_advance_marxist_propaganda: "Rote Propaganda"
+ mt_advance_marxist_propaganda_desc: "Ermöglicht uns durch die Rote Presse, Einfluss auf die politische Ausrichtung unserer Bevölkerung zu nehmen."

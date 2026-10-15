@@ -2,7 +2,7 @@
     age = mt_age_7_victorian_era
 
     potential = {
-        mt_is_marxist = yes
+        mt_is_communist = yes
     }
 
     requires = mt_advance_workers_construction_center

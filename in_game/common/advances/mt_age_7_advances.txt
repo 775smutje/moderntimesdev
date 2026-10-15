@@ -372,3 +372,19 @@ mt_advance_mt_laborers_political_party_right = {
 
     unlock_estate_privilege = mt_workers_political_party_right
 }
+
+
+######################################
+# political
+######################################
+
+mt_advance_marxist_propaganda = {
+    age = mt_age_7_victorian_era
+
+    depth = 0
+    allow = {
+        mt_has_marxism_spawned = yes
+    }
+
+    unlock_building = mt_marxist_press
+}

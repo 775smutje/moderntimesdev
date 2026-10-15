@@ -91,7 +91,6 @@ mt_communist_construction_center = {
     city = yes
     megalopolis = yes
 
-
     increase_per_level_cost = 0.5
     build_time = government_build_time
 
