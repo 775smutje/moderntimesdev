@@ -33,7 +33,7 @@
     construction_demand = town_building_construction
 
     modifier = {
-        building_missionary_effort = 0.04
+        building_missionary_effort = 0.1
     }
 }
 
@@ -49,7 +49,7 @@ mt_marxist_press = {
 
     category = government_category
 
-    rural_settlement = no
+    rural_settlement = yes
     town = yes
     city = yes
     megalopolis = yes
@@ -71,7 +71,7 @@ mt_marxist_press = {
     construction_demand = town_building_construction
 
     modifier = {
-        building_missionary_effort = 0.03
+        building_missionary_effort = 0.1
     }
 }
 
