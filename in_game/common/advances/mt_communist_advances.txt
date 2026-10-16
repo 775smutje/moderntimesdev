@@ -9,3 +9,15 @@
 
     unlock_building = mt_communist_construction_center
 }
+
+mt_advance_communist_marxist_foreign_influence_club = {
+    age = mt_age_7_victorian_era
+
+    potential = {
+        mt_is_communist = yes
+    }
+
+    requires = mt_advance_marxist_propaganda
+
+    unlock_building = mt_marxist_foreign_influence_club
+}

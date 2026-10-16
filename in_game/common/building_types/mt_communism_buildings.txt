@@ -109,3 +109,42 @@ mt_communist_construction_center = {
         max_constructions_at_same_time = 3
     }
 }
+
+mt_marxist_foreign_influence_club = {
+    audio_tier = 1
+    in_empty = owned
+    is_foreign = yes
+    max_levels = 2
+    pop_type = mt_laborers
+
+    category = religious_category
+    conversion_religion = mt_marxism
+
+    build_time = mt_political_building_build_time
+
+    employment_size = mt_political_building_employment
+    pop_size_created = mt_political_building_employment
+
+    rural_settlement = no
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    unique_production_methods = {
+        mt_marxist_foreign_influence_club_production_method = {
+            paper = 1
+
+            produced = books
+            output = 1
+
+            category = building_maintenance
+            no_upkeep = yes
+        }
+    }
+
+    construction_demand = town_building_construction
+
+    modifier = {
+        building_missionary_effort = 0.1
+    }
+}

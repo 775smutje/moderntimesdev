@@ -187,6 +187,15 @@ mt_advance_workers_construction_center = {
     unlock_building = mt_workers_construction_center
 }
 
+mt_advance_victorian_city_planning = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_workers_construction_center
+
+    global_max_rgo_size_modifier = 0.1
+    global_build_buildings_efficiency = 0.25
+}
+
 mt_advance_steam_tool_production = {
     age = mt_age_7_victorian_era
 
@@ -219,12 +228,28 @@ mt_advance_textile_factory = {
     unlock_building = mt_textile_factory
 }
 
+mt_advance_fine_cloth_factory = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_steam_tool_production
+
+    unlock_building = mt_fine_cloth_factory
+}
+
 mt_advance_paper_factory = {
     age = mt_age_7_victorian_era
 
     requires = mt_advance_steam_tool_production
 
     unlock_building = mt_paper_factory
+}
+
+mt_advance_early_publishing = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_paper_factory
+
+    unlock_building = mt_early_publisher
 }
 
 mt_advance_bemessemer_steel = {

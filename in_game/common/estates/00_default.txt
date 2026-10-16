@@ -715,7 +715,7 @@ burghers_estate = {
 mt_laborers_estate = {
 	color = pop_mt_laborers
 	power_per_pop = 1
-	tax_per_pop = 1.5
+	tax_per_pop = 42
 	rival = -0.01
 	alliance = 0.01
 

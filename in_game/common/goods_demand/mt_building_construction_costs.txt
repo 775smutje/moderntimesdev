@@ -128,3 +128,25 @@ mt_workers_contrusction_center_construction = {
 
     category = building_construction
 }
+
+mt_eraly_publisher_construction = {
+    lumber = 1
+    masonry = 1
+    tools = 2
+    steel = 2
+    glass = 0.5
+    copper = 0.5
+
+    category = building_construction
+}
+
+mt_fine_cloth_factory_construction = {
+    lumber = 2
+    masonry = 2
+    tools = 5
+    steel = 4
+    glass = 2
+    copper = 2
+
+    category = building_construction
+}
