@@ -17,7 +17,7 @@ mt_urbanism_plausible_location = {
         location_rank = location_rank:city
         location_rank = location_rank:megalopolis
     }
-    population > 150000
+    population > 15000
 
     owner = {
         societal_value:capital_economy_vs_traditional_economy < 0
@@ -27,7 +27,7 @@ mt_urbanism_plausible_location = {
 mt_pax_britannica_plausible_location = {
     has_institution = institution:levee_en_masse
     owner ?= { capital = root }
-    population > 200000
+    population > 20000
 
     owner = {
         societal_value:quality_vs_quantity > 0
