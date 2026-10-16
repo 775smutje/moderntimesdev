@@ -65,7 +65,4 @@ mt_globalization_plausible_location = {
 mt_precision_warfare_plausible_location = {
     has_institution = institution:mt_space_age
     average_location_literacy > 0.35
-    owner = {
-        societal_value:quality_vs_quantity > 0
-    }
 }
