@@ -119,6 +119,7 @@ mt_marxist_foreign_influence_club = {
 
     category = religious_category
     conversion_religion = mt_marxism
+    stronger_power_projection = yes
 
     build_time = mt_political_building_build_time
 
