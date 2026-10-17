@@ -24,7 +24,7 @@
             coal = 1
 
             produced = books
-            output = 4
+            output = 9.72
 
             debug_max_profit = mt_factory_profit_margin
             category = mt_factory_input

@@ -22,7 +22,7 @@
             coal = 2
 
             produced = fine_cloth
-            output = 4
+            output = 10.64
 
             debug_max_profit = mt_factory_profit_margin
             category = mt_factory_input
@@ -34,7 +34,7 @@
             coal = 2
 
             produced = fine_cloth
-            output = 4
+            output = 9.67
 
             debug_max_profit = mt_factory_profit_margin
             category = mt_factory_input
