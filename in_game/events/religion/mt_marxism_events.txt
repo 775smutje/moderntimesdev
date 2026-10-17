@@ -13,6 +13,10 @@ mt_marxism_events.1 = {
     }
 
     immediate = {
+        religion:mt_marxism = {
+            enable_religion = yes
+        }
+
         construct_building = {
             building_type = building_type:mt_marxist_club
         }
