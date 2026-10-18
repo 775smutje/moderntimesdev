@@ -49,7 +49,7 @@ mt_marxist_press = {
 
     category = government_category
 
-    rural_settlement = yes
+    rural_settlement = no
     town = yes
     city = yes
     megalopolis = yes
