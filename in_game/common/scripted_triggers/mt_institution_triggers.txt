@@ -7,7 +7,6 @@
 
     owner = {
         num_subjects >= 2
-        societal_value:absolutism_vs_liberalism < 0
     }
 }
 
@@ -17,21 +16,13 @@ mt_urbanism_plausible_location = {
         location_rank = location_rank:city
         location_rank = location_rank:megalopolis
     }
-    population > 150000
-
-    owner = {
-        societal_value:capital_economy_vs_traditional_economy < 0
-    }
+    population > 15
 }
 
 mt_pax_britannica_plausible_location = {
     has_institution = institution:levee_en_masse
     owner ?= { capital = root }
-    population > 200000
-
-    owner = {
-        societal_value:quality_vs_quantity > 0
-    }
+    population > 20
 }
 
 mt_heavy_industry_plausible_location = {
@@ -40,16 +31,13 @@ mt_heavy_industry_plausible_location = {
         location_rank = location_rank:city
         location_rank = location_rank:megalopolis
     }
-    population > 250000
-    owner = {
-        societal_value:capital_economy_vs_traditional_economy < 0
-    }
+    population > 25
 }
 
 mt_mass_ideologies_plausible_location = {
     has_institution = institution:mt_urbanism
-    population > 200000
-    average_location_literacy > 0.60
+    population > 20
+    average_location_literacy > 0.28
 }
 
 mt_mechanized_warfare_plausible_location = {
@@ -62,7 +50,7 @@ mt_mechanized_warfare_plausible_location = {
 mt_space_age_plausible_location = {
     has_institution = institution:mt_heavy_industry
     owner ?= { capital = root }
-    average_location_literacy > 0.85
+    average_location_literacy > 0.50
 }
 
 mt_globalization_plausible_location = {
@@ -71,13 +59,10 @@ mt_globalization_plausible_location = {
         location_rank = location_rank:city
         location_rank = location_rank:megalopolis
     }
-    population > 500000
+    population > 50
 }
 
 mt_precision_warfare_plausible_location = {
     has_institution = institution:mt_space_age
-    average_location_literacy > 0.90
-    owner = {
-        societal_value:quality_vs_quantity > 0
-    }
+    average_location_literacy > 0.35
 }

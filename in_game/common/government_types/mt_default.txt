@@ -1,0 +1,14 @@
+﻿mt_peoples_republic = {
+    heir_selection = mt_peoples_republic_5_years
+
+    map_color = mt_gov_peoples_republic
+
+    government_power = republican_tradition
+
+    default_character_estate = mt_laborers_estate
+
+    modifier = {
+        court_language_is_market_language_importance_modifier = 3
+        global_max_rgo_size_modifier = 0.1
+    }
+}

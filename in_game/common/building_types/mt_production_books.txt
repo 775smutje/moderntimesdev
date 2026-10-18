@@ -1,0 +1,39 @@
+﻿mt_early_publisher = {
+    audio_tier = 1
+    is_foreign = no
+    pop_type = mt_laborers
+    max_levels = mt_factory_max_level
+    startup_ramp_target = mt_factory_startup_ramp_target
+
+    employment_size = mt_factory_employment
+
+    category = consumer_goods_category
+    rural_settlement = no
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    build_time = mt_factory_build_time
+
+    unique_production_methods = {
+        mt_early_publisher_production = {
+            lead = 0.8
+            paper = 6
+            tools = 1
+            lumber = 1
+            coal = 1
+
+            produced = books
+            output = 9.72
+
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
+        }
+    }
+
+    construction_demand = mt_early_publisher_construction
+
+    modifier = {
+        local_mt_laborers_max_literacy = 0.1
+    }
+}

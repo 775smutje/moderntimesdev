@@ -1,0 +1,5 @@
+﻿mt_communism = {
+    color = mt_religion_communism
+    allow_slaves_of_same_group = no
+    convert_slaves_at_start = no
+}

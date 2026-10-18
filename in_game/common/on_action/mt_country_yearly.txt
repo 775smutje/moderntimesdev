@@ -1,0 +1,175 @@
+﻿yearly_country_pulse = {
+    on_actions = {
+        mt_marxism_spawn
+        mt_marxism_spread_leipzig
+        mt_marxism_spread_moscow
+        mt_marxism_spread_berlin
+        mt_marxism_spread_paris
+        mt_marxism_spread_cologne
+        mt_marxism_spread_krakow
+        mt_marxism_spread_munich
+        mt_marxism_spread_hamburg
+    }
+}
+
+mt_marxism_spawn = {
+    trigger = {
+        location:london = {
+            owner = ROOT
+        }
+
+        current_year >= 1848
+    }
+
+    effect = {
+        location:london = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.1
+            }
+        }
+    }
+}
+
+mt_marxism_spread_leipzig = {
+    trigger = {
+        location:leipzig = {
+            owner = ROOT
+        }
+
+        current_year >= 1849
+    }
+
+    effect = {
+        location:leipzig = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.2
+            }
+        }
+    }
+}
+
+mt_marxism_spread_moscow = {
+    trigger = {
+        location:moscow = {
+            owner = ROOT
+        }
+
+        current_year >= 1849
+    }
+
+    effect = {
+        location:moscow = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.3
+            }
+        }
+    }
+}
+
+mt_marxism_spread_berlin = {
+    trigger = {
+        location:berlin = {
+            owner = ROOT
+        }
+
+        current_year >= 1849
+    }
+
+    effect = {
+        location:berlin = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.4
+            }
+        }
+    }
+}
+
+mt_marxism_spread_paris = {
+    trigger = {
+        location:paris = {
+            owner = ROOT
+        }
+
+        current_year >= 1850
+    }
+
+    effect = {
+        location:paris = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.5
+            }
+        }
+    }
+}
+
+mt_marxism_spread_cologne = {
+    trigger = {
+        location:cologne = {
+            owner = ROOT
+        }
+
+        current_year >= 1851
+    }
+
+    effect = {
+        location:cologne = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.6
+            }
+        }
+    }
+}
+
+mt_marxism_spread_krakow = {
+    trigger = {
+        location:krakow = {
+            owner = ROOT
+        }
+
+        current_year >= 1851
+    }
+
+    effect = {
+        location:krakow = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.7
+            }
+        }
+    }
+}
+
+mt_marxism_spread_munich = {
+    trigger = {
+        location:munich = {
+            owner = ROOT
+        }
+
+        current_year >= 1852
+    }
+
+    effect = {
+        location:munich = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.8
+            }
+        }
+    }
+}
+
+mt_marxism_spread_hamburg = {
+    trigger = {
+        location:hamburg = {
+            owner = ROOT
+        }
+
+        current_year >= 1852
+    }
+
+    effect = {
+        location:hamburg = {
+            trigger_event_non_silently = {
+                id = mt_marxism_events.9
+            }
+        }
+    }
+}

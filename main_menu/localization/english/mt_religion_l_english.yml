@@ -1,0 +1,13 @@
+﻿l_english:
+ mt_communism: "Communism"
+ mt_communism_ADJ: "Communist"
+ mt_communism_desc: "Communism seeks to establish a classless society in which the means of production are collectively owned and the exploitation of one person by another is overcome."
+ mt_communism_group_god_name: "Communist Ideals"
+ mt_communism_group_sin_name: "Class Oppression"
+ add_religious_aspect_mt_communism_group: "Add Communist Tenet"
+ remove_religious_aspect_mt_communism_group: "Remove Communist Tenet"
+ change_religious_aspect_mt_communism_group: "Change Communist Tenet"
+ mt_marxism: "Marxism"
+ mt_marxism_ADJ: "Marxist"
+ mt_marxism_desc: "Marxism views history as a conflict between social classes and seeks to overcome capitalism in favor of a classless society."
+ religious_influence_mt_marxism: "Marxist Ideology"

@@ -10,7 +10,7 @@
     unique = {
         global_pop_conversion_speed_modifier = 0.50
         global_integration_speed_modifier = 0.50
-        mt_laborers_estate_target_satisfaction = -1.0
+        mt_laborers_estate_target_satisfaction = -0.25
         subject_loyalty = -50
     }
 
@@ -80,6 +80,7 @@ mt_age_8_pre_modernism = {
     unique = {
         global_pop_conversion_speed_modifier = 0.75
         global_integration_speed_modifier = 0.75
+        mt_laborers_estate_target_satisfaction = -0.50
         subject_loyalty = -75
     }
 
@@ -145,6 +146,7 @@ mt_age_9_modernism = {
     unique = {
         global_pop_conversion_speed_modifier = 1.00
         global_integration_speed_modifier = 1.00
+        mt_laborers_estate_target_satisfaction = -0.75
         subject_loyalty = -100
     }
 

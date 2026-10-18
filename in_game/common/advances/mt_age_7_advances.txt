@@ -179,6 +179,23 @@ mt_advance_iron_mine = {
     unlock_building = mt_iron_mine
 }
 
+mt_advance_workers_construction_center = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_victorian_building
+
+    unlock_building = mt_workers_construction_center
+}
+
+mt_advance_victorian_city_planning = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_workers_construction_center
+
+    global_max_rgo_size_modifier = 0.1
+    global_build_buildings_efficiency = 0.25
+}
+
 mt_advance_steam_tool_production = {
     age = mt_age_7_victorian_era
 
@@ -211,12 +228,28 @@ mt_advance_textile_factory = {
     unlock_building = mt_textile_factory
 }
 
+mt_advance_fine_cloth_factory = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_textile_factory
+
+    unlock_building = mt_fine_cloth_factory
+}
+
 mt_advance_paper_factory = {
     age = mt_age_7_victorian_era
 
     requires = mt_advance_steam_tool_production
 
     unlock_building = mt_paper_factory
+}
+
+mt_advance_early_publishing = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_paper_factory
+
+    unlock_building = mt_early_publisher
 }
 
 mt_advance_bemessemer_steel = {
@@ -233,6 +266,14 @@ mt_advance_siemens_martin_steel = {
     requires = mt_advance_bemessemer_steel
 
     unlock_production_method = mt_siemens_martin_steel_factory_maintenance
+}
+
+mt_advance_steel_frame_construction = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_siemens_martin_steel
+
+    global_construction_speed = 0.2
 }
 
 mt_advance_electricity = {
@@ -320,9 +361,17 @@ mt_advance_mt_laborers_recognition = {
 mt_advance_mt_laborers_work_safety = {
     age = mt_age_7_victorian_era
 
-    requires = mt_advance_government_concession
+    requires = mt_advance_mt_laborers_recognition
 
     unlock_estate_privilege = mt_work_safety
+}
+
+mt_advance_mt_laborers_work_place_attraction = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_mt_laborers_work_safety
+
+    non_rural_migration_attraction = 1.5
 }
 
 mt_advance_mt_laborers_workers_rights = {
@@ -347,4 +396,30 @@ mt_advance_mt_laborers_political_party_right = {
     requires = mt_advance_mt_laborers_workers_representatives
 
     unlock_estate_privilege = mt_workers_political_party_right
+}
+
+
+######################################
+# political
+######################################
+
+mt_advance_political_influence = {
+    age = mt_age_7_victorian_era
+
+    depth = 0
+
+    ai_weight = { add = 20 }
+
+    global_pop_assimilation_speed_modifier = 0.1
+}
+
+mt_advance_marxist_propaganda = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_political_influence
+    allow = {
+        current_year > 1850
+    }
+
+    unlock_building = mt_marxist_press
 }

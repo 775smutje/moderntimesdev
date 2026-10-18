@@ -1,0 +1,3 @@
+﻿mt_is_communist = {
+    religion = religion:mt_marxism
+}
