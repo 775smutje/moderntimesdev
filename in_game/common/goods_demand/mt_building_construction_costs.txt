@@ -129,7 +129,7 @@ mt_workers_contrusction_center_construction = {
     category = building_construction
 }
 
-mt_eraly_publisher_construction = {
+mt_early_publisher_construction = {
     lumber = 1
     masonry = 1
     tools = 2

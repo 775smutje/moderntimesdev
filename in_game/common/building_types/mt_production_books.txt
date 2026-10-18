@@ -16,7 +16,7 @@
     build_time = mt_factory_build_time
 
     unique_production_methods = {
-        mt_early_publisher_prodction = {
+        mt_early_publisher_production = {
             lead = 0.8
             paper = 6
             tools = 1
@@ -31,7 +31,7 @@
         }
     }
 
-    construction_demand = mt_eraly_publisher_construction
+    construction_demand = mt_early_publisher_construction
 
     modifier = {
         local_mt_laborers_max_literacy = 0.1
