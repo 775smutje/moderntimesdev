@@ -421,5 +421,7 @@ mt_advance_marxist_propaganda = {
         current_year > 1850
     }
 
+    ai_weight = { add = 30 }
+
     unlock_building = mt_marxist_press
 }
