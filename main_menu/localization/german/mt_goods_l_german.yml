@@ -3,3 +3,7 @@
  mt_electricity_desc: "Elektrische Energie, die durch Generatoren und Kraftwerke erzeugt wird. Sie bildet das Rückgrat der modernen Industrie, Beleuchtung und Infrastruktur."
  mt_factory_input: "Fabrikzufuhr"
  mt_power_plant_input: "Kraftwerkszufuhr"
+ mt_oil: "Öl"
+ mt_oil_desc: "REPLACE_ME"
+ mt_rubber: "Gummi"
+ mt_rubber_desc: "REPLACE_ME"

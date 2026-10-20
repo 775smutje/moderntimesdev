@@ -2,6 +2,10 @@
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
 
+# ============================================================
+# Electricity
+# ============================================================
+
 ban_exports_of_mt_electricity = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
@@ -34,6 +38,85 @@ mt_electricity_used_for_minting = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
 
+
+# ============================================================
+# Oil
+# ============================================================
+
+ban_exports_of_mt_oil = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+ban_imports_of_mt_oil = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_oil_output_modifier = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_oil_output_modifier = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+can_extract_mt_oil = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+mt_oil_impacts_inflation = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+mt_oil_used_for_minting = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_oil_pop_demand = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+
+# ============================================================
+# Rubber
+# ============================================================
+
+ban_exports_of_mt_rubber = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+ban_imports_of_mt_rubber = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_rubber_output_modifier = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_rubber_output_modifier = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+can_extract_mt_rubber = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+mt_rubber_impacts_inflation = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+mt_rubber_used_for_minting = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_rubber_pop_demand = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+
+# ============================================================
+# Era Cost Modifiers
+# ============================================================
+
 p_building_mt_age_7_victorian_era_cost_modifier = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
@@ -59,7 +142,9 @@ p_expensive_building_mt_age_9_modernism_cost_modifier = {
 }
 
 
-# --- Estate: mt_laborers_estate ---
+# ============================================================
+# PopType Modifier Types für mt_laborers
+# ============================================================
 
 monthly_mt_laborers_estate_rebel_growth = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds

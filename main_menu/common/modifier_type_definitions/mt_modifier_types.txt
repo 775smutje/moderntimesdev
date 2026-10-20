@@ -1,9 +1,18 @@
-﻿mt_coal_power_plant_building_levels = {
+﻿# ============================================================
+# Building Levels
+# ============================================================
+
+mt_coal_power_plant_building_levels = {
     percent = yes
     game_data = {
         category = country
     }
 }
+
+
+# ============================================================
+# Electricity
+# ============================================================
 
 ban_exports_of_mt_electricity = {
     boolean = yes
@@ -45,6 +54,101 @@ global_mt_electricity_pop_demand = {
     game_data = { category = country }
 }
 
+
+# ============================================================
+# Oil
+# ============================================================
+
+ban_exports_of_mt_oil = {
+    boolean = yes
+    game_data = { category = country }
+}
+
+ban_imports_of_mt_oil = {
+    boolean = yes
+    game_data = { category = country }
+}
+
+local_mt_oil_output_modifier = {
+    percent = yes
+    game_data = { category = location }
+}
+
+global_mt_oil_output_modifier = {
+    percent = yes
+    game_data = { category = country }
+}
+
+can_extract_mt_oil = {
+    boolean = yes
+    game_data = { category = location }
+}
+
+mt_oil_impacts_inflation = {
+    boolean = yes
+    game_data = { category = country }
+}
+
+mt_oil_used_for_minting = {
+    boolean = no
+    game_data = { category = country }
+}
+
+global_mt_oil_pop_demand = {
+    percent = yes
+    game_data = { category = country }
+}
+
+
+# ============================================================
+# Rubber
+# ============================================================
+
+ban_exports_of_mt_rubber = {
+    boolean = yes
+    game_data = { category = country }
+}
+
+ban_imports_of_mt_rubber = {
+    boolean = yes
+    game_data = { category = country }
+}
+
+local_mt_rubber_output_modifier = {
+    percent = yes
+    game_data = { category = location }
+}
+
+global_mt_rubber_output_modifier = {
+    percent = yes
+    game_data = { category = country }
+}
+
+can_extract_mt_rubber = {
+    boolean = yes
+    game_data = { category = location }
+}
+
+mt_rubber_impacts_inflation = {
+    boolean = yes
+    game_data = { category = country }
+}
+
+mt_rubber_used_for_minting = {
+    boolean = no
+    game_data = { category = country }
+}
+
+global_mt_rubber_pop_demand = {
+    percent = yes
+    game_data = { category = country }
+}
+
+
+# ============================================================
+# Era Cost Modifier
+# ============================================================
+
 p_building_mt_age_7_victorian_era_cost_modifier = {
     color = bad
     percent = yes
@@ -80,6 +184,7 @@ p_expensive_building_mt_age_9_modernism_cost_modifier = {
     percent = yes
     game_data = { category = country }
 }
+
 
 # ============================================================
 # PopType Modifier Types für mt_laborers

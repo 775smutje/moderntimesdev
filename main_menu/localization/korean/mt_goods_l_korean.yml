@@ -3,3 +3,7 @@
  mt_electricity_desc: "발전소와 발전기에서 생산되는 전기 에너지. 이는 현대 산업, 조명 및 인프라의 중추를 이룹니다."
  mt_factory_input: "공장 투입량"
  mt_power_plant_input: "발전소 투입량"
+ mt_oil: "REPLACE_ME"
+ mt_oil_desc: "REPLACE_ME"
+ mt_rubber: "REPLACE_ME"
+ mt_rubber_desc: "REPLACE_ME"

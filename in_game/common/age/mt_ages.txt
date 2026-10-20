@@ -38,6 +38,7 @@
         global_copper_pop_demand = 1.5
         global_iron_pop_demand = 1.5
         global_coal_pop_demand = 2.0
+        global_mt_rubber_pop_demand = 1.5
     }
 
     mercenaries = -1.0
@@ -169,6 +170,8 @@ mt_age_9_modernism = {
         global_sugar_pop_demand     = 4.0
         global_tea_pop_demand       = 4.0
         global_lumber_pop_demand = 2.5
+        global_mt_rubber_pop_demand = 2.0
+        global_mt_oil_pop_demand = 2.5
     }
 
     mercenaries = -1.0
