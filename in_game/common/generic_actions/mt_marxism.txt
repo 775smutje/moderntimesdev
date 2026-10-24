@@ -75,8 +75,6 @@
                 value = estate_satisfaction_severe_penalty
             }
         }
-
-        debug_log_scopes = yes
     }
 
     ai_will_do = {
