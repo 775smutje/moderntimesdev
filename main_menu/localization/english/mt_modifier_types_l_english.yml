@@ -145,5 +145,5 @@
  MODIFIER_TYPE_DESC_mt_rubber_used_for_minting: "REPLACE_ME"
  MODIFIER_TYPE_NAME_global_mt_rubber_pop_demand: "REPLACE_ME"
  MODIFIER_TYPE_DESC_global_mt_rubber_pop_demand: "REPLACE_ME"
- MODIFIER_TYPE_NAME_mt_expropriate_estate_price_cost_modifier: "REPLACE_ME"
- MODIFIER_TYPE_DESC_mt_expropriate_estate_price_cost_modifier: "REPLACE_ME"
+ MODIFIER_TYPE_NAME_mt_confiscate_assets_from_estate_price_cost_modifier: "REPLACE_ME"
+ MODIFIER_TYPE_DESC_mt_confiscate_assets_from_estate_price_cost_modifier: "REPLACE_ME"

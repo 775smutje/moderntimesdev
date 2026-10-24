@@ -521,7 +521,7 @@ mt_laborers_estate_allowed_leading_military = {
 # Religion Cost Modifier
 # ============================================================
 
-mt_expropriate_estate_price_cost_modifier={
+mt_confiscate_assets_from_estate_price_cost_modifier ={
     color=good
     percent=yes
     game_data={

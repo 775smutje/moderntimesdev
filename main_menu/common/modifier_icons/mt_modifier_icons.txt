@@ -319,7 +319,7 @@ global_mt_laborers_food_consumption = {
 # Religion Cost Modifier
 # ============================================================
 
-mt_expropriate_estate_price_cost_modifier = {
+mt_confiscate_assets_from_estate_price_cost_modifier = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 
 }

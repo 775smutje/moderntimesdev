@@ -1,4 +1,4 @@
-﻿mt_expropriate_estate = {
+﻿mt_confiscate_assets_from_estate = {
     type = religious
 
     sound = UI_action_religion_generic
@@ -18,7 +18,7 @@
         years = 3
     }
 
-    price = price:mt_expropriate_estate_price
+    price = price:mt_confiscate_assets_from_estate_price
 
     select_trigger = {
         looking_for_a = religion

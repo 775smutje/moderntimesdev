@@ -3,6 +3,6 @@
         religion = religion:mt_marxism
     }
     actions = {
-        mt_expropriate_estate
+        mt_confiscate_assets_from_estate
     }
 }

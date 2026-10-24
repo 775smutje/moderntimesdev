@@ -1,3 +1,3 @@
-﻿mt_expropriate_estate_price = {
+﻿mt_confiscate_assets_from_estate_price = {
     stability = 30
 }
