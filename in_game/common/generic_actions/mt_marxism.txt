@@ -1,0 +1,102 @@
+﻿mt_expropriate_estate = {
+    type = religious
+
+    sound = UI_action_religion_generic
+
+    ai_tick = monthly
+    ai_tick_frequency = 120
+    automation_tick = monthly
+    automation_tick_frequency = 12
+    player_automated_category = religiousdoctrines
+
+    potential = {
+        scope:actor.religion = religion:mt_marxism
+    }
+
+    cooldown = {
+        type = mt_expropriate_estate
+        years = 5
+    }
+
+    price = price:mt_expropriate_estate_price
+
+    select_trigger = {
+        looking_for_a = religion
+        source = actor
+        target_flag = recipient
+        name = "choose_religion"
+
+        column = {
+            data = name
+        }
+    }
+
+    select_trigger = {
+        looking_for_a = estate
+        source = actor
+        target_flag = target
+        name = "mission_select_estate"
+        column = {
+            data = name
+        }
+        enabled = {
+
+            num_buildings_owned_by_estate > 0
+            power < 0.9
+            satisfaction > 0.5
+        }
+    }
+
+    effect = {
+        scope:actor = {
+            add_gold = {
+                value = scope:target.estate_tax_base
+                multiply = 2
+            }
+
+            add_gold_to_estate = {
+                estate_type = scope:target.estate_type
+                value = {
+                    value = scope:target.estate_tax_base
+                    multiply = -2
+                }
+            }
+
+            add_estate_satisfaction = {
+                type = scope:target.estate_type
+                value = {
+                    value = estate_satisfaction_severe_penalty
+                    multiply = {
+                        value = 1
+                        add = scope:actor.modifier:estate_building_destruction_satisfaction_impact
+                    }
+                    max = 0
+                }
+            }
+        }
+        scope:target = {
+            ordered_building_owned_by_estate = {
+                order_by = location.local_control
+                check_range_bounds = no
+                max = {
+                    add = 2
+                    add = {
+                        value = scope:actor.num_locations
+                        divide = 20
+                    }
+                    max = 20
+                }
+
+                limit = {
+                    building_type != building_type:cathedral
+                }
+
+                location = { destroy_building = prev }
+            }
+        }
+    }
+
+    ai_will_do = {
+        value = 25
+    }
+}

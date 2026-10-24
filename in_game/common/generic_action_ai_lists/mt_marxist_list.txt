@@ -1,0 +1,8 @@
+﻿mt_marxist_list = {
+    potential = {
+        religion = religion:mt_marxism
+    }
+    actions = {
+        mt_expropriate_estate
+    }
+}

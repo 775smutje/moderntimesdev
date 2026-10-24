@@ -1,0 +1,9 @@
+﻿PERFORM_mt_expropriate_estate_ACTION={
+    log=yes
+    onmap=no
+    popup=yes
+    idle=no
+    option=yes
+    pausepopup=no
+    message_category = society
+}

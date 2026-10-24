@@ -515,3 +515,16 @@ mt_laborers_estate_allowed_leading_military = {
         category=country
     }
 }
+
+
+# ============================================================
+# Religion Cost Modifier
+# ============================================================
+
+mt_expropriate_estate_price_cost_modifier={
+    color=good
+    percent=yes
+    game_data={
+        category=country
+    }
+}

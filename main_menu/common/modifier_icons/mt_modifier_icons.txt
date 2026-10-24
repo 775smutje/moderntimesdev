@@ -313,3 +313,13 @@ local_mt_laborers_food_consumption = {
 global_mt_laborers_food_consumption = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
+
+
+# ============================================================
+# Religion Cost Modifier
+# ============================================================
+
+mt_expropriate_estate_price_cost_modifier = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+
+}
