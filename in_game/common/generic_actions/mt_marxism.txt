@@ -59,14 +59,14 @@
         scope:actor = {
             add_gold = {
                 value = scope:target.estate_tax_base
-                multiply = 2
+                multiply = 3
             }
 
             add_gold_to_estate = {
                 estate_type = scope:target.estate_type
                 value = {
                     value = scope:target.estate_tax_base
-                    multiply = -2
+                    multiply = -3
                 }
             }
 
@@ -76,44 +76,8 @@
             }
         }
 
-        scope:target = {
-            ordered_building_owned_by_estate = {
-                check_range_bounds = no
-                max = 1
-
-                limit = {
-                    building_type != building_type:cathedral
-                }
-
-                location = {
-                    destroy_building = prev
-                }
-            }
-        }
+        debug_log_scopes = yes
     }
-
-    # effect = {
-        # scope:target = {
-        #     ordered_building_owned_by_estate = {
-        #         order_by = location.local_control
-        #         check_range_bounds = no
-        #         max = {
-        #             add = 2
-        #             add = {
-        #                 value = scope:actor.num_locations
-        #                 divide = 20
-        #             }
-        #             max = 20
-        #         }
-        #
-        #         limit = {
-        #             building_type != building_type:cathedral
-        #         }
-        #
-        #         location = { destroy_building = prev }
-        #     }
-        # }
-    # }
 
     ai_will_do = {
         value = 25
