@@ -3,3 +3,7 @@
  PERFORM_mt_confiscate_assets_from_estate_ACTION_LOG: "REPLACE_ME"
  PERFORM_mt_confiscate_assets_from_estate_ACTION_MAP: "REPLACE_ME"
  PERFORM_mt_confiscate_assets_from_estate_ACTION_HEADER: "REPLACE_ME"
+ PERFORM_mt_expropriate_property_from_nobles_ACTION_SETUP: "REPLACE_ME"
+ PERFORM_mt_expropriate_property_from_nobles_ACTION_LOG: "REPLACE_ME"
+ PERFORM_mt_expropriate_property_from_nobles_ACTION_MAP: "REPLACE_ME"
+ PERFORM_mt_expropriate_property_from_nobles_ACTION_HEADER: "REPLACE_ME"

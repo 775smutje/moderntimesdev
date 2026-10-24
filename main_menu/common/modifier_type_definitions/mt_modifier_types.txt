@@ -528,3 +528,11 @@ mt_confiscate_assets_from_estate_price_cost_modifier ={
         category=country
     }
 }
+
+mt_expropriate_property_from_nobles_price_cost_modifier ={
+    color=good
+    percent=yes
+    game_data={
+        category=country
+    }
+}

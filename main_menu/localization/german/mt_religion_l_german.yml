@@ -14,3 +14,6 @@
  mt_confiscate_assets_from_estate_price: "REPLACE_ME"
  mt_confiscate_assets_from_estate: "Standesvermögen konfiszieren"
  mt_confiscate_assets_from_estate_desc: "REPLACE_ME"
+ mt_expropriate_property_from_nobles_price: "REPLACE_ME"
+ mt_expropriate_property_from_nobles: "Adligen Besitz enteignen"
+ mt_expropriate_property_from_nobles_desc: "REPLACE_ME"

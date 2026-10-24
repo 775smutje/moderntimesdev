@@ -147,3 +147,5 @@
  MODIFIER_TYPE_DESC_global_mt_rubber_pop_demand: "REPLACE_ME"
  MODIFIER_TYPE_NAME_mt_confiscate_assets_from_estate_price_cost_modifier: "REPLACE_ME"
  MODIFIER_TYPE_DESC_mt_confiscate_assets_from_estate_price_cost_modifier: "REPLACE_ME"
+ MODIFIER_TYPE_NAME_mt_expropriate_property_from_nobles_price_cost_modifier: "REPLACE_ME"
+ MODIFIER_TYPE_DESC_mt_expropriate_property_from_nobles_price_cost_modifier: "REPLACE_ME"
