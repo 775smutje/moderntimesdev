@@ -5,3 +5,11 @@
 mt_expropriate_property_from_nobles_price = {
     stability = 20
 }
+
+mt_expropriate_property_from_clergy_price = {
+    stability = 10
+}
+
+mt_expropriate_property_from_burghers_price = {
+    stability = 15
+}

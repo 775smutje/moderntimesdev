@@ -72,6 +72,7 @@ mt_marxist_press = {
 
     modifier = {
         building_missionary_effort = 0.1
+        local_max_literacy = 10
     }
 }
 
@@ -147,5 +148,6 @@ mt_marxist_foreign_influence_club = {
 
     modifier = {
         building_missionary_effort = 0.1
+        local_max_literacy = 5
     }
 }

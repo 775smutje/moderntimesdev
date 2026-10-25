@@ -326,3 +326,11 @@ mt_confiscate_assets_from_estate_price_cost_modifier = {
 mt_expropriate_property_from_nobles_price_cost_modifier = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
+
+mt_expropriate_property_from_clergy_price_cost_modifier = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+mt_expropriate_property_from_burghers_price_cost_modifier = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}

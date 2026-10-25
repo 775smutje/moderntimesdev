@@ -536,3 +536,19 @@ mt_expropriate_property_from_nobles_price_cost_modifier ={
         category=country
     }
 }
+
+mt_expropriate_property_from_clergy_price_cost_modifier ={
+    color=good
+    percent=yes
+    game_data={
+        category=country
+    }
+}
+
+mt_expropriate_property_from_burghers_price_cost_modifier ={
+    color=good
+    percent=yes
+    game_data={
+        category=country
+    }
+}

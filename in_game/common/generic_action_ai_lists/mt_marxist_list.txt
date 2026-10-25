@@ -5,5 +5,7 @@
     actions = {
         mt_confiscate_assets_from_estate
         mt_expropriate_property_from_nobles
+        mt_expropriate_property_from_clergy
+        mt_expropriate_property_from_burghers
     }
 }

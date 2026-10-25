@@ -102,7 +102,7 @@ mt_expropriate_property_from_nobles = {
         years = 5
     }
 
-    price = price:mt_confiscate_assets_from_estate_price
+    price = price:mt_expropriate_property_from_nobles_price
 
     select_trigger = {
         looking_for_a = religion
@@ -139,6 +139,128 @@ mt_expropriate_property_from_nobles = {
                 destroy_all_buildings_of_type = building_type:toll_castle
                 destroy_all_buildings_of_type = building_type:nobility_fortifications
                 destroy_all_buildings_of_type = building_type:local_estates
+            }
+        }
+    }
+
+    ai_will_do = {
+        value = 25
+    }
+}
+
+mt_expropriate_property_from_clergy = {
+    type = religious
+
+    sound = UI_action_religion_generic
+
+    ai_tick = monthly
+    ai_tick_frequency = 120
+    automation_tick = monthly
+    automation_tick_frequency = 12
+    player_automated_category = religiousdoctrines
+
+    potential = {
+        scope:actor.religion = religion:mt_marxism
+    }
+
+    cooldown = {
+        type = mt_expropriate_estate
+        years = 5
+    }
+
+    price = price:mt_expropriate_property_from_clergy_price
+
+    select_trigger = {
+        looking_for_a = religion
+        source = actor
+        target_flag = recipient
+        name = "choose_religion"
+
+        column = {
+            data = name
+        }
+    }
+
+    effect = {
+        scope:actor = {
+            add_gold = {
+                value = estate_tax_base:clergy_estate
+                multiply = 5
+            }
+
+            add_estate_satisfaction = {
+                type = estate_type:clergy_estate
+                value = estate_satisfaction_severe_penalty
+            }
+
+            every_controlled_location = {
+                destroy_all_buildings_of_type = building_type:nobled_sponsored_temple
+                destroy_all_buildings_of_type = building_type:cathedral
+                destroy_all_buildings_of_type = building_type:parish_church
+                destroy_all_buildings_of_type = building_type:local_shrine
+                destroy_all_buildings_of_type = building_type:clerical_archives
+                destroy_all_buildings_of_type = building_type:spiritual_retreat
+            }
+        }
+    }
+
+    ai_will_do = {
+        value = 25
+    }
+}
+
+mt_expropriate_property_from_burghers = {
+    type = religious
+
+    sound = UI_action_religion_generic
+
+    ai_tick = monthly
+    ai_tick_frequency = 120
+    automation_tick = monthly
+    automation_tick_frequency = 12
+    player_automated_category = religiousdoctrines
+
+    potential = {
+        scope:actor.religion = religion:mt_marxism
+    }
+
+    cooldown = {
+        type = mt_expropriate_estate
+        years = 5
+    }
+
+    price = price:mt_expropriate_property_from_burghers_price
+
+    select_trigger = {
+        looking_for_a = religion
+        source = actor
+        target_flag = recipient
+        name = "choose_religion"
+
+        column = {
+            data = name
+        }
+    }
+
+    effect = {
+        scope:actor = {
+            add_gold = {
+                value = estate_tax_base:burghers_estate
+                multiply = 5
+            }
+
+            add_estate_satisfaction = {
+                type = estate_type:burghers_estate
+                value = estate_satisfaction_severe_penalty
+            }
+
+            every_controlled_location = {
+                destroy_all_buildings_of_type = building_type:local_newspaper
+                destroy_all_buildings_of_type = building_type:guild_hall
+                destroy_all_buildings_of_type = building_type:merchants_guild
+                destroy_all_buildings_of_type = building_type:local_markets
+                destroy_all_buildings_of_type = building_type:burgher_mansion
+                destroy_all_buildings_of_type = building_type:artisan_guilds
             }
         }
     }
