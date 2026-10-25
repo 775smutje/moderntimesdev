@@ -45,6 +45,8 @@
                 estate_type = estate_type:nobles_estate
                 estate_type = estate_type:clergy_estate
                 estate_type = estate_type:burghers_estate
+                estate_type = estate_type:mt_laborers_estate
+                estate_type = estate_type:peasants_estate
             }
         }
 
