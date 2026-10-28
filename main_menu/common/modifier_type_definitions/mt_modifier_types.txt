@@ -54,6 +54,20 @@ global_mt_electricity_pop_demand = {
     game_data = { category = country }
 }
 
+local_mt_electricity_establishment_speed = {
+    percent = yes
+    game_data = {
+        category = location
+    }
+}
+
+global_mt_electricity_establishment_speed = {
+    percent = yes
+    game_data = {
+        category = country
+    }
+}
+
 
 # ============================================================
 # Oil
@@ -99,6 +113,20 @@ global_mt_oil_pop_demand = {
     game_data = { category = country }
 }
 
+local_mt_oil_establishment_speed = {
+    percent = yes
+    game_data = {
+        category = location
+    }
+}
+
+global_mt_oil_establishment_speed = {
+    percent = yes
+    game_data = {
+        category = country
+    }
+}
+
 
 # ============================================================
 # Rubber
@@ -142,6 +170,20 @@ mt_rubber_used_for_minting = {
 global_mt_rubber_pop_demand = {
     percent = yes
     game_data = { category = country }
+}
+
+local_mt_rubber_establishment_speed = {
+    percent = yes
+    game_data = {
+        category = location
+    }
+}
+
+global_mt_rubber_establishment_speed = {
+    percent = yes
+    game_data = {
+        category = country
+    }
 }
 
 
@@ -439,6 +481,13 @@ mt_laborers_estate_cannot_marry = {
     }
 }
 
+mt_laborers_estate_allowed_noble_marriage = {
+    boolean = yes
+    game_data = {
+        category = country
+    }
+}
+
 # --- Parlament & Politik ---
 mt_laborers_estate_can_participate_in_parliament = {
     boolean=yes
@@ -513,6 +562,13 @@ mt_laborers_estate_allowed_leading_military = {
     boolean=yes
     game_data={
         category=country
+    }
+}
+
+mt_laborers_estate_allowed_private_army = {
+    boolean = yes
+    game_data = {
+        category = country
     }
 }
 

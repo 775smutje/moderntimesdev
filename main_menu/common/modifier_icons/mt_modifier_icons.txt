@@ -38,6 +38,14 @@ mt_electricity_used_for_minting = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
 
+local_mt_electricity_establishment_speed = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_electricity_establishment_speed = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
 
 # ============================================================
 # Oil
@@ -75,6 +83,14 @@ global_mt_oil_pop_demand = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
 
+local_mt_oil_establishment_speed = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_oil_establishment_speed = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
 
 # ============================================================
 # Rubber
@@ -109,6 +125,14 @@ mt_rubber_used_for_minting = {
 }
 
 global_mt_rubber_pop_demand = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+local_mt_rubber_establishment_speed = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+global_mt_rubber_establishment_speed = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
 
@@ -311,6 +335,14 @@ local_mt_laborers_food_consumption = {
 }
 
 global_mt_laborers_food_consumption = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+mt_laborers_estate_allowed_noble_marriage = {
+    positive = gfx/interface/icons/modifier_types/placeholder.dds
+}
+
+mt_laborers_estate_allowed_private_army = {
     positive = gfx/interface/icons/modifier_types/placeholder.dds
 }
 
