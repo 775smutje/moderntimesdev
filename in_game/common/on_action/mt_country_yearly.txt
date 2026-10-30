@@ -9,6 +9,8 @@
         mt_marxism_spread_krakow
         mt_marxism_spread_munich
         mt_marxism_spread_hamburg
+
+        mt_oil_bore_1
     }
 }
 
@@ -169,6 +171,24 @@ mt_marxism_spread_hamburg = {
         location:hamburg = {
             trigger_event_non_silently = {
                 id = mt_marxism_events.9
+            }
+        }
+    }
+}
+
+mt_oil_bore_1 = {
+    trigger = {
+        location:krosno = {
+            owner = ROOT
+        }
+
+        current_year >= 1853
+    }
+
+    effect = {
+        location:krosno = {
+            trigger_event_non_silently = {
+                id = mt_rgo_events.1
             }
         }
     }

@@ -1,0 +1,39 @@
+﻿PERFORM_mt_confiscate_assets_from_estate_ACTION={
+    log=yes
+    onmap=no
+    popup=yes
+    idle=no
+    option=yes
+    pausepopup=no
+    message_category = society
+}
+
+PERFORM_mt_expropriate_property_from_nobles_ACTION={
+    log=yes
+    onmap=no
+    popup=yes
+    idle=no
+    option=yes
+    pausepopup=no
+    message_category = society
+}
+
+PERFORM_mt_expropriate_property_from_clergy_ACTION={
+    log=yes
+    onmap=no
+    popup=yes
+    idle=no
+    option=yes
+    pausepopup=no
+    message_category = society
+}
+
+PERFORM_mt_expropriate_property_from_burghers_ACTION={
+    log=yes
+    onmap=no
+    popup=yes
+    idle=no
+    option=yes
+    pausepopup=no
+    message_category = society
+}

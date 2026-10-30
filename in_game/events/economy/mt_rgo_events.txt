@@ -1,0 +1,29 @@
+﻿namespace = mt_rgo_events
+mt_rgo_events.1 = {
+    type = location_event
+    outcome = positive
+
+    fire_only_once = yes
+
+    title = mt_rgo_events.1.title
+    desc = mt_rgo_events.1.desc
+
+    trigger = {
+        this = location:krosno
+    }
+
+    immediate = {
+        change_max_raw_material_workers = {
+            value = rgo_workers
+            subtract = 1
+            min = 0
+            multiply = -1
+        }
+        change_prosperity = prosperity_weak_penalty
+        change_raw_material = goods:mt_oil
+    }
+
+    option = {
+        name = mt_marxism_events.1.a
+    }
+}

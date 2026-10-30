@@ -1,5 +1,7 @@
 colors = {
-    mt_goods_electrictiy = hsv { 0.599 0.74 0.196 }
+    mt_goods_electrictiy = hsv { 0.599 0.831 0.349 }
+    mt_goods_oil = hsv { 0.596 0.905 0.082 }
+    mt_goods_rubber = hsv { 0.078 0.082 0.812 }
     pop_mt_laborers = hsv { 0.75 0.4 0.4 }
     mt_religion_communism = rgb { 200 0 0 }
     mt_gov_peoples_republic = rgb { 230 31 31 }#same as in EU4

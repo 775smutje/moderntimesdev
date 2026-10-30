@@ -3,3 +3,7 @@
  mt_electricity_desc: "Elektrische Energie, die durch Generatoren und Kraftwerke erzeugt wird. Sie bildet das Rückgrat der modernen Industrie, Beleuchtung und Infrastruktur."
  mt_factory_input: "Fabrikzufuhr"
  mt_power_plant_input: "Kraftwerkszufuhr"
+ mt_oil: "Öl"
+ mt_oil_desc: "Ein unverzichtbarer Rohstoff für die moderne Industrie, den Verkehr und die Kriegsführung. Erdöl treibt Motoren an, versorgt Maschinen mit Energie und gewinnt für industrialisierte Volkswirtschaften zunehmend an Bedeutung."
+ mt_rubber: "Gummi"
+ mt_rubber_desc: "Ein wichtiger Industrierohstoff, der zur Herstellung von Reifen, Maschinenkomponenten, elektrischen Isolierungen und zahlreichen anderen Industriegütern verwendet wird."

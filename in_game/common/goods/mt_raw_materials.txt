@@ -1,0 +1,25 @@
+﻿mt_oil = {
+    category = raw_material
+    color = mt_goods_oil
+    default_market_price = 3
+    transport_cost = 1
+
+    development_threshold = 5
+
+    wealth_impact_threshold = {
+        all = 0.5
+    }
+}
+
+mt_rubber = {
+    category = raw_material
+    color = mt_goods_rubber
+    default_market_price = 3
+    transport_cost = 1
+
+    development_threshold = 5
+
+    wealth_impact_threshold = {
+        all = 0.5
+    }
+}
