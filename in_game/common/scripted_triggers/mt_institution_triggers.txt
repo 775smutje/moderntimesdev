@@ -7,6 +7,8 @@
 
     owner = {
         num_subjects >= 2
+        is_great_power = yes
+        capital = location:london
     }
 }
 
