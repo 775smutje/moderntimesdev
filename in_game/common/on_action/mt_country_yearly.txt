@@ -1,5 +1,7 @@
 ﻿yearly_country_pulse = {
     on_actions = {
+        mt_urbanism_spawn
+
         mt_marxism_spawn
         mt_marxism_spread_leipzig
         mt_marxism_spread_moscow
@@ -11,6 +13,21 @@
         mt_marxism_spread_hamburg
 
         mt_oil_bore_1
+    }
+}
+
+mt_urbanism_spawn = {
+    trigger = {
+        current_year >= 1845
+    }
+
+    effect = {
+        location:manchester = {
+            change_institution_progress = {
+                type = institution:mt_urbanism
+                value = 100
+            }
+        }
     }
 }
 
