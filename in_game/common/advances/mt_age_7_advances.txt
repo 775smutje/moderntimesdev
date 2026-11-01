@@ -86,7 +86,7 @@ mt_advance_high_explosive_shells = {
     naval_damage_done = 0.2
 }
 
-mt_advance_machine_gun ={
+mt_advance_machine_gun = {
     age = mt_age_7_victorian_era
 
     requires =  mt_advance_rifled_gun_barrels
@@ -95,7 +95,15 @@ mt_advance_machine_gun ={
     land_morale = 0.2
 }
 
-mt_advance_mandatory_military_service ={
+mt_advance_larger_sections_of_front = {
+    age = mt_age_7_victorian_era
+
+    requires = mt_advance_machine_gun
+
+    possible_frontage_modifier = 0.2
+}
+
+mt_advance_mandatory_military_service = {
     age = mt_age_7_victorian_era
 
     requires = mt_advance_rifled_gun_barrels
