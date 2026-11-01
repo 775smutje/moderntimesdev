@@ -6,7 +6,12 @@ mt_advance_pax_britannica = {
     age = mt_age_7_victorian_era
 
     depth = 0
-    allow = { has_embraced_institution = institution:mt_pax_britannica }
+    allow = {
+        OR = {
+            has_embraced_institution = institution:mt_pax_britannica
+            current_year >= 1838
+        }
+    }
 
     ai_weight = { add = 20 }
 
@@ -106,9 +111,14 @@ mt_advance_urbanism = {
     age = mt_age_7_victorian_era
 
     depth = 0
-    allow = { has_embraced_institution = institution:mt_urbanism }
+    allow = {
+        OR = {
+            has_embraced_institution = institution:mt_urbanism
+            current_year >= 1841
+        }
+    }
 
-    ai_weight = { add = 20 }
+    ai_weight = { add = 45 }
 
     global_mt_laborers_pop_growth = 0.02
 }
@@ -311,7 +321,12 @@ mt_advance_imperialism = {
     age = mt_age_7_victorian_era
 
     depth = 0
-    allow = { has_embraced_institution = institution:mt_imperialism }
+    allow = {
+        OR = {
+            has_embraced_institution = institution:mt_imperialism
+            current_year >= 1853
+        }
+    }
 
     ai_weight = { add = 20 }
 

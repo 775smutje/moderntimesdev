@@ -1,5 +1,8 @@
 ﻿mt_imperialism_plausible_location = {
-    owner ?= { capital = root }
+    owner ?= {
+        capital = root
+    }
+
     OR = {
         location_rank = location_rank:city
         location_rank = location_rank:megalopolis
@@ -7,22 +10,44 @@
 
     owner = {
         num_subjects >= 2
+        is_great_power = yes
+        is_hegemon = yes
     }
 }
 
 mt_urbanism_plausible_location = {
     has_institution = institution:industrialization
+
+    owner ?= {
+        capital = root
+    }
+
     OR = {
         location_rank = location_rank:city
         location_rank = location_rank:megalopolis
     }
-    population > 15
+
+    population > 150
+
+    owner = {
+        is_great_power = yes
+        is_hegemon = yes
+    }
 }
 
 mt_pax_britannica_plausible_location = {
     has_institution = institution:levee_en_masse
-    owner ?= { capital = root }
-    population > 20
+
+    owner ?= {
+        capital = root
+    }
+
+    population > 200
+
+    owner = {
+        is_great_power = yes
+        is_hegemon = yes
+    }
 }
 
 mt_heavy_industry_plausible_location = {
