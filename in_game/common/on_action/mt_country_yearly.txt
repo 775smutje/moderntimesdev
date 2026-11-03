@@ -11,6 +11,8 @@
         mt_marxism_spread_hamburg
 
         mt_oil_bore_1
+        mt_oil_bore_2
+        mt_oil_bore_3
     }
 }
 
@@ -189,6 +191,42 @@ mt_oil_bore_1 = {
         location:krosno = {
             trigger_event_non_silently = {
                 id = mt_rgo_events.1
+            }
+        }
+    }
+}
+
+mt_oil_bore_2 = {
+    trigger = {
+        location:celle = {
+            owner = ROOT
+        }
+
+        current_year >= 1857
+    }
+
+    effect = {
+        location:krosno = {
+            trigger_event_non_silently = {
+                id = mt_rgo_events.2
+            }
+        }
+    }
+}
+
+mt_oil_bore_3 = {
+    trigger = {
+        location:tionesta = {
+            owner = ROOT
+        }
+
+        current_year >= 1858
+    }
+
+    effect = {
+        location:tionesta = {
+            trigger_event_non_silently = {
+                id = mt_rgo_events.3
             }
         }
     }
