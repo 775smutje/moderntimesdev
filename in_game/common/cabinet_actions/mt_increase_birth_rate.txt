@@ -4,7 +4,7 @@
     allow_multiple = no
 
     potential = {
-        num_locations > 12
+        num_locations > 9
         has_advance = mt_advance_demographic_boost
     }
 

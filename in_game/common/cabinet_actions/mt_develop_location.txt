@@ -5,7 +5,7 @@
     icon = develop_province
 
     potential = {
-        num_locations > 12
+        num_locations > 9
         has_advance = mt_advance_develop_location
     }
 
