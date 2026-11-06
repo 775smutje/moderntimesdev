@@ -216,11 +216,14 @@ mt_oil_bore_2 = {
 
 mt_oil_bore_3 = {
     trigger = {
-        location:tionesta = {
-            owner = ROOT
-        }
-
         current_year >= 1858
+
+        location:tionesta = {
+            exists = owner
+            owner ?= {
+                this = ROOT
+            }
+        }
     }
 
     effect = {
