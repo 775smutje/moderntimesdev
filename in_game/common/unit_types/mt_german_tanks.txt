@@ -1,0 +1,9 @@
+﻿mt_t_a7v = {
+    copy_from = a_age_2_renaissance_artillery
+    is_special = yes
+
+    strength_damage_done = 1.2
+    movement_speed = -0.40
+
+    gfx_tags = { unit_a7v }
+}
