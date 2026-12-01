@@ -4,6 +4,4 @@
 
     strength_damage_done = 1.2
     movement_speed = -0.40
-
-    gfx_tags = { unit_a7v }
 }
