@@ -1,5 +1,15 @@
-﻿mt_t_a7v = {
-    copy_from = a_age_2_renaissance_artillery
+﻿a_age_8_babylon_berlin_tank = {
+    category = mt_army_tank
+    hide = yes
+    buildable = no
+    max_strength = 5.0
+    combat_power = 10.0
+
+    age = "age_2_renaissance"
+}
+
+mt_t_a7v = {
+    copy_from = a_age_8_babylon_berlin_tank
     is_special = yes
 
     strength_damage_done = 1.2

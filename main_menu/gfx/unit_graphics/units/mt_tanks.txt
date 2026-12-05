@@ -1,3 +1,3 @@
-﻿age_2_renaissance:mt_t_a7v = {
+﻿mt_t_a7v = {
     schematic_name = mt_t_a7v_schematic
 }
