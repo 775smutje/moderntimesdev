@@ -1,3 +1,27 @@
-﻿# mt_t_a7v = {
+﻿age_1_traditions:mt_army_tank = {
+    schematic_name = unit_artillery_schematic
+}
+
+age_2_renaissance:mt_army_tank = {
+    schematic_name = unit_artillery_schematic
+}
+
+age_3_discovery:mt_army_tank = {
+    schematic_name = unit_artillery_schematic
+}
+
+age_4_reformation:mt_army_tank = {
+    schematic_name = unit_artillery_schematic
+}
+
+age_5_absolutism:mt_army_tank = {
+    schematic_name = unit_artillery_schematic
+}
+
+age_6_revolutions:mt_army_tank = {
+    schematic_name = unit_artillery_schematic
+}
+
+# mt_t_a7v = {
 #     schematic_name = mt_t_a7v_schematic
 # }
