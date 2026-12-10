@@ -110,3 +110,8 @@
  mt_fine_cloth_factory_steam_production_desc: "REPLACE_ME"
  mt_silk_factory_steam_production: "REPLACE_ME"
  mt_silk_factory_steam_production_desc: "REPLACE_ME"
+ mt_brown_coal_mine_construction: "REPLACE_ME"
+ mt_brown_coal_mine: "REPLACE_ME"
+ mt_brown_coal_mine_desc: "REPLACE_ME"
+ mt_brown_coal_mine_maintenance: "REPLACE_ME"
+ mt_brown_coal_mine_maintenance_desc: "REPLACE_ME"

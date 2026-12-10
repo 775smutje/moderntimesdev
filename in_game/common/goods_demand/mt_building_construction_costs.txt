@@ -150,3 +150,12 @@ mt_fine_cloth_factory_construction = {
 
     category = building_construction
 }
+
+mt_brown_coal_mine_construction = {
+    lumber = 5
+    tools = 3
+    steel = 3
+    copper = 1.2
+
+    category = building_construction
+}

@@ -110,3 +110,8 @@
   mt_fine_cloth_factory_steam_production_desc: "Dampfmaschinen steigern die Produktionsleistung der Feinwebereien und verringern ihre Abhängigkeit von manueller Arbeit."
   mt_silk_factory_steam_production: "Dampfgetriebene Seidenproduktion"
   mt_silk_factory_steam_production_desc: "Dampfmaschinen verbessern die Effizienz und Produktionsleistung der Seidenherstellung."
+  mt_brown_coal_mine_construction: "Bau eines Braunkohlebergwerks"
+  mt_brown_coal_mine: "Braunkohlebergwerk"
+  mt_brown_coal_mine_desc: "Ein industrielles Bergwerk zur Versorgung der wachsenden Brennstoffnachfrage."
+  mt_brown_coal_mine_maintenance: "Mechanisierter Braunkohlebergbau"
+  mt_brown_coal_mine_maintenance_desc: "Mechanisierte Förderung erhöht die Braunkohleversorgung der Industrie."

@@ -75,3 +75,40 @@ mt_iron_mine = {
 
     construction_demand = mt_iron_mine_construction
 }
+
+mt_brown_coal_mine = {
+    audio_tier = 2
+    is_foreign = no
+    pop_type = mt_laborers
+    max_levels = mt_factory_max_level
+    startup_ramp_target = mt_factory_startup_ramp_target
+
+    employment_size = mt_factory_employment
+
+    category = basic_industry_category
+    town = yes
+    city = yes
+    megalopolis = yes
+
+    build_time = mt_factory_build_time
+
+    location_potential = {
+        raw_material = goods:coal
+    }
+
+    unique_production_methods = {
+        mt_brown_coal_mine_maintenance = {
+            tools = 2.5
+            steel = 0.5
+            lumber = 0.7
+
+            produced = coal
+            output = 8.0
+
+            debug_max_profit = mt_factory_profit_margin
+            category = mt_factory_input
+        }
+    }
+
+    construction_demand = mt_brown_coal_mine_construction
+}

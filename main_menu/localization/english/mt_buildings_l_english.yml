@@ -110,3 +110,8 @@
   mt_fine_cloth_factory_steam_production_desc: "Steam-powered machinery increases the output of fine cloth factories and reduces their reliance on manual labor."
   mt_silk_factory_steam_production: "Steam-Powered Silk Production"
   mt_silk_factory_steam_production_desc: "Steam-powered machinery improves the efficiency and output of silk production."
+  mt_brown_coal_mine_construction: "Construction of a Brown Coal Mine"
+  mt_brown_coal_mine: "Brown Coal Mine"
+  mt_brown_coal_mine_desc: "An industrial mine producing brown coal for the growing demand for fuel."
+  mt_brown_coal_mine_maintenance: "Mechanized Brown Coal Mining"
+  mt_brown_coal_mine_maintenance_desc: "Mechanized extraction increases the supply of brown coal for industry."

@@ -61,3 +61,11 @@ mt_advance_mechanized_warfare = {
     global_manpower_modifier = 0.15
     global_soldiers_pop_growth = 0.10
 }
+
+mt_advance_brown_coal_mine = {
+    age = mt_age_8_pre_modernism
+
+    requires = mt_advance_heavy_industry
+
+    unlock_building = mt_brown_coal_mine
+}
