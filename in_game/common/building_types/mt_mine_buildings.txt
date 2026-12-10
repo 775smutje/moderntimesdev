@@ -79,18 +79,19 @@ mt_iron_mine = {
 mt_brown_coal_mine = {
     audio_tier = 2
     is_foreign = no
-    pop_type = mt_laborers
-    max_levels = mt_factory_max_level
-    startup_ramp_target = mt_factory_startup_ramp_target
+    pop_type = laborers
+    max_levels = rural_building_cap
+    startup_ramp_target = rural_startup_ramp_target
 
-    employment_size = mt_factory_employment
+    employment_size = rural_peasant_produce_employment
 
     category = basic_industry_category
+    rural_settlement = yes
     town = yes
     city = yes
     megalopolis = yes
 
-    build_time = mt_factory_build_time
+    build_time = rural_build_time
 
     location_potential = {
         raw_material = goods:coal
